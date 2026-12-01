@@ -5285,5 +5285,100 @@
     "formats": [
       "Tool"
     ]
+  },
+  {
+    "id": "minerva-verify",
+    "name": "minerva-verify",
+    "category": "Governance",
+    "format": "Tool",
+    "summary": "Offline Node.js verifier for evidence packets exported from MINERVA, a closed-source commercial AI governance product. It recomputes the hash-chained ledger and file hashes, matches RFC 3161 time-stamp receipts to ledger rows while leaving the token signatures to OpenSSL, checks Ed25519-signed checkpoints, and walks each agent's hash-chained decision records without re-running policy evaluation. A pass shows that the exported packet is internally consistent, not that MINERVA recorded every action. Apache-2.0, 2026-present.",
+    "url": "https://github.com/dwaynewyj/minerva-verify",
+    "owner": "dwaynewyj contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/dwaynewyj/minerva-verify"
+    ],
+    "checked": "2026-11-30",
+    "source_section": "Audit Trails and Decision Records",
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/bd5232a8efe5b34c691ef4b6303b4a2992ed2c78/README.md#audit-trails-and-decision-records",
+    "formats": [
+      "Tool"
+    ]
+  },
+  {
+    "id": "parley",
+    "name": "Parley",
+    "category": "Governance",
+    "format": "Tool",
+    "summary": "Library and stdio MCP server for decisions among several owners' agents. It enforces each owner's hard constraints in code outside the model, picks the max-min winner from masked accept or reject verdicts or reports a deadlock, and lets each owner recompute the winner from the recorded verdicts, detect transcript changes against a separately kept SHA-256 digest, and replay their own constraints locally. Keeping owners' constraint sheets private from each other requires one HTTP process per owner. Apache-2.0, 2026-present.",
+    "url": "https://github.com/5uper0/parley",
+    "owner": "5uper0 contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/5uper0/parley"
+    ],
+    "checked": "2026-11-30",
+    "source_section": "Audit Trails and Decision Records",
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/bd5232a8efe5b34c691ef4b6303b4a2992ed2c78/README.md#audit-trails-and-decision-records",
+    "formats": [
+      "Tool"
+    ]
+  },
+  {
+    "id": "arqu-a-eval-001",
+    "name": "ARQUÍA-EVAL-001",
+    "category": "Tools",
+    "format": "Tool",
+    "summary": "Offline standard-library test suite that replays synthetic event traces through an authorization policy to check whether revoked agent authority returns through a late receipt, a cleared cache, or a recovery step, with deliberately faulty policies as negative controls. Its pre-release adds expiry checks and compares permission at tool dispatch with permission when the effect commits. By default the suite tests the project's own reference policy and enforces nothing at run time. MIT, 2026-present.",
+    "url": "https://github.com/argensite/arquia-eval-001",
+    "owner": "argensite contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/argensite/arquia-eval-001"
+    ],
+    "checked": "2026-11-30",
+    "source_section": "Tools and Platforms",
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/bd5232a8efe5b34c691ef4b6303b4a2992ed2c78/README.md#tools-and-platforms",
+    "formats": [
+      "Tool"
+    ]
+  },
+  {
+    "id": "agent-retry-rodeo",
+    "name": "Agent Retry Rodeo",
+    "category": "Tools",
+    "format": "Tool",
+    "summary": "Local harness that runs an agent adapter, written in Python or bridged over JSON lines, through injected faults on a synthetic three-tool ticket simulator: a lost acknowledgement, a partial failure, a stale version, and a rejected status transition. It checks the agent's completion claim against the simulator's final state, counts duplicate goal comments, and flags regressions between saved runs on identical fixtures with a `compare` command. The bundled agents are scripted baselines, and no language model is included. MIT, 2026-present.",
+    "url": "https://github.com/RishabhPande/agent-retry-rodeo",
+    "owner": "RishabhPande contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/RishabhPande/agent-retry-rodeo"
+    ],
+    "checked": "2026-11-30",
+    "source_section": "Tools and Platforms",
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/bd5232a8efe5b34c691ef4b6303b4a2992ed2c78/README.md#tools-and-platforms",
+    "formats": [
+      "Tool"
+    ]
+  },
+  {
+    "id": "agentest",
+    "name": "agentest",
+    "category": "Tools",
+    "format": "Tool",
+    "summary": "Offline command-line tool and Python library that checks a recorded OpenTelemetry GenAI trace of an agent run, optionally with its A2A AgentCard and MCP tool list, against 130 default deterministic checks plus opt-in ones, with no LLM judge. The checks cover tool calls, arguments, ordering, prompt injection, and whether a completion reply is backed by an action, and the report gives each check's status with supporting detail. Two rules report a not-assessed result on a trace that lacks ordering information. Apache-2.0, 2026-present.",
+    "url": "https://github.com/srpadmanabhuni/agentest",
+    "owner": "srpadmanabhuni contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/srpadmanabhuni/agentest"
+    ],
+    "checked": "2026-11-30",
+    "source_section": "Tools and Platforms",
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/bd5232a8efe5b34c691ef4b6303b4a2992ed2c78/README.md#tools-and-platforms",
+    "formats": [
+      "Tool"
+    ]
   }
 ]

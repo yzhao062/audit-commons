@@ -1,0 +1,12 @@
+<section class="section">
+  <h2>新增五项</h2>
+  <p>我们的<a href="/zh/resources/">资源目录</a>现收录242项：新增三个离线测试智能体的工具和两个核查决策记录的工具，没有删除项。</p>
+  <ul>
+    <li><a href="/zh/resources/?q=agentest"><strong>agentest</strong></a>：命令行工具和 Python 库，用130项默认确定性检查核查一次智能体运行所记录的 OpenTelemetry 轨迹，不使用 LLM 评判。在缺少顺序信息的轨迹上，有两条规则会报告未评估。<a href="https://github.com/srpadmanabhuni/agentest">代码</a>。</li>
+    <li><a href="/zh/resources/?q=ARQU%C3%8DA-EVAL-001"><strong>ARQUÍA-EVAL-001</strong></a>：测试套件，回放合成事件轨迹，检查已撤销的智能体权限是否会通过迟到的回执、被清空的缓存或恢复步骤重新生效。默认情况下，它测试的是项目自带的参考策略。<a href="https://github.com/argensite/arquia-eval-001">代码</a>。</li>
+    <li><a href="/zh/resources/?q=Agent%20Retry%20Rodeo"><strong>Agent Retry Rodeo</strong></a>：测试框架，向合成工单模拟器注入故障，并将智能体的完成声明与模拟器的最终状态对照。自带的智能体是脚本化基线。<a href="https://github.com/RishabhPande/agent-retry-rodeo">代码</a>。</li>
+    <li><a href="/zh/resources/?q=minerva-verify"><strong>minerva-verify</strong></a>：离线核验工具，用于核验从闭源商业产品 MINERVA 导出的证据包。核验通过只说明证据包内部一致，不能说明 MINERVA 记录了每一项操作。<a href="https://github.com/dwaynewyj/minerva-verify">代码</a>。</li>
+    <li><a href="/zh/resources/?q=Parley"><strong>Parley</strong></a>：用于多个所有者的智能体共同决策的库和 MCP 服务器，每个所有者都可以重新计算结果并重放自己的约束。要让约束对其他所有者保密，需要为每个所有者运行一个 HTTP 进程。<a href="https://github.com/5uper0/parley">代码</a>。</li>
+  </ul>
+  <p>每个项目都由其作者向<a href="https://github.com/yzhao062/awesome-auditable-ai">配套列表</a>提出。列表维护者于11月26日根据议题加入了 ARQUÍA-EVAL-001（<a href="https://github.com/yzhao062/awesome-auditable-ai/issues/63">第63号</a>）和 Agent Retry Rodeo（<a href="https://github.com/yzhao062/awesome-auditable-ai/issues/53">第53号</a>）。11月30日，维护者修改后合并了第<a href="https://github.com/yzhao062/awesome-auditable-ai/pull/65">65</a>号（agentest）和第<a href="https://github.com/yzhao062/awesome-auditable-ai/pull/67">67</a>号（minerva-verify）拉取请求，并根据第<a href="https://github.com/yzhao062/awesome-auditable-ai/issues/68">68</a>号议题撰写了 Parley 条目。minerva-verify 的作者参与 MINERVA 的工作。收录不代表认证任何工具或安全声明。此日期标记的是目录发布时间，而非项目发布时间。更新会出现在我们的 <a href="/zh/feed.xml">RSS / Atom 订阅源</a>中。</p>
+</section>

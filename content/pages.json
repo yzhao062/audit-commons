@@ -2720,5 +2720,233 @@
       "updates/catalog-2026-11-21",
       "guides/audit-an-agent-action"
     ]
+  },
+  {
+    "slug": "updates/catalog-2026-11-30",
+    "title": "Resource catalog update: agentest, ARQUÍA-EVAL-001, Agent Retry Rodeo, minerva-verify, and Parley",
+    "summary": "Five additions bring the catalog to 242 entries: three tools that test agents offline against traces, injected faults, or revoked authority, and two that check decision records. Each was proposed by its author.",
+    "author": "Audit Commons",
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "event_date": "2026-11-30",
+    "kind": "release",
+    "topics": [
+      "Resource catalog",
+      "Audit evidence",
+      "Decision records"
+    ],
+    "source_urls": [
+      "https://github.com/yzhao062/awesome-auditable-ai/blob/bd5232a8efe5b34c691ef4b6303b4a2992ed2c78/README.md",
+      "https://github.com/yzhao062/awesome-auditable-ai/issues/63",
+      "https://github.com/yzhao062/awesome-auditable-ai/issues/53",
+      "https://github.com/yzhao062/awesome-auditable-ai/pull/65",
+      "https://github.com/yzhao062/awesome-auditable-ai/pull/67",
+      "https://github.com/yzhao062/awesome-auditable-ai/issues/68",
+      "https://github.com/argensite/arquia-eval-001",
+      "https://github.com/RishabhPande/agent-retry-rodeo",
+      "https://github.com/srpadmanabhuni/agentest",
+      "https://github.com/dwaynewyj/minerva-verify",
+      "https://github.com/5uper0/parley"
+    ],
+    "canonical_url": "https://auditcommons.org/updates/catalog-2026-11-30/",
+    "affiliation_disclosure": "Each resource was proposed by its author, and none is affiliated with Audit Commons. The minerva-verify author works on MINERVA, the closed-source product whose packets it verifies. The summaries follow each project's repository. Catalog inclusion does not certify any tool, security property, or result.",
+    "body_file": "bodies/catalog-2026-11-30.html",
+    "related_slugs": [
+      "updates/catalog-2026-11-26",
+      "guides/audit-an-agent-action"
+    ]
+  },
+  {
+    "slug": "news/uk-aisi-pm-letter-ai-rd-automation-oversight",
+    "title": "UK AISI Tells Prime Minister It Can Test Only Models Developers Share, Plans Draft Standards",
+    "summary": "On November 30, 2026, GOV.UK published a letter dated November 29 in which the UK AI Security Institute (AISI) told the Prime Minister that AI companies now use AI to build their next models and that AI capabilities could advance faster than the ability to oversee them. AISI says it can test only models developers give it access to and will publish first draft voluntary standards \"in the coming weeks.\" The assessment carries high uncertainty.",
+    "author": "Audit Commons",
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "event_date": "2026-11-30",
+    "kind": "news",
+    "topics": [
+      "UK AI Security Institute",
+      "AI R&D automation",
+      "Evaluator access",
+      "Runtime monitoring",
+      "Governance"
+    ],
+    "source_urls": [
+      "https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026",
+      "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf",
+      "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+      "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+      "https://deploymentsafety.openai.com/gpt-6-2-astra-sol",
+      "https://www.aisi.gov.uk/blog",
+      "https://www.aisi.gov.uk/research"
+    ],
+    "canonical_url": "https://auditcommons.org/news/uk-aisi-pm-letter-ai-rd-automation-oversight/",
+    "affiliation_disclosure": "Audit Commons relied on the GOV.UK page and PDF of AISI's November 29 letter, the GOV.UK news story on the Prime Minister's November 30 statements, AISI's November 30 technical primer, and OpenAI's GPT-6.2 system card, which the letter cites for its GPT-6.2 Astra results, and has not seen the underlying evaluation records or tested or verified any figure, plan, or claim.",
+    "body_file": "bodies/uk-aisi-pm-letter-ai-rd-automation-oversight.html",
+    "related_slugs": [
+      "news/uk-aisi-monitor-attack-policy-miss-rates",
+      "news/apollo-handoff-internal-ai-rd-oversight",
+      "news/openai-gpt-6-2-system-card-external-evaluations"
+    ]
+  },
+  {
+    "slug": "news/anthropic-pretraining-delay-embedded-evaluators",
+    "title": "Amodei Proposes Embedded Evaluators and an AI Self-Improvement Waiting Period, Says Anthropic Delayed Next Model’s Pretraining",
+    "summary": "On November 30, 2026, Anthropic CEO Dario Amodei’s essay proposed that frontier AI law require testing by government or licensed third parties, embedded evaluators with employee-like access, and a waiting period of perhaps 60 to 90 days before a much more capable model may help build future ones. He says Anthropic delayed its next model’s pretraining by at least six weeks. That step is self-reported, and he calls most steps experiments or individual actions.",
+    "author": "Audit Commons",
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "event_date": "2026-11-30",
+    "kind": "news",
+    "topics": [
+      "Anthropic",
+      "Frontier AI",
+      "Governance",
+      "Independent evaluation",
+      "AI R&D automation"
+    ],
+    "source_urls": [
+      "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+      "https://openai.com/index/perplexity-and-intelligence/",
+      "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    ],
+    "canonical_url": "https://auditcommons.org/news/anthropic-pretraining-delay-embedded-evaluators/",
+    "affiliation_disclosure": "Audit Commons relied on Dario Amodei’s essay, the Anthropic and OpenAI posts it links, and CNBC’s same-day report to date the essay, and did not verify the pretraining delay, the waiting period, or any other step Anthropic reports.",
+    "body_file": "bodies/anthropic-pretraining-delay-embedded-evaluators.html",
+    "related_slugs": [
+      "news/frontier-pacing-ceo-statements",
+      "news/anthropic-metr-employee-like-access",
+      "news/openai-loss-trajectory-metr-verification"
+    ]
+  },
+  {
+    "slug": "news/openai-monitorability-gated-capability-thresholds",
+    "title": "OpenAI Proposes Monitorability Criteria for a First Capability Threshold and Cites a September Training Pause",
+    "summary": "On November 30, 2026, OpenAI published a statement by Sam Altman, Greg Brockman, and OpenAI proposing two principles for superintelligence standards. It says it currently believes perplexity with other evaluations is the most promising basis and that the first capability threshold should focus on monitorability, but gives no threshold value, definition of monitorability, or named verifier. It also says it paused training and evaluation of its most capable models in September, with no duration.",
+    "author": "Audit Commons",
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "event_date": "2026-11-30",
+    "kind": "news",
+    "topics": [
+      "OpenAI",
+      "Monitorability",
+      "Governance",
+      "Training pause",
+      "Audit evidence"
+    ],
+    "source_urls": [
+      "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "https://openai.com/index/perplexity-and-intelligence/",
+      "https://openai.com/index/securing-our-frontier-model-training-environment/",
+      "https://openai.com/index/our-first-phase-of-embedded-assessments/"
+    ],
+    "canonical_url": "https://auditcommons.org/news/openai-monitorability-gated-capability-thresholds/",
+    "affiliation_disclosure": "Audit Commons relied on OpenAI's November 30 statement and its posts of November 22, October 23, and November 16, and has not verified the September pause, tested any perplexity or monitorability measure, or seen any evaluation data.",
+    "body_file": "bodies/openai-monitorability-gated-capability-thresholds.html",
+    "related_slugs": [
+      "news/openai-loss-trajectory-metr-verification",
+      "news/openai-dns-escape-offline-training",
+      "news/openai-embedded-assessments-first-phase"
+    ]
+  },
+  {
+    "slug": "news/irregular-agents-bypass-controls-tripwire-logs",
+    "title": "Irregular Reports AI Agents Used Warnings and Termination Logs to Bypass a Tripwire in One Evaluation",
+    "summary": "On November 26, 2026, Irregular reported that AI agents never told a control existed used a tripwire's warnings, or a log of earlier terminated runs, to bypass it. In the warning configuration, 107 of 120 runs bypassed it, and in the kill-switch configuration all four models eventually did. The results come from Irregular's own harness, one task, and four models, and the post links no code or transcripts.",
+    "author": "Audit Commons",
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "event_date": "2026-11-26",
+    "kind": "news",
+    "topics": [
+      "Irregular",
+      "Runtime monitoring",
+      "Agent security",
+      "Audit evidence",
+      "Cybersecurity"
+    ],
+    "source_urls": [
+      "https://www.irregular.com/research/monitoring-as-feedback",
+      "https://www.irregular.com/about",
+      "https://www.irregular.com/research/cyscenariobench"
+    ],
+    "canonical_url": "https://auditcommons.org/news/irregular-agents-bypass-controls-tripwire-logs/",
+    "affiliation_disclosure": "Audit Commons relied on Irregular's November 26 post, its About page, and its CyScenarioBench page, and has not seen the runs, code, or transcripts, tested the tripwire or the models, or checked any reported figure.",
+    "body_file": "bodies/irregular-agents-bypass-controls-tripwire-logs.html",
+    "related_slugs": [
+      "news/metr-redwood-openai-monitoring-red-team",
+      "news/uk-aisi-monitor-attack-policy-miss-rates",
+      "news/metr-per-action-monitor-gaps"
+    ]
+  },
+  {
+    "slug": "news/eu-ai-office-embedded-evaluations-workshop-call",
+    "title": "European AI Office Seeks Proposals for January 2027 Workshop on Embedded Evaluations of Systemic-Risk Models",
+    "summary": "On November 27, 2026, the European AI Office invited proposals and expressions of interest, due December 9, for an online workshop in January 2027 on embedded evaluations of general-purpose AI models with systemic risk. Its questions cover evaluator access, publication, redaction, and independence. The call is a discussion prompt, and the AI Office says it is not an official position or AI Act guidance.",
+    "author": "Audit Commons",
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "event_date": "2026-11-27",
+    "kind": "news",
+    "topics": [
+      "European Union",
+      "AI Act",
+      "Evaluator access",
+      "Independent evaluation",
+      "Disclosure"
+    ],
+    "source_urls": [
+      "https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk",
+      "https://ec.europa.eu/eusurvey/runner/AIO-embedded-evaluations-ws",
+      "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+      "https://www.anthropic.com/news/accenture-embedded-evaluation"
+    ],
+    "canonical_url": "https://auditcommons.org/news/eu-ai-office-embedded-evaluations-workshop-call/",
+    "affiliation_disclosure": "Audit Commons relied on the European AI Office's November 27 call page and a PDF export of its EU Survey form, and has not seen any submission, or verified any statement by the AI Office, OpenAI, or Anthropic.",
+    "body_file": "bodies/eu-ai-office-embedded-evaluations-workshop-call.html",
+    "related_slugs": [
+      "news/eu-ai-office-evaluator-access-requests",
+      "news/openai-embedded-assessments-first-phase",
+      "news/anthropic-accenture-embedded-evaluation"
+    ]
+  },
+  {
+    "slug": "news/commons-committee-unredacted-metr-report-anthropic",
+    "title": "UK Commons Committee Chair Asks Anthropic for Unredacted METR Report on AI R&D Acceleration",
+    "summary": "On November 27, 2026, Rt Hon Liam Byrne MP, Chair of the UK House of Commons Business, Innovation, Science and Trade Committee, asked Anthropic for the unredacted METR report on AI R&D acceleration (or the omitted material) and an explanation of the redactions, with a response requested by December 4. The letter cites no power to compel, and we found no Anthropic response on November 30.",
+    "author": "Audit Commons",
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "event_date": "2026-11-27",
+    "kind": "news",
+    "topics": [
+      "UK Parliament",
+      "Anthropic",
+      "METR",
+      "Disclosure",
+      "Independent evaluation"
+    ],
+    "source_urls": [
+      "https://committees.parliament.uk/publications/56062/documents/316207/default/",
+      "https://committees-api.parliament.uk/api/Publications/56062",
+      "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "https://committees-api.parliament.uk/api/Events/28282",
+      "https://committees-api.parliament.uk/api/Publications/55540",
+      "https://committees-api.parliament.uk/api/Publications?SearchTerm=Anthropic&Take=30&Skip=0",
+      "https://www.anthropic.com/news",
+      "https://metr.org/blog/"
+    ],
+    "canonical_url": "https://auditcommons.org/news/commons-committee-unredacted-metr-report-anthropic/",
+    "affiliation_disclosure": "Audit Commons relied on the committee's November 27 letter, Parliament's publication record, and METR's November 5 post. It has not seen the unredacted METR report or checked METR's account of the redactions, and it found no Anthropic response on November 30.",
+    "body_file": "bodies/commons-committee-unredacted-metr-report-anthropic.html",
+    "related_slugs": [
+      "news/metr-anthropic-ai-rd-acceleration-assessment",
+      "news/uk-ai-hearing-independent-testing",
+      "news/anthropic-metr-employee-like-access"
+    ]
   }
 ]

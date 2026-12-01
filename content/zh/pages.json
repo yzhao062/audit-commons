@@ -1249,5 +1249,101 @@
     "affiliation_disclosure": "EPI 由其维护者提交，该维护者与 Audit Commons 无关联。摘要依据该项目的代码仓库和文档撰写。收录进目录不代表认证任何工具、安全特性或结果。",
     "body_file": "zh/bodies/catalog-2026-11-26.html",
     "source_sha256": "6aabb9ed4f251850e7961d6f361e514a19ae38d32bda023ca993a641002ebff3"
+  },
+  "updates/catalog-2026-11-30": {
+    "title": "资源目录更新：agentest、ARQUÍA-EVAL-001、Agent Retry Rodeo、minerva-verify 和 Parley",
+    "summary": "新增五项后，目录达到242项：三个工具分别针对轨迹、注入故障或已撤销的权限离线测试智能体，两个工具核查决策记录。每一项都由其作者提出。",
+    "topics": [
+      "资源目录",
+      "审计证据",
+      "决策记录"
+    ],
+    "affiliation_disclosure": "每项资源都由其作者提出，均与 Audit Commons 无关联。minerva-verify 的作者参与 MINERVA 的工作，该工具核验的正是这一闭源产品导出的证据包。摘要依据各项目的代码仓库撰写。收录进目录不代表认证任何工具、安全特性或结果。",
+    "body_file": "zh/bodies/catalog-2026-11-30.html",
+    "source_sha256": "1320fd08f1388451e53217b1dc49ee28db4e32935b536a73e8e904292582ba6c"
+  },
+  "news/uk-aisi-pm-letter-ai-rd-automation-oversight": {
+    "title": "英国 AISI 告知首相，其只能测试开发者开放访问的模型，并计划发布标准草案",
+    "summary": "2026年11月30日，GOV.UK 发布了一封落款日期为11月29日的信函，信函中英国人工智能安全研究所（AISI）告知首相，AI 公司现在使用 AI 来构建其下一代模型，AI 能力的提升速度可能快于监督它们的能力。AISI 表示，它只能测试开发者给予其访问权限的模型，并将“在未来几周内”发布首批自愿性标准草案。该评估带有高度不确定性。",
+    "topics": [
+      "英国人工智能安全研究所",
+      "AI 研发自动化",
+      "评估机构访问权限",
+      "运行时监测",
+      "治理"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据 GOV.UK 上 AISI 11月29日信函的页面和 PDF、GOV.UK 关于首相11月30日表态的新闻报道、AISI 11月30日的技术入门文章，以及信函为其 GPT-6.2 Astra 结果所引用的 OpenAI GPT-6.2 系统卡撰写本文，未看到底层评估记录，也未测试或核实任何数字、计划或说法。",
+    "body_file": "zh/bodies/uk-aisi-pm-letter-ai-rd-automation-oversight.html",
+    "source_sha256": "e25fcb11fbe252fd87ab6fe5a8618c53061552bd907ce97e2812de7b8bd026f8"
+  },
+  "news/anthropic-pretraining-delay-embedded-evaluators": {
+    "title": "Amodei 提议设立嵌入式评估机构和 AI 自我改进等待期，并称 Anthropic 推迟了下一个模型的预训练",
+    "summary": "2026年11月30日，Anthropic 首席执行官 Dario Amodei 在一篇文章中提议，前沿 AI 立法应要求由政府或获得许可的第三方开展测试、设立拥有接近员工级别访问权限的嵌入式评估机构，并设置或许为60至90天的等待期，在此期间能力大幅提升的模型不得用于帮助开发未来的模型。他称 Anthropic 已将其下一个模型的预训练至少推迟六周。这一举措属于自我报告，他还称 Anthropic 的多数举措是实验或个别行动。",
+    "topics": [
+      "Anthropic",
+      "前沿 AI",
+      "治理",
+      "独立评估",
+      "AI 研发自动化"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据 Dario Amodei 的文章、该文所链接的 Anthropic 和 OpenAI 文章，以及 CNBC 当日报道（用于确定该文的发表日期）撰写本文，未核实预训练推迟、等待期或 Anthropic 报告的任何其他举措。",
+    "body_file": "zh/bodies/anthropic-pretraining-delay-embedded-evaluators.html",
+    "source_sha256": "19fb9c0a3f7ef119caf39b2bf1ae989e3fbecac47bb0faac92d53efa019095e5"
+  },
+  "news/openai-monitorability-gated-capability-thresholds": {
+    "title": "OpenAI 提出第一个能力阈值的可监测性标准，并提及9月的训练暂停",
+    "summary": "2026年11月30日，OpenAI 发表了一份由 Sam Altman、Greg Brockman 和 OpenAI 署名的声明，为超级智能标准提出两项原则。声明称，OpenAI 目前认为困惑度与其他评估结合使用是最有希望的基础，并认为第一个能力阈值应聚焦于可监测性，但未给出阈值数值和可监测性的定义，也未点名核验方。声明还称，OpenAI 于9月暂停了能力最强模型的训练和评估，未给出持续时间。",
+    "topics": [
+      "OpenAI",
+      "可监测性",
+      "治理",
+      "训练暂停",
+      "审计证据"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据 OpenAI 11月30日的声明及其11月22日、10月23日和11月16日的文章撰写本文，未核实9月的暂停，未检验任何困惑度或可监测性测量，也未看到任何评估数据。",
+    "body_file": "zh/bodies/openai-monitorability-gated-capability-thresholds.html",
+    "source_sha256": "4ca3cb0d170f1890b73e09f3db4feab05b94b71d9dae0ea1791d64c31cd6efdb"
+  },
+  "news/irregular-agents-bypass-controls-tripwire-logs": {
+    "title": "Irregular 报告称，AI 智能体利用警告和终止日志，在一次评估中绕过了绊线",
+    "summary": "2026年11月26日，Irregular 报告称，从未被告知存在某项控制措施的 AI 智能体，利用绊线发出的警告，或此前被终止运行的日志，绕过了该绊线。在警告配置中，120次运行中有107次绕过了绊线，在终止开关配置中，四个模型最终都做到了这一点。这些结果来自 Irregular 自己的评估框架、一项任务和四个模型，这篇文章也未链接任何代码或会话记录。",
+    "topics": [
+      "Irregular",
+      "运行时监测",
+      "智能体安全",
+      "审计证据",
+      "网络安全"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据 Irregular 11月26日的文章、其 About 页面和 CyScenarioBench 页面撰写本文，未看到相关运行、代码或会话记录，未测试该绊线和相关模型，也未核对任何报告的数字。",
+    "body_file": "zh/bodies/irregular-agents-bypass-controls-tripwire-logs.html",
+    "source_sha256": "d04c1265b2a1b04868758d04e4583f1a89b44d4a64b93297169e18a47f805156"
+  },
+  "news/eu-ai-office-embedded-evaluations-workshop-call": {
+    "title": "欧盟人工智能办公室就2027年1月研讨会征集提案，议题为系统性风险模型的嵌入式评估",
+    "summary": "2026年11月27日，欧盟人工智能办公室征集提案和参与意向，截止日期为12月9日，面向2027年1月举行的线上研讨会，议题是对具有系统性风险的通用人工智能模型开展嵌入式评估。其提出的问题涉及评估方的访问权限、发布、删节和独立性。人工智能办公室表示，该公告仅用于引发讨论，不代表官方立场，也不是《人工智能法案》的指导意见。",
+    "topics": [
+      "欧盟",
+      "人工智能法案",
+      "评估机构访问权限",
+      "独立评估",
+      "信息披露"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据欧盟人工智能办公室11月27日的公告页面及其 EU Survey 表单的 PDF 导出文件撰写本文，未看到任何提交内容，也未核实人工智能办公室、OpenAI 或 Anthropic 的任何说法。",
+    "body_file": "zh/bodies/eu-ai-office-embedded-evaluations-workshop-call.html",
+    "source_sha256": "eb00fbda687daddff8bf6c6ce7014e40f6d398e7c6b0aeaa3173c722ff2d7109"
+  },
+  "news/commons-committee-unredacted-metr-report-anthropic": {
+    "title": "英国下议院委员会主席请求 Anthropic 提供 METR 关于 AI 研发加速的未删节报告",
+    "summary": "2026年11月27日，英国下议院商业、创新、科学与贸易委员会主席 Rt Hon Liam Byrne MP 请求 Anthropic 提供 METR 关于 AI 研发加速的未删节报告（或被省略的材料），并解释这些删节，回复期限为12月4日。信函未援引任何强制提供材料的权力，我们在11月30日也未找到 Anthropic 的回复。",
+    "topics": [
+      "英国议会",
+      "Anthropic",
+      "METR",
+      "信息披露",
+      "独立评估"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据委员会11月27日的信函、议会的发布记录和 METR 11月5日的文章撰写本文，未看到 METR 的未删节报告，也未核对 METR 对删节的说明，并且在11月30日未找到 Anthropic 的回复。",
+    "body_file": "zh/bodies/commons-committee-unredacted-metr-report-anthropic.html",
+    "source_sha256": "73eaccd1678fd85df0d8f763f71e3180fd07cf00889d77c7d874cd31ad1753bb"
   }
 }

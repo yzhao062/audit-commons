@@ -663,5 +663,35 @@
     "alt": "一块带有瑞士国徽的磨砂玻璃门牌，以四种语言和英语列出瑞士联邦名称，以及两个联邦机构：Bundesamt für Cybersicherheit BACS（英文名称为 National Cyber Security Centre NCSC）和 Eidgenössische Ausgleichskasse EAK。",
     "caption": "瑞士 Bundesamt für Cybersicherheit（BACS，英文名称为国家网络安全中心 NCSC）的楼宇标牌，摄于2025年5月4日。资料照片，由 Hadi 拍摄（CC0）；NCSC 于2026年11月24日确认了瑞士境内首批 AI 智能体网络攻击案例。",
     "source_sha256": "60b0bb918b6adbfbf9bb1159b79e27168468c503c8fa0421280fa1303f182493"
+  },
+  "burnham-swinney-nec-2026": {
+    "alt": "两名身穿深色西装的男子在写有“National Economic Council”字样和英国王室徽章的屏幕前握手：左侧男子深色头发、戴眼镜，佩戴红色罂粟花；右侧男子光头、戴眼镜，系紫色领带。",
+    "caption": "首相 Andy Burnham（左）与苏格兰首席部长 John Swinney 于2026年10月30日出席国家经济委员会（National Economic Council）。资料照片，由苏格兰政府拍摄（CC BY 4.0）；AI 安全研究所11月29日的信函即致 Burnham。",
+    "source_sha256": "0bea0e71595b446051d84fc44f994ced91203ee464999b14a0a27e6398cba378"
+  },
+  "takaichi-amodei-2025": {
+    "alt": "六人在浅色木质护墙板前站成一排，房间内摆放着米色椅子：左侧三名身穿西装的男子，其中第三位戴眼镜、系蓝色花纹领带；中间一名身穿淡紫色外套的女子；右侧两名身穿深色套装的女子。",
+    "caption": "Anthropic 首席执行官 Dario Amodei（左三）于2025年10月29日在东京首相官邸礼节性拜会日本首相高市早苗（中）。资料照片，由日本内阁官房拍摄（PDL 1.0，与 CC BY 4.0 兼容）；Amodei 在2026年11月30日的文章中称，Anthropic 推迟了下一个模型的预训练。",
+    "source_sha256": "5294f9b0da941237ea8e296b3916439485dbfdf0809d106c6a7e3e874aa783ba"
+  },
+  "son-altman-kantei-2025": {
+    "alt": "四名身穿深色西装的男子在浅色木质护墙板和一瓶花枝前并排站立、面带笑容：左侧是一位短棕发的年轻男子，右侧是三位年长男子。",
+    "caption": "OpenAI 首席执行官 Sam Altman（左）和软银的孙正义（左二）于2025年2月3日在东京首相官邸会见时任首相石破茂（左三）。资料照片，来自日本首相官邸网站（与 CC BY 4.0 兼容）；Altman 和 Greg Brockman 是 OpenAI 2026年11月30日声明的署名作者。",
+    "source_sha256": "4d64a19449bb35b6dad5a4f48eac18c50d69b5eef8f9696e38b0595a3b345ddd"
+  },
+  "dan-lahav-ibm-2019": {
+    "alt": "一名面带微笑的男子，短黑发，留着浅浅的胡茬，身穿蓝色青年布衬衫，别着一个小型夹式麦克风，坐在木质护墙板大厅里的皮质长椅上。",
+    "caption": "Dan Lahav 现为 Irregular 联合创始人兼首席执行官，图为他2019年11月21日以 IBM 研究员身份出席剑桥联合会（Cambridge Union）IBM Project Debater 活动。资料照片，由 IBM Research 拍摄（CC BY-ND 2.0），未经修改；Irregular 于2026年11月26日发布了其绊线研究。",
+    "source_sha256": "826d6fd3a8ef8792fe1a567c8510eace6c0efb945ceddb450c446a8bbd340b48"
+  },
+  "virkkunen-sioli-poland-2025": {
+    "alt": "身穿西装的人们在会议室里围坐成一圈，面向一块屏幕，屏幕上在“Digital Poland Association”标识下显示 Henna Virkkunen 和 Lucilla Sioli 的照片；前方一名男子和两名女子坐在扶手椅上交谈。",
+    "caption": "欧盟委员会执行副主席 Henna Virkkunen 与欧盟委员会人工智能和数字产业司司长 Lucilla Sioli 于2025年6月18日会见中东欧数字联盟（CEE Digital Coalition）和波兰数字协会（Digital Poland Association）。资料照片，© European Union, 2025，由 Mateusz Slodkowski 拍摄（CC BY 4.0）；欧盟人工智能办公室于2026年11月27日征集研讨会提案。",
+    "source_sha256": "24506658c90fdd45d18b2d75e42a48c3da8ef66bc5bb1c0a2cadc4f09c711e43"
+  },
+  "liam-byrne-portrait-2017": {
+    "alt": "一名光头、留着修剪整齐胡须的男子，身穿深色西装、浅蓝色衬衫，系藏青色针织领带，双臂交叉站在纯灰色背景前。",
+    "caption": "英国下议院商业、创新、科学和贸易委员会主席 Liam Byrne 议员的官方议会肖像，摄于2017年6月。照片由 Chris McAndrew 拍摄（CC BY 3.0）；Byrne 在2026年11月27日的信函中要求 Anthropic 提供 METR 报告的未删节版本。",
+    "source_sha256": "c704cf0ba104d0433223c605e30941bfd8efc801b5f4184ec8c30a5667618421"
   }
 }
