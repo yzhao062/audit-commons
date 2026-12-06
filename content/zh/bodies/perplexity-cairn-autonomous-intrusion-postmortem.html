@@ -1,0 +1,17 @@
+<section class="section">
+  <h2>Perplexity 报告了什么</h2>
+  <p>2026年12月2日，Perplexity <a href="https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker">发布了一份事后复盘</a>，介绍一次按其时间线发生在10月24日至11月8日（UTC）之间的攻击行动。据 Perplexity 称，一名攻击者使用开源的 <a href="https://github.com/oritera/Cairn">Cairn</a> 智能体框架运行一个自主智能体，探测其系统以获取云和 AI 服务凭证。Perplexity 后来在攻击者的服务器上发现了三个攻击工作区，三者的目标都是能够通过 Amazon Bedrock 调用两个前沿模型的凭证。探测在11月2日达到峰值，<a href="https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker">13分钟内约48,000次请求</a>。</p>
+  <p>Perplexity 称，其智能体平台 Perplexity Computer 于11月2日<a href="https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker">在应用日志中标记出了这些探测</a>。随后，Perplexity 将这些请求与云审计日志交叉核对，称核对确认 URL 校验和访问控制拦截了每一次试图访问内部服务或凭证的尝试。该文还补充说，CloudTrail 在14小时内记录了3,681次失败的 S3 查找，Perplexity 的结论是攻击者没有访问任何内部服务、客户的私有数据或平台机密。</p>
+</section>
+<section class="section">
+  <h2>暴露的服务器里有什么</h2>
+  <p>Perplexity 称，若干探测请求都指向同一台外部服务器，其公开的目录中存放着<a href="https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker">超过10,000个文件</a>，其中包括针对 Perplexity 以及另外两家机构、仍在运行的攻击行动工作区。该文称这两家机构为 Company A 和 Company B，且没有点名。据其介绍，Cairn 把一次攻击行动记录为由事实（观察结果）和任务（Cairn 称之为 intent，即意图）构成的图，每个任务引用先前的事实，并把其结论记录为一条新的事实。</p>
+  <p>只有 Company A 的目录仍保留着完整的任务图。Perplexity 称，在这份任务图中，工作智能体在19.5小时内自行创建了276个后续任务，后续任务引用了先前的事实，其中包括一些已被记录为死路的分支。</p>
+  <p>关于另外两家机构，Perplexity 称，Company A 一侧的攻击行动取得了一名客户工作区的管理控制权，Company B 一侧的攻击行动则在一个演示环境中部署了命令执行器。据其称，没有任何一次攻击行动达到 Bedrock 目标，它已于11月4日通知两家机构的安全团队。这一说法部分依赖攻击方智能体自己压缩记录的事实，Perplexity 提醒这些事实可能误读响应或夸大局部访问权限。</p>
+</section>
+<section class="section">
+  <h2>证据的局限</h2>
+  <p>这份事后复盘由当事方自行发布，且把检测之功归于自家产品。Audit Commons 未看到日志或回收的文件，截至12月5日，该文也没有链接这两者。我们没有找到独立确认，也没有找到两家机构或 Cairn 维护者的回应。BleepingComputer <a href="https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/">12月2日的报道</a>和 CSO Online <a href="https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html">12月3日的报道</a>转述了 Perplexity 的说法，其中没有两家机构中任何一方的表态。12月5日，我们在 Cairn 代码库的 GitHub issue 中搜索“Perplexity”，没有搜到任何结果。</p>
+  <p>Perplexity 称，它在该服务器上的发现<a href="https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker">“几乎可以肯定只是一次更大行动的一小部分”</a>（almost certainly only one slice of a larger operation）。Perplexity 没有用回收的凭证去测试第三方系统，操作者的目的也不明。</p>
+  <p>我们的编辑部解读：日志在双方都起到了证据作用，攻击者的任务记录用于还原其尝试过什么，防守方的审计日志用于说明其触及了什么，审计人员应当要求查看这些日志。</p>
+</section>

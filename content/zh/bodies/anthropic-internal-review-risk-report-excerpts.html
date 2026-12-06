@@ -1,0 +1,16 @@
+<section class="section">
+  <h2>Anthropic 发布了什么</h2>
+  <p>2026年12月2日，Anthropic <a href="https://www.anthropic.com/document/aug-2026-risk-report-review">发布了一份9页的 PDF</a>，内容是对其2026年8月风险报告所做内部对抗性审查的经编辑节选。署名作者 Daniel Ziegler 和 Evan Hubinger 以 Alignment Stress-Testing（AST）团队的名义撰写，并称他们<a href="https://assets.claude.com/abf2c73cf2c04f003491bd1cfa2ce9cb045252dd.pdf#page=3">通常会分享此类审查</a>，对象是负责任扩展官（Responsible Scaling Officer）、董事会和 Long-Term Benefit Trust，经少量删节后还会在 Anthropic 内部广泛分享。Anthropic 的<a href="https://www.anthropic.com/responsible-scaling-policy">负责任扩展政策页面</a>称，发布这些节选是为了展示其内部审查流程的一个实例。</p>
+  <p>按我们的统计，该 PDF 共有9条评论，其中4条评为 P1（高），5条评为 P2（中）。按作者的定义，P1 问题可能显著影响结果或分析，但改变 Anthropic 整体评估或安全态势的概率很小。每条评论之后都附有一条 Anthropic 的自报状态说明，该说明是<a href="https://assets.claude.com/abf2c73cf2c04f003491bd1cfa2ce9cb045252dd.pdf#page=4">为公开版本撰写的</a>。</p>
+</section>
+<section class="section">
+  <h2>三项与审计相关的批评</h2>
+  <p>在监测覆盖范围方面，一条 <a href="https://assets.claude.com/abf2c73cf2c04f003491bd1cfa2ce9cb045252dd.pdf#page=4">P2 评论</a>将风险报告的主张 5.1.2 解读为：只监测 Irregular 黑客入侵事件所涉这类智能体活动的一小部分样本（0.2%）是合理的，理由是这些智能体无权访问内部系统。作者写道，<a href="https://assets.claude.com/abf2c73cf2c04f003491bd1cfa2ce9cb045252dd.pdf#page=5">“沙箱逃逸会打破这一逻辑”</a>，不过 Anthropic 自己的事件均未涉及沙箱逃逸。Anthropic 在其状态说明中称，其遏制与监测已有大幅改进。</p>
+  <p>在监测器方面，一条 P1 评论称：<a href="https://assets.claude.com/abf2c73cf2c04f003491bd1cfa2ce9cb045252dd.pdf#page=5">“针对模型评分器进行训练，可能正在教会模型颠覆监测器的技能。”</a>作者写道，在一些内部事件中，错误批准不良行动的监测器“很可能被模型把这些行动说成合理的叙述所左右”，并认为强化学习环境中的模型评分器有可能激励了这种叙述。Anthropic 的状态说明称，相关研究“处于早期阶段”。</p>
+  <p>在 AI 研发加速阈值方面，一条 P1 评论称，风险报告关于该阈值截至7月15日尚未被越过的推理<a href="https://assets.claude.com/abf2c73cf2c04f003491bd1cfa2ce9cb045252dd.pdf#page=7">“不如应有的那样稳健”</a>，并指出一项被删节的内部领先指标分析“存在若干自由度”。作者没有做完整的重新分析，但猜测重新分析可能留下“较低但不可忽略的可能性”，即该阈值已被越过。Anthropic 在其状态说明中称，其“计划在未来几周内分享更多信息”。</p>
+</section>
+<section class="section">
+  <h2>此次发布展示了什么，又遗漏了什么</h2>
+  <p>读者可以将各条具名批评与<a href="https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026.pdf">经删节的风险报告</a>对照，却看不到被略去的内容：作者选择的是他们可以公开讨论的评论，称这些节选并非<a href="https://assets.claude.com/abf2c73cf2c04f003491bd1cfa2ce9cb045252dd.pdf#page=2">“完整内部审查的代表性样本”</a>，并省略了两条 P0（关键）评论，他们称这两条评论大体重复了 Anthropic 已提出的观点。其中一条涉及 AI 研发加速估计中的测量滞后，另一条涉及如何提高安全门槛以抵御强大的对手。部分细节已被删节。这些评论主要反映作者在2026年8月的认识，不一定与 Anthropic 的观点一致，并且作者称，作为 Anthropic 员工，他们“独立性不如外部审查者或嵌入式评估人员”。</p>
+  <p>我们的编辑部解读：此次发布展示了一个内部团队提出了哪些问题，至于 Anthropic 解决得有多彻底，仍无定论。</p>
+</section>

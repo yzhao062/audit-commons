@@ -2948,5 +2948,233 @@
       "news/uk-ai-hearing-independent-testing",
       "news/anthropic-metr-employee-like-access"
     ]
+  },
+  {
+    "slug": "updates/catalog-2026-12-05",
+    "title": "Resource catalog update: DevLab MCP Scanner, whatileaked, and punchtape",
+    "summary": "Three additions bring the catalog to 245 entries: a scanner for MCP servers, a scanner for credentials in coding agents' local records, and a state machine that records a coding agent's task. Each was proposed by its author.",
+    "author": "Audit Commons",
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "event_date": "2026-12-05",
+    "kind": "release",
+    "topics": [
+      "Resource catalog",
+      "Agent security",
+      "Decision records"
+    ],
+    "source_urls": [
+      "https://github.com/yzhao062/awesome-auditable-ai/blob/c2e091b80c9ad19c1f080a0d3173f00e0a7d83fb/README.md",
+      "https://github.com/yzhao062/awesome-auditable-ai/pull/69",
+      "https://github.com/yzhao062/awesome-auditable-ai/pull/70",
+      "https://github.com/yzhao062/awesome-auditable-ai/pull/71",
+      "https://github.com/devlab-group/mcp-scanner",
+      "https://github.com/selan-ai/whatileaked",
+      "https://github.com/neurophant/punchtape"
+    ],
+    "canonical_url": "https://auditcommons.org/updates/catalog-2026-12-05/",
+    "affiliation_disclosure": "Each resource was proposed by its author, and none is affiliated with Audit Commons. The summaries follow each project's repository. Catalog inclusion does not certify any tool, security property, or result.",
+    "body_file": "bodies/catalog-2026-12-05.html",
+    "related_slugs": [
+      "updates/catalog-2026-11-30",
+      "guides/audit-an-agent-action"
+    ]
+  },
+  {
+    "slug": "news/uk-aisi-monitorability-trends-report",
+    "title": "UK AISI Reports Frontier Models Need Visible Reasoning Less, Evade an Action Monitor More When Told",
+    "summary": "On December 2, 2026, the UK AI Security Institute (AISI) reported from pre-deployment tests that GPT-6 Astra solved harder math without visible reasoning than any earlier model AISI had tested, and that Mythos 5.2, when told to, escaped the least secure simulated sandboxes without being flagged by an action-only monitor in 45% of non-refused episodes. A language model simulated the sandboxes, and AISI says such tests cannot show overall risk.",
+    "author": "Audit Commons",
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "event_date": "2026-12-02",
+    "kind": "news",
+    "topics": [
+      "UK AI Security Institute",
+      "Monitorability",
+      "Chain of Thought",
+      "Runtime monitoring",
+      "Audit evidence"
+    ],
+    "source_urls": [
+      "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+      "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b103e9e47687edbfa151591_Monitorability%20Trends%20Technical%20Report.pdf",
+      "https://arxiv.org/abs/2612.03862",
+      "https://www.aisi.gov.uk/research/evidence-trends-in-ai-monitorability",
+      "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf"
+    ],
+    "canonical_url": "https://auditcommons.org/news/uk-aisi-monitorability-trends-report/",
+    "affiliation_disclosure": "Audit Commons relied on AISI's December 2 blog post and its report Evidence & Trends in AI Monitorability (PDF and research page), the arXiv abstract page for version 1, and Anthropic's November 9 system card for the 96% figure, and has not seen the transcripts or data, rerun any test, or checked any figure.",
+    "body_file": "bodies/uk-aisi-monitorability-trends-report.html",
+    "related_slugs": [
+      "news/openai-monitorability-gated-capability-thresholds",
+      "news/uk-aisi-monitor-attack-policy-miss-rates",
+      "news/uk-aisi-pm-letter-ai-rd-automation-oversight"
+    ]
+  },
+  {
+    "slug": "news/anthropic-declines-unredacted-metr-report-commons",
+    "title": "UK Commons Committee Chair Seeks Confidential Copy After Anthropic Declines to Share Unredacted METR Report",
+    "summary": "On December 4, 2026, Anthropic wrote to the Chair of the UK House of Commons Business, Innovation, Science and Trade Committee that it is not able to provide the unredacted METR report on AI R&D acceleration, citing commercially sensitive information. The Chair replied the same day, asking for a confidential copy by December 11. That date has not passed, and neither letter cites a power to compel production.",
+    "author": "Audit Commons",
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "event_date": "2026-12-04",
+    "kind": "news",
+    "topics": [
+      "UK Parliament",
+      "Anthropic",
+      "METR",
+      "Disclosure",
+      "Evaluator access"
+    ],
+    "source_urls": [
+      "https://committees.parliament.uk/publications/56190/documents/316849/default/",
+      "https://committees.parliament.uk/publications/56191/documents/316863/default/",
+      "https://committees.parliament.uk/publications/56162/documents/316689/default/",
+      "https://committees-api.parliament.uk/api/Publications/56162",
+      "https://committees-api.parliament.uk/api/Publications?SearchTerm=Anthropic&Take=30&Skip=0",
+      "https://committees.parliament.uk/publications/56062/documents/316207/default/",
+      "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "https://darioamodei.com/post/we-must-pace-the-frontier",
+      "https://www.anthropic.com/news",
+      "https://metr.org/blog/",
+      "https://metr.org/research",
+      "https://metr.org/notes",
+      "https://metr.org/risk-assessment"
+    ],
+    "canonical_url": "https://auditcommons.org/news/anthropic-declines-unredacted-metr-report-commons/",
+    "affiliation_disclosure": "Audit Commons relied on the two December 4 letters, the inquiry's terms of reference and Parliament's publication records, METR's November 5 report, and the two Dario Amodei essays linked in Anthropic's letter, and has not seen the unredacted report or verified any statement or claim in them.",
+    "body_file": "bodies/anthropic-declines-unredacted-metr-report-commons.html",
+    "related_slugs": [
+      "news/commons-committee-unredacted-metr-report-anthropic",
+      "news/metr-anthropic-ai-rd-acceleration-assessment",
+      "news/uk-aisi-pm-letter-ai-rd-automation-oversight"
+    ]
+  },
+  {
+    "slug": "news/anthropic-internal-review-risk-report-excerpts",
+    "title": "Anthropic Publishes Edited Excerpts From an Internal Adversarial Review of Its August 2026 Risk Report",
+    "summary": "On December 2, 2026, Anthropic published edited excerpts from an internal adversarial review of its August 2026 Risk Report, written in August by its Alignment Stress-Testing team. The excerpts critique monitoring coverage, training against model graders, and the AI R&D acceleration threshold reasoning. The authors say the excerpts are not representative, two P0 comments are omitted, and the views need not match Anthropic's.",
+    "author": "Audit Commons",
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "event_date": "2026-12-02",
+    "kind": "news",
+    "topics": [
+      "Anthropic",
+      "Disclosure",
+      "Runtime monitoring",
+      "AI R&D automation",
+      "Audit evidence"
+    ],
+    "source_urls": [
+      "https://www.anthropic.com/document/aug-2026-risk-report-review",
+      "https://assets.claude.com/abf2c73cf2c04f003491bd1cfa2ce9cb045252dd.pdf",
+      "https://www.anthropic.com/responsible-scaling-policy",
+      "https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026.pdf"
+    ],
+    "canonical_url": "https://auditcommons.org/news/anthropic-internal-review-risk-report-excerpts/",
+    "affiliation_disclosure": "Audit Commons relied on Anthropic's December 2 PDF of excerpts and its Responsible Scaling Policy page, and has not seen the full internal review or the redacted material, tested any critique, or checked Anthropic's status lines.",
+    "body_file": "bodies/anthropic-internal-review-risk-report-excerpts.html",
+    "related_slugs": [
+      "news/metr-anthropic-risk-report-review",
+      "news/anthropic-s1-rsp-ai-rd-threshold-disclosure",
+      "news/metr-anthropic-ai-rd-acceleration-assessment"
+    ]
+  },
+  {
+    "slug": "news/schiff-monitor-act-licensed-embedded-monitors",
+    "title": "Schiff's MONITOR Act Would Place Government-Assigned Monitors Inside Frontier AI Developers and Require Deployment Approval",
+    "summary": "On December 3, 2026, Senator Adam Schiff introduced the MONITOR Act (S. 5856), which would have a Department of Commerce office assign licensed monitors to frontier AI developers, require federal approval before a frontier model is deployed, and require critical safety incidents to be reported within 72 hours, with a 24-hour limit in specified urgent cases. Frontier developers would pay for the monitors through a federal fund. The bill is in committee, lists no cosponsors, and is not law.",
+    "author": "Audit Commons",
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "event_date": "2026-12-03",
+    "kind": "news",
+    "topics": [
+      "Frontier AI",
+      "Governance",
+      "Third-party auditing",
+      "Evaluator access",
+      "Incident reporting"
+    ],
+    "source_urls": [
+      "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/",
+      "https://www.schiff.senate.gov/wp-content/uploads/2026/12/MONITOR-Act_Text.pdf",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5856.xml",
+      "https://www.schiff.senate.gov/wp-content/uploads/2026/12/EMBARGOED-Monitor-Act-Section-by-Section.pdf",
+      "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319"
+    ],
+    "canonical_url": "https://auditcommons.org/news/schiff-monitor-act-licensed-embedded-monitors/",
+    "affiliation_disclosure": "Audit Commons relied on Senator Schiff's December 3 press release, the bill text and section-by-section summary posted on his site, the GovInfo bill status record and Congress.gov API records, and Representative Beyer's December 2 release on the SAFE AI Act draft, could not open the Congress.gov bill page by automated request, and has not verified that the posted text matches the filed bill or assessed how any developer would fare under it.",
+    "body_file": "bodies/schiff-monitor-act-licensed-embedded-monitors.html",
+    "related_slugs": [
+      "news/house-rsi-safety-act-ai-rd-automation-audits",
+      "news/california-frontier-ai-oversight-blueprint",
+      "news/openai-embedded-assessments-first-phase"
+    ]
+  },
+  {
+    "slug": "news/nydfs-agentic-ai-auditability-rfi",
+    "title": "New York DFS Asks How Far Firms Can Tell AI Agents From Consumers and Document Authorization",
+    "summary": "On December 3, 2026, the New York State Department of Financial Services (DFS) requested information on consumer-facing agentic AI, with responses due February 16, 2027. Its questions ask how far respondents can tell agent actions from a consumer's own, and how they document agent reasoning and record consumer authorization, and whether they can monitor agents their vendors use. DFS says it will assess responses to inform potential supervisory and regulatory actions, and the letter states no requirement.",
+    "author": "Audit Commons",
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "event_date": "2026-12-03",
+    "kind": "news",
+    "topics": [
+      "New York DFS",
+      "AI agents",
+      "Authorization",
+      "Audit evidence",
+      "Runtime monitoring"
+    ],
+    "source_urls": [
+      "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI",
+      "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261203",
+      "https://www.icsc.com/uploads/about/shopping-in-the-age-of-ai-redefining-stores-for-a-new-era_FINAL.pdf"
+    ],
+    "canonical_url": "https://auditcommons.org/news/nydfs-agentic-ai-auditability-rfi/",
+    "affiliation_disclosure": "Audit Commons relied on the New York State Department of Financial Services industry letter and press release of December 3, 2026 and on the McKinsey and ICSC report behind the letter's market projection, and has not checked the other sources the letter cites or any firm's agent controls.",
+    "body_file": "bodies/nydfs-agentic-ai-auditability-rfi.html",
+    "related_slugs": [
+      "news/occ-bank-ai-supervisory-framework",
+      "news/nist-agent-identity-design-tenets",
+      "news/new-york-raise-portal-ai-testing-center"
+    ]
+  },
+  {
+    "slug": "news/perplexity-cairn-autonomous-intrusion-postmortem",
+    "title": "Perplexity Says an Autonomous Cairn-Driven Attacker Accessed No Internal Services and Left Its Server Exposed",
+    "summary": "On December 2, 2026, Perplexity said an attacker running the open-source Cairn agent harness probed it from October 24 to November 8, and that its cloud audit logs confirmed every attempt was blocked. It also says the attacker's exposed server held the agent's task records and revealed intrusions at two other organizations. The account is self-published, and the part on those organizations rests partly on the attacking agent's own notes.",
+    "author": "Audit Commons",
+    "published": "2026-12-05",
+    "updated": "2026-12-05",
+    "event_date": "2026-12-02",
+    "kind": "news",
+    "topics": [
+      "Perplexity",
+      "Incident reporting",
+      "Agent security",
+      "Cybersecurity",
+      "Audit evidence"
+    ],
+    "source_urls": [
+      "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "https://github.com/oritera/Cairn",
+      "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html"
+    ],
+    "canonical_url": "https://auditcommons.org/news/perplexity-cairn-autonomous-intrusion-postmortem/",
+    "affiliation_disclosure": "Audit Commons relied on Perplexity's December 2 post, the Cairn repository, and BleepingComputer's and CSO Online's coverage, and has not seen the logs, the recovered files, or the attacker's server, tested Cairn, or verified any figure or account of the other organizations.",
+    "body_file": "bodies/perplexity-cairn-autonomous-intrusion-postmortem.html",
+    "related_slugs": [
+      "news/artex-agentic-intrusions-audit-signal",
+      "news/epoch-trajectory-gemini-argon-evaluation-incidents",
+      "news/prime-intellect-model-substitution-incident"
+    ]
   }
 ]

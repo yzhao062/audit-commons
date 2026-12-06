@@ -1,0 +1,10 @@
+<section class="section">
+  <h2>新增三项</h2>
+  <p>我们的<a href="/zh/resources/">资源目录</a>现收录245项：新增两个安全扫描器和一个记录编程智能体任务的工具，没有删除项。</p>
+  <ul>
+    <li><a href="/zh/resources/?q=DevLab%20MCP%20Scanner"><strong>DevLab MCP Scanner</strong></a>：面向 MCP 服务器的静态与在线扫描器，追踪工具输入流向命令、文件和网络汇点的路径，并检查远程服务器是否执行身份验证。必需的分析器失败时，扫描结果为 <code>UNKNOWN</code>；公开仓库是社区版，私有的审计版先获得新的检测规则。<a href="https://github.com/devlab-group/mcp-scanner">代码</a>。</li>
+    <li><a href="/zh/resources/?q=whatileaked"><strong>whatileaked</strong></a>：离线扫描器，检查七种编程智能体的本地会话记录、提示历史和指令文件中的凭据。它的 <code>wipe</code> 命令不改动 opencode 和 Kilo Code 的数据库；开发它的 Selan 出售一款脱敏代理。<a href="https://github.com/selan-ai/whatileaked">代码</a>。</li>
+    <li><a href="/zh/resources/?q=punchtape"><strong>punchtape</strong></a>：记录编程智能体任务的状态机，运行智能体声明的检查，并封存一个带校验和的完成记录。它的日志位于智能体的工作区内，哈希不带密钥，因此要得到独立的判断，需要在智能体无法触及的环境中运行 <code>punchtape --verify</code>。<a href="https://github.com/neurophant/punchtape">代码</a>。</li>
+  </ul>
+  <p>每个项目都由其作者向<a href="https://github.com/yzhao062/awesome-auditable-ai">配套列表</a>提出。12月5日，列表维护者对照各项目的代码核查条目并作修改后，合并了第<a href="https://github.com/yzhao062/awesome-auditable-ai/pull/69">69</a>号（DevLab MCP Scanner）、第<a href="https://github.com/yzhao062/awesome-auditable-ai/pull/70">70</a>号（whatileaked）和第<a href="https://github.com/yzhao062/awesome-auditable-ai/pull/71">71</a>号（punchtape）拉取请求，本页摘要依据这些修改撰写。</p>
+</section>

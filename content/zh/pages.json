@@ -1345,5 +1345,101 @@
     "affiliation_disclosure": "Audit Commons 依据委员会11月27日的信函、议会的发布记录和 METR 11月5日的文章撰写本文，未看到 METR 的未删节报告，也未核对 METR 对删节的说明，并且在11月30日未找到 Anthropic 的回复。",
     "body_file": "zh/bodies/commons-committee-unredacted-metr-report-anthropic.html",
     "source_sha256": "73eaccd1678fd85df0d8f763f71e3180fd07cf00889d77c7d874cd31ad1753bb"
+  },
+  "updates/catalog-2026-12-05": {
+    "title": "资源目录更新：DevLab MCP Scanner、whatileaked 和 punchtape",
+    "summary": "新增三项后，目录达到245项：一个面向 MCP 服务器的扫描器，一个检查编程智能体本地记录中凭据的扫描器，以及一个记录编程智能体任务的状态机。每一项都由其作者提出。",
+    "topics": [
+      "资源目录",
+      "智能体安全",
+      "决策记录"
+    ],
+    "affiliation_disclosure": "每项资源都由其作者提出，均与 Audit Commons 无关联。摘要依据各项目的代码仓库撰写。收录进目录不代表认证任何工具、安全特性或结果。",
+    "body_file": "zh/bodies/catalog-2026-12-05.html",
+    "source_sha256": "a2904a71bf75a7f9e716fe82e2abeee6b2cc1e95f2ed83f31227e916a65ad264"
+  },
+  "news/uk-aisi-monitorability-trends-report": {
+    "title": "英国 AISI 报告称，前沿模型对可见推理的需求减少，被要求时更常规避行动监测器",
+    "summary": "2026年12月2日，英国人工智能安全研究所（AISI）根据部署前测试报告称，GPT-6 Astra 在没有可见推理的情况下解出的数学题，比 AISI 此前测试过的任何模型都更难，而 Mythos 5.2 在被要求时，在安全性最低的模拟沙箱中，于模型未拒绝执行的回合里有45%逃逸成功，且未被仅看行动的监测器标记。沙箱由语言模型模拟，AISI 称这类测试无法说明总体风险。",
+    "topics": [
+      "英国人工智能安全研究所",
+      "可监测性",
+      "思维链",
+      "运行时监测",
+      "审计证据"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据 AISI 12月2日的博客文章及其报告 Evidence & Trends in AI Monitorability（PDF 和研究页面）、arXiv 第1版的摘要页，以及 Anthropic 11月9日的系统卡（用于96%这一数字）撰写本文，未看到相关记录或数据，也未重新运行任何测试或核对任何数字。",
+    "body_file": "zh/bodies/uk-aisi-monitorability-trends-report.html",
+    "source_sha256": "fc38d6d18c0dd408c0706357da675341fca6f18e03aba363838c935e6b87d6f0"
+  },
+  "news/anthropic-declines-unredacted-metr-report-commons": {
+    "title": "英国下议院委员会主席在 Anthropic 拒绝提供未删节的 METR 报告后请求保密副本",
+    "summary": "2026年12月4日，Anthropic 致函英国下议院商业、创新、科学与贸易委员会主席，称无法提供 METR 关于 AI 研发加速的未删节报告，理由是其中含有商业敏感信息。主席当天回信，请求最迟于12月11日提供一份保密副本。该日期尚未到来，且两封信函都没有援引强制提供材料的权力。",
+    "topics": [
+      "英国议会",
+      "Anthropic",
+      "METR",
+      "信息披露",
+      "评估机构访问权限"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据两封12月4日的信函、该调查的职权范围和议会的发布记录、METR 11月5日的报告，以及 Anthropic 信函所链接的 Dario Amodei 的两篇文章撰写本文，未看到未删节的报告，也未核实其中的任何声明或说法。",
+    "body_file": "zh/bodies/anthropic-declines-unredacted-metr-report-commons.html",
+    "source_sha256": "8aabff752ee70e617b7a68447c8b1a969b5e7ad669aad9bf21e3991695649f9f"
+  },
+  "news/anthropic-internal-review-risk-report-excerpts": {
+    "title": "Anthropic 发布其2026年8月风险报告内部对抗性审查的经编辑节选",
+    "summary": "2026年12月2日，Anthropic 发布了对其2026年8月风险报告所做内部对抗性审查的经编辑节选，该审查由其 Alignment Stress-Testing 团队于8月撰写。节选批评了监测覆盖范围、针对模型评分器的训练，以及 AI 研发加速阈值的推理。作者称，这些节选不具代表性，两条 P0 评论已被省略，且这些观点不一定与 Anthropic 的观点一致。",
+    "topics": [
+      "Anthropic",
+      "信息披露",
+      "运行时监测",
+      "AI 研发自动化",
+      "审计证据"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据 Anthropic 12月2日发布的节选 PDF 及其负责任扩展政策页面撰写本文，未看到完整的内部审查或被删节的内容，也未测试任何批评或核实 Anthropic 的状态说明。",
+    "body_file": "zh/bodies/anthropic-internal-review-risk-report-excerpts.html",
+    "source_sha256": "d5f18e4a8826356599daa224169c23f7c5c0ec6992c3b3f9e5c6b0943362b016"
+  },
+  "news/schiff-monitor-act-licensed-embedded-monitors": {
+    "title": "Schiff 的 MONITOR Act 法案拟在前沿 AI 开发者内部派驻政府指派的监督机构，并要求部署审批",
+    "summary": "2026年12月3日，参议员 Adam Schiff 提出了 MONITOR Act（S. 5856）。该法案拟由商务部下设的一个办公室向前沿 AI 开发者指派持牌监督机构，要求前沿模型部署前获得联邦批准，并要求在72小时内报告关键安全事件，在法案列明的紧急情形下最迟须在24小时内报告。前沿 AI 开发者将通过一项联邦基金为监督机构付费。该法案已交由委员会审议，没有列出共同提案人，尚非法律。",
+    "topics": [
+      "前沿 AI",
+      "治理",
+      "第三方审计",
+      "评估机构访问权限",
+      "事件报告"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据参议员 Schiff 12月3日的新闻稿、其网站上发布的法案文本和逐条摘要，GovInfo 的法案状态记录和 Congress.gov API 的记录，以及众议员 Beyer 12月2日关于 SAFE AI Act 草案的新闻稿撰写本文，无法通过自动化请求打开 Congress.gov 的法案页面，也未核实所发布的文本与已提交的法案是否一致，或评估任何开发者在该法案下的合规情况。",
+    "body_file": "zh/bodies/schiff-monitor-act-licensed-embedded-monitors.html",
+    "source_sha256": "1755041e1dcf5c61810319581497ca53d61c81d089a72d6ebcd9b7ef5fb0553a"
+  },
+  "news/nydfs-agentic-ai-auditability-rfi": {
+    "title": "纽约州 DFS 询问企业在多大程度上能够区分 AI 智能体与消费者并记录授权",
+    "summary": "2026年12月3日，纽约州金融服务部（DFS）就面向消费者的智能体式 AI 征询信息，回复截止日期为2027年2月16日。函件的问题询问回复者在多大程度上能够区分智能体的行动与消费者自己的行动，如何记录智能体的推理和消费者的授权，以及能否监测其供应商所使用的智能体。DFS 称将评估回复，为可能采取的监督和监管行动提供参考，函件中未规定任何要求。",
+    "topics": [
+      "纽约州 DFS",
+      "AI 智能体",
+      "授权机制",
+      "审计证据",
+      "运行时监测"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据纽约州金融服务部2026年12月3日的行业函件和新闻稿，以及函件所引市场预测背后的 McKinsey 与 ICSC 报告撰写本文，未核对函件引用的其他来源或任何企业的智能体控制措施。",
+    "body_file": "zh/bodies/nydfs-agentic-ai-auditability-rfi.html",
+    "source_sha256": "9ab73cd4e01be2cfe0ab425af9d74e0a42a3fb24e92a9420904c48dc9c45738e"
+  },
+  "news/perplexity-cairn-autonomous-intrusion-postmortem": {
+    "title": "Perplexity 称，由 Cairn 驱动的自主攻击者未访问任何内部服务，并让自己的服务器暴露在外",
+    "summary": "2026年12月2日，Perplexity 表示，一名使用开源 Cairn 智能体框架的攻击者在10月24日至11月8日期间探测了其系统，其云审计日志确认每一次尝试都被拦截。Perplexity 还称，攻击者暴露的服务器上存有该智能体的任务记录，并显示另外两家机构也遭到入侵。该说法由当事方自行发布，关于这两家机构的内容部分依赖攻击方智能体自己的记录。",
+    "topics": [
+      "Perplexity",
+      "事件报告",
+      "智能体安全",
+      "网络安全",
+      "审计证据"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据 Perplexity 12月2日的文章、Cairn 代码库以及 BleepingComputer 和 CSO Online 的报道撰写本文，未看到日志、回收的文件或攻击者的服务器，也未测试 Cairn，或核实任何数字及关于另外两家机构的说法。",
+    "body_file": "zh/bodies/perplexity-cairn-autonomous-intrusion-postmortem.html",
+    "source_sha256": "11feeb70b39c305f989bc9a1907954d736be9e95b14bea30800fc2f516e0eb42"
   }
 }

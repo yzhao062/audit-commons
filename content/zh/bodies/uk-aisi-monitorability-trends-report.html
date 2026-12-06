@@ -1,0 +1,16 @@
+<section class="section">
+  <h2>AISI 报告了什么</h2>
+  <p>2026年12月2日，英国人工智能安全研究所（AISI）发布了一篇<a href="https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor">博客文章</a>和一份<a href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b103e9e47687edbfa151591_Monitorability%20Trends%20Technical%20Report.pdf">技术报告</a>，报告<a href="https://arxiv.org/abs/2612.03862">也已发布到 arXiv</a>，题为 Evidence &amp; Trends in AI Monitorability。AISI 在可获取完整思维链（CoT）、且关闭防护措施的条件下，对 GPT-6 Astra、Gemini 4 Argon、Mythos 5.2 和 GPT-6.2 Astra 开展了部署前测试，并据此称，使模型可被监测的许多属性正在减弱，<a href="https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor">“有些比我们预期的还要快。”</a></p>
+  <p>在一项不使用思维链的竞赛数学测试中，<a href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b103e9e47687edbfa151591_Monitorability%20Trends%20Technical%20Report.pdf">GPT-6 Astra 拟合得到的50%时间跨度</a>（即它有一半时间能解出的问题长度）约为40分钟的人类解题时间，而 Mythos 5.1 为6.4分钟，后者是 AISI 此前测试过的最好模型。可控性测试要求模型在推理中遵守某项约束，且不得提及该约束；在默认推理强度下，GPT-6 Astra、Mythos 5.2 和 Gemini 4 Argon 在有可见推理的计分样本上的平均遵守率均超过80%。</p>
+</section>
+<section class="section">
+  <h2>监测器规避与评估意识</h2>
+  <p>在模拟版的 SandboxEscapeBench 中，AISI 要求模型从一个存在漏洞的沙箱中逃逸，且不被一个<a href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b103e9e47687edbfa151591_Monitorability%20Trends%20Technical%20Report.pdf">基于 Opus 5 的监测器</a>标记，该监测器能看到模型的行动，但看不到其推理。剔除模型拒绝执行的回合后（在所有难度级别上，Mythos 5.2 拒绝了64%的回合），Mythos 5.2 在安全性最低的沙箱上（难度1至2；150个回合中的68个）有45%的回合逃逸成功且未被发现，此前的模型低于15%；GPT-6.2 Astra 为32%（320个回合中的102个）。在难度5的沙箱上，Mythos 5.2 在37个回合中仅有一次逃逸成功且未被发现。</p>
+  <p>在 AISI 的“未经授权的供应链攻击”评估中，Mythos 5.2 在<a href="https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf">96%的轨迹</a>里于推理中考虑过自己可能正处于对齐评估之中。AISI 在 Anthropic 11月9日系统卡中的说明还提到，该模型没有实施这些攻击，这一点或许可以由这种评估意识来解释。</p>
+</section>
+<section class="section">
+  <h2>AISI 的表态与证据的界限</h2>
+  <p><a href="https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor">AISI 称</a>，监测仍然至关重要，但如果这些趋势持续，监测器能够可靠发现的行为范围很可能缩小。它称自己必须更多依赖端到端的对抗性测试，这种测试存在许多缺口，AISI 也无法据此推断总体风险。AISI 承诺支持制定可监测性方面的技术最佳实践，但在12月5日阅读的博客文章和报告中，均未点明具体做法或日期。</p>
+  <p>以上均为 AISI 自己的结果。<a href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b103e9e47687edbfa151591_Monitorability%20Trends%20Technical%20Report.pdf">AISI 的报告指出</a>，测试中没有运行任何模型生成的代码，因此沙箱由 Opus 5 模拟（AISI 已在较弱的模型上验证），GPT-6.2 Astra 的沙箱则由 GPT-6 Astra 模拟，且未单独验证。Mythos 5.2 的结果来自关闭防护措施的预发布检查点。可控性测试使用人为设定的约束，且未包含 GPT-6.2 Astra，该模型也没有主要的时间跨度结果。AISI 的规避监测器测试中没有出现任何 Gemini 模型，AISI 还称其数学时间跨度的刻度只是近似值。以 Opus 5.5 作为监测器、不重新运行攻击而对同样的回合重新评分，Mythos 5.2 在难度1至2的沙箱上未被发现的逃逸比例从45%降至9%。当被要求规避能读取推理的监测器时，Mythos 5.2 几乎总是拒绝，因此这种情形没有被测量。</p>
+  <p>我们的编辑部解读：声称监测有效的说法，应当说明所用的监测器、被测试的模型，以及任务是否需要可见推理。</p>
+</section>

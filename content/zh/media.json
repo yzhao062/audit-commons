@@ -693,5 +693,30 @@
     "alt": "一名光头、留着修剪整齐胡须的男子，身穿深色西装、浅蓝色衬衫，系藏青色针织领带，双臂交叉站在纯灰色背景前。",
     "caption": "英国下议院商业、创新、科学和贸易委员会主席 Liam Byrne 议员的官方议会肖像，摄于2017年6月。照片由 Chris McAndrew 拍摄（CC BY 3.0）；Byrne 在2026年11月27日的信函中要求 Anthropic 提供 METR 报告的未删节版本。",
     "source_sha256": "c704cf0ba104d0433223c605e30941bfd8efc801b5f4184ec8c30a5667618421"
+  },
+  "dsit-22-26-whitehall-2017": {
+    "alt": "伦敦街边一栋六层红砖建筑，底层为浅色石材，中央是一扇木门，门前人行道上有两个红色电话亭和一排黑色护柱。",
+    "caption": "伦敦白厅22–26号的 Kirkland House，后来曾是英国科学、创新和技术部的办公地点，该部是 AI 安全研究所此前的上级部门；2026年7月，该研究所转由内阁办公室负责。资料照片，由 Thomon 摄于2017年5月（CC BY-SA 4.0）。",
+    "source_sha256": "35096d55aaaa7ccb22662551dfdea5b53466f54cd545063533bff09c2c409492"
+  },
+  "foundry-square-500-howard-2020": {
+    "alt": "蓝天下旧金山一条街道上的中层办公楼：左侧是一栋带消防梯的绿色旧楼，中间是一栋屋檐外挑的玻璃与米色外墙办公楼，后方是更高的玻璃塔楼，路边停着汽车。",
+    "caption": "旧金山 Howard Street 上的办公楼，其中包括位于 Howard Street 500号的 Foundry Square IV，现为 Anthropic 总部。资料照片，由 HaeB 摄于2020年1月，当时该楼由 Slack 使用（CC BY-SA 4.0）；Anthropic 于2026年12月2日发布了审查节选。",
+    "source_sha256": "97cefa6515387fc400c9634b2785bafe6b4d71079efbbe9392388bb0916024f4"
+  },
+  "adam-schiff-senate-portrait-2024": {
+    "alt": "一名面带微笑的男子，深色短发，身穿深色西装、白衬衫，系藏青色领带，佩戴领针，站在美国国旗和加利福尼亚州旗前。",
+    "caption": "加利福尼亚州参议员 Adam Schiff 的参议院官方肖像，摄于2024年12月。美国参议院摄影室拍摄（公有领域）；Schiff 于2026年12月3日提出了 MONITOR Act。",
+    "source_sha256": "ad7062c81a719791e1b6e6d1b1783a01aa1344cf00e115fc060f5d8d6420da27"
+  },
+  "one-state-street-plaza-2021": {
+    "alt": "从街面仰拍的一栋深色玻璃幕墙办公塔楼，背景是蓝天白云，旁边有树木，下方街道上有车流，其中有黄色出租车和一辆救护车。",
+    "caption": "位于曼哈顿下城的 One State Street Plaza，是纽约州金融服务部在纽约市的总部。资料照片，由 Eden, Janine and Jim 摄于2021年9月（CC BY 2.0）；该部于2026年12月3日发出了信息征询。",
+    "source_sha256": "a3da4bb19d2e00cea2e60194cff3fdfbbe7090fa0b8017d6f4a95f3169623e21"
+  },
+  "181-fremont-2021": {
+    "alt": "一栋带白色斜向支撑的细长玻璃摩天楼，矗立在其他玻璃建筑之间，背景是蓝天，街面上有一栋红砖小楼和一棵树。",
+    "caption": "旧金山 Fremont Street 181号，Perplexity 的旧金山办公室所在地。资料照片，由 Dead.rabbit 摄于2021年3月（CC BY-SA 4.0）；Perplexity 于2026年12月2日发布了事后分析。",
+    "source_sha256": "3c80792fc872e48fe88c5dd5adab5fdeec260b81eaffe6b62b551495fd5477df"
   }
 }

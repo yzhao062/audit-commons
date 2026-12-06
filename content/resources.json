@@ -5380,5 +5380,62 @@
     "formats": [
       "Tool"
     ]
+  },
+  {
+    "id": "punchtape",
+    "name": "punchtape",
+    "category": "Governance",
+    "format": "Tool",
+    "summary": "External state machine for coding agents on Linux and macOS. It numbers and hash-chains the demand lines the agent copies from the user's prompt, runs the build and check commands the agent declares, and seals a checksummed finish in an append-only journal only when every check passes. The journal sits in the agent's workspace with unkeyed hashes, so an agent can rewrite it consistently; `punchtape --verify` reruns the build and every check and gives an independent answer only outside the agent's reach, such as in CI. MIT, 2026-present.",
+    "url": "https://github.com/neurophant/punchtape",
+    "owner": "neurophant contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/neurophant/punchtape"
+    ],
+    "checked": "2026-12-05",
+    "source_section": "Audit Trails and Decision Records",
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/c2e091b80c9ad19c1f080a0d3173f00e0a7d83fb/README.md#audit-trails-and-decision-records",
+    "formats": [
+      "Tool"
+    ]
+  },
+  {
+    "id": "devlab-mcp-scanner",
+    "name": "DevLab MCP Scanner",
+    "category": "Security",
+    "format": "Tool",
+    "summary": "Static and live security scanner for MCP servers. It traces tool inputs to command, file, and network sinks in source trees in six languages and in unpacked npm and PyPI packages, probes remote HTTP servers for authentication and session enforcement, and flags poisoned tool descriptions. A scan returns `UNKNOWN` when a required analyzer fails or cannot finish. The repository is the open-source Community edition; DevLab's own audits use a private Audit edition that receives new detections first. Apache-2.0, 2026-present.",
+    "url": "https://github.com/devlab-group/mcp-scanner",
+    "owner": "devlab-group contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/devlab-group/mcp-scanner"
+    ],
+    "checked": "2026-12-05",
+    "source_section": "Security Auditing and Scanners",
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/c2e091b80c9ad19c1f080a0d3173f00e0a7d83fb/README.md#security-auditing-and-scanners",
+    "formats": [
+      "Tool"
+    ]
+  },
+  {
+    "id": "whatileaked",
+    "name": "whatileaked",
+    "category": "Security",
+    "format": "Tool",
+    "summary": "Offline scanner with no runtime dependencies that checks the local transcripts, prompt histories, and instruction and memory files of seven coding agents, including Claude Code, Codex, Cursor, and Gemini CLI, for credentials, using the gitleaks rule set, and reports each finding masked. A separate `wipe` command redacts matches in supported text files after typed confirmation; it leaves the opencode and Kilo Code session databases untouched, and Cursor's older Ask-mode chats are not scanned. Selan, which makes the scanner, sells a redaction proxy. MIT, 2026-present.",
+    "url": "https://github.com/selan-ai/whatileaked",
+    "owner": "selan-ai contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/selan-ai/whatileaked"
+    ],
+    "checked": "2026-12-05",
+    "source_section": "Security Auditing and Scanners",
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/c2e091b80c9ad19c1f080a0d3173f00e0a7d83fb/README.md#security-auditing-and-scanners",
+    "formats": [
+      "Tool"
+    ]
   }
 ]
