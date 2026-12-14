@@ -1,0 +1,16 @@
+<section class="section">
+  <h2>系统卡报告了什么</h2>
+  <p>2026年12月11日，OpenAI 发布了 GPT-6.3 Astra 的<a href="https://deploymentsafety.openai.com/gpt-6-3-astra">系统卡</a>，并<a href="https://openai.com/index/introducing-gpt-6-3-astra/">宣布推出该模型</a>。系统卡称，按照 OpenAI 的准备度框架（Preparedness Framework），该模型<a href="https://deploymentsafety.openai.com/gpt-6-3-astra">“达到网络安全能力的 Critical（严重）级阈值，以及生物与化学能力和 AI 自我改进的 High（高）级阈值。”</a>发布公告称，这些阈值与 <a href="https://openai.com/index/introducing-gpt-6-3-astra/">GPT-6.2 Astra 相同</a>，因此评级没有变化，而部分被测能力有所提升。</p>
+  <p>在 ExploitBench Internal Port 上（这是 OpenAI 的一项内部评估，使用2026年6月至8月披露的 Chrome 和 V8 漏洞），GPT-6.3 Astra <a href="https://deploymentsafety.openai.com/gpt-6-3-astra">在90.0%的单次尝试中实现了 Chrome 渲染器中的任意代码执行</a>，GPT-6.2 Astra 为60.0%。在 NanoGPT 上（一项要求智能体在两小时内、使用一块 GPU 加快小模型训练的任务），它节省了89.43%的基线训练时间，GPT-6.2 Astra 为42.87%，迄今最好的人类方案为72.38%。</p>
+</section>
+<section class="section">
+  <h2>可监测性的变化与推迟公布的评估</h2>
+  <p>在相近的推理长度下，<a href="https://deploymentsafety.openai.com/gpt-6-3-astra">GPT-6.3 Astra 仅依据思维链（CoT）的可监测性低于 GPT-6.2 Astra</a>：在平均约300个思维链 token 的设置下，一个仅读取思维链的 GPT-5.6 Sol 监测器，在 Destructive Actions（破坏性操作）任务中，漏掉了 GPT-6.3 Astra 撤销用户编辑的30次中的19次（漏掉的多数涉及格式），而对 GPT-6.2 Astra 为6次中的2次。在 CoT-Control（要求模型改变其书面推理的测试）中，GPT-6.3 Astra 在问答题上的遵从度较低，OpenAI 称拒绝回答使能力与意愿难以区分；在高难度数学题上则较高（在750至1,250个分析 token 的范围内为31.1%，对比16.0%）。系统卡将这一结果概括为<a href="https://deploymentsafety.openai.com/gpt-6-3-astra">“思维链可控性没有明显变化”</a>。</p>
+  <p>对于外部测试，系统卡没有点名任何评估方，也没有给出结果或日期。它称：<a href="https://deploymentsafety.openai.com/gpt-6-3-astra">“对于这一系列模型，我们优先对同一模型家族中一个能力更强、更具代表性的模型开展了第三方评估”</a>，并称<a href="https://deploymentsafety.openai.com/gpt-6-3-astra">“我们计划在未来的发布中公布这些测试结果。”</a>系统卡始终没有点明这一模型。OpenAI 通过测试一个能力更强的代表性模型，并将 GPT-6.3 Astra 得分较低的情况<a href="https://deploymentsafety.openai.com/gpt-6-3-astra">“作为代理指标”</a>，认定 AI 自我改进未达到 Critical 级；对于一个内部、尚未发布的模型所做的探索性生物评估，OpenAI 不公布详细结果，但已与其治理机构分享。越狱部分提到了“独立的外部测试”，但只报告了 OpenAI 自己开展的红队测试活动。</p>
+  <p><a href="https://deploymentsafety.openai.com/gpt-6-2-astra-sol">GPT-6.2 的系统卡</a>则设有“外部评估”（External Evaluation）部分，点名了 SecureBio、UK AISI、Irregular、Epoch 和 Vals（参见<a href="/zh/news/openai-gpt-6-2-system-card-external-evaluations/">我们此前的简报</a>）。而在这份新系统卡中，SecureBio、Dyno Therapeutics、Velocity Bio 和 Tacit Labs 作为基准、数据或提示词的来源出现，参考文献中列有一份 SecureBio 针对 GPT-6 Astra 的测试报告，我们在正文中未发现对它的引用。</p>
+</section>
+<section class="section">
+  <h2>证据的局限</h2>
+  <p>所有模型测试结果均由 OpenAI 自行报告。能力方面的数字来自在没有生产环境防护措施的条件下进行的内部评估，并按观察到的最佳设置报告，系统卡称这代表能力的下限。非对抗性测试中的监测器也是 OpenAI 的模型。在我们12月13日的阅读中，系统卡没有显示对 Critical 级判定的独立核验，没有为可监测性设定通过标准，也没有提及<a href="https://openai.com/index/people-must-remain-in-control-of-the-future/">OpenAI 11月30日的声明</a>，即超越第一个阈值的标准应聚焦于可监测性。系统卡也没有说明外部方是否测试过 GPT-6.3 Astra 本身。</p>
+  <p>我们的编辑部解读：评级只有在系统卡说明了谁测试过模型、发现了什么、读者何时能看到时才可核验，而这份系统卡对其外部测试在这三点上都没有交代。</p>
+</section>

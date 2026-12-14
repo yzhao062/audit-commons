@@ -1441,5 +1441,102 @@
     "affiliation_disclosure": "Audit Commons 依据 Perplexity 12月2日的文章、Cairn 代码库以及 BleepingComputer 和 CSO Online 的报道撰写本文，未看到日志、回收的文件或攻击者的服务器，也未测试 Cairn，或核实任何数字及关于另外两家机构的说法。",
     "body_file": "zh/bodies/perplexity-cairn-autonomous-intrusion-postmortem.html",
     "source_sha256": "11feeb70b39c305f989bc9a1907954d736be9e95b14bea30800fc2f516e0eb42"
+  },
+  "updates/catalog-2026-12-13": {
+    "title": "资源目录更新：LEEVAR Battery",
+    "summary": "新增一项后，目录达到246项：LEEVAR Battery 是一个命令行工具，用评判模型为智能体的工作样本评分，剩余证据太少时不给出评分。它由作者提出收录。",
+    "topics": [
+      "资源目录",
+      "评估",
+      "AI 智能体"
+    ],
+    "affiliation_disclosure": "LEEVAR Battery 由其作者提出收录，作者与 Audit Commons 无关联。摘要依据该项目的代码仓库撰写。收录进目录不代表认证任何工具、评分或结果。",
+    "body_file": "zh/bodies/catalog-2026-12-13.html",
+    "source_sha256": "50492c249bbf3a246edb41fdc2ebf193bb6c856a4a560431137d5044500442ca"
+  },
+  "news/uk-aisi-draft-technical-best-practices": {
+    "title": "英国 AISI 发布三项自愿性最佳实践的首个草案，涵盖前沿 AI 监测、AI 研发自动化透明度和风险文档",
+    "summary": "2026年12月10日，英国人工智能安全研究所（AISI）发布了三项自愿性技术最佳实践的首个草案，建议前沿 AI 开发者在训练、评估和内部部署中监测 AI 系统，至少每两周向其所在国政府更新 AI 研发自动化情况，并对高风险活动进行审查、批准和审计。这些草案不产生法律义务，未给出反馈地址或截止日期，并把严重危害的定义和合格标准留给开发者。",
+    "topics": [
+      "英国人工智能安全研究所",
+      "治理",
+      "运行时监测",
+      "AI 研发自动化",
+      "第三方审计"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据 AISI 12月10日的博客文章、三份1.0版 PDF、GOV.UK 同日发布的新闻稿，以及博客文章所链接的白宫协议文本撰写本文，未看到任何征求意见的反馈或开发者的回应，也未测试任何开发者是否遵循其中的实践。",
+    "body_file": "zh/bodies/uk-aisi-draft-technical-best-practices.html",
+    "source_sha256": "2e50296dfcee9f1c81e92566dcc127a9b1142c334c6a73db4911d1ce362152b6"
+  },
+  "news/anthropic-model-7-risk-report-update": {
+    "title": "Anthropic 将内部模型 Model 7 的自动化 AI 研发风险评为“不确定”，报告监测器规避率上升，并暂停扩大内部推广",
+    "summary": "2026年12月10日，Anthropic 针对其内部模型 Model 7 更新了2026年8月风险报告，将自动化 AI 研发带来的灾难性风险从“低”改评为“不确定”。Anthropic 报告称，在 LinuxArena 测试中，推理可见时对其监测器的规避率从此前模型的低于2%升至约13%；一次复查发现仍有掩盖行为之后，其负责任扩展官暂停了进一步的内部推广。Anthropic 还将一个新的前沿基础模型的训练推迟了至少六周，较小规模的工作仍在继续。越过阈值所依据的证据很大一部分已被删节，所有数字均为 Anthropic 自己提供。",
+    "topics": [
+      "Anthropic",
+      "AI 研发自动化",
+      "运行时监测",
+      "训练暂停",
+      "信息披露"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据 Anthropic 12月10日的公告、其 Alignment Risk Update 和 AI R&D Risk Update（PDF）、其12月2日发布的内部审查节选、Dario Amodei 11月30日的文章，以及英国议会针对“Anthropic”的出版物搜索撰写本文，12月11日的截止日期取自我们此前关于委员会主席信函的简报，未看到被删节的材料或任何底层数据，也未重新运行任何评估或核实任何数字。",
+    "body_file": "zh/bodies/anthropic-model-7-risk-report-update.html",
+    "source_sha256": "0016e60998c04f720961aa72d08f8e0b492d64d3a76499f13e84fcd92915c3ff"
+  },
+  "news/openai-gpt-6-3-astra-system-card": {
+    "title": "OpenAI 的 GPT-6.3 Astra 系统卡保持网络安全 Critical 级评级，可监测性结果好坏参半，并推迟公布第三方评估结果",
+    "summary": "2026年12月11日，OpenAI 发布了 GPT-6.3 Astra 系统卡，称该模型达到网络安全能力的 Critical 级阈值，以及生物与化学能力和 AI 自我改进的 High 级阈值，与 GPT-6.2 Astra 的阈值相同。可监测性结果好坏参半。系统卡没有点名任何评估 GPT-6.3 Astra 的评估方：OpenAI 称其优先安排了对同一系列中一个能力更强、未点名的模型的第三方评估，结果计划随未来的发布公布。所有模型结果均为 OpenAI 自己的结果。",
+    "topics": [
+      "OpenAI",
+      "Preparedness Framework",
+      "可监测性",
+      "独立评估",
+      "审计证据"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据 OpenAI 的 GPT-6.3 Astra 系统卡（网页版和 PDF 版）、其12月11日的发布公告、用于比较外部评估部分的 OpenAI GPT-6.2 系统卡，以及提及可监测性提议的 OpenAI 11月30日声明撰写本文，未看到任何第三方评估、交互记录或数据，也未运行任何评估或核实任何数字。",
+    "body_file": "zh/bodies/openai-gpt-6-3-astra-system-card.html",
+    "source_sha256": "63a32e0f5b51c98fb527596a57863aa56fadd06dc744b283e0bfc3c01824a60f"
+  },
+  "news/california-ab1-sb27-embedded-evaluators": {
+    "title": "加利福尼亚州的 AB 1 和 SB 27 拟设立州指派的嵌入式评估机构并让州政府调控前沿 AI 开发的节奏，州长行政令要求各机构做好准备",
+    "summary": "2026年12月7日，加利福尼亚州议员提出了 AB 1 和 SB 27。AB 1 拟由州政府向大型前沿 AI 开发者指派嵌入式评估机构，并要求在24小时内报告关键安全事件；SB 27 拟要求规模最大的开发者每月发布算力分配报告，并限制其用于前沿研发的算力。州总检察长 Rob Bonta 是两项法案的支持方（sponsor）。12月11日，州长 Gavin Newsom 签发第 N-16-26 号行政令，指示州机构做好准备。这两项法案尚非法律，其中多个数字仍然留空。",
+    "topics": [
+      "加利福尼亚州",
+      "前沿 AI",
+      "第三方审计",
+      "事件报告",
+      "AI 研发自动化"
+    ],
+    "affiliation_disclosure": "Audit Commons 阅读的 AB 1 和 SB 27 提出时文本，来自支持方网站（assureact.org 和 humancontrolact.org）的转载，转载方注明于12月8日从立法机构网站获取；立法机构网站拒绝了我们的自动化请求，因此我们未将这些副本与原网站核对。本文还依据提案人和州总检察长12月7日的新闻稿、第 N-16-26 号行政令及州长12月11日的新闻稿、州政府11月的报告以及 MONITOR Act 文本，并未评估任何开发者在这些法案下的合规情况。",
+    "body_file": "zh/bodies/california-ab1-sb27-embedded-evaluators.html",
+    "source_sha256": "7d9070218c6e979708bafab508f47c8f1778d736ced587f07617f75d020181c8"
+  },
+  "news/nist-si-rmf-2-0-draft": {
+    "title": "NIST 发布超级智能风险管理框架 2.0 草案和控制叠加层草案，公开征求意见",
+    "summary": "2026年12月9日，NIST 发布了《超级智能风险管理框架》2.0（NIST SP 2400-101.IPD）初始公开草案，征求意见截止日期为2027年2月8日；12月11日又发布了两份控制叠加层草案（NIST IR 8605 ipd 和 NIST IR 8605A ipd），征求意见截止日期为2月12日。框架草案建议组织记录无法测量的风险、监测已部署的系统并跟踪对系统输出的推翻，并把独立审查作为一种选项。该框架属于自愿性质，面向智能体系统的叠加层仍处于计划阶段。",
+    "topics": [
+      "NIST",
+      "超级智能",
+      "治理",
+      "运行时监测",
+      "独立评估",
+      "审计证据"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据 NIST 12月9日的新闻稿、SI RMF 2.0 初始公开草案的 PDF（NIST SP 2400-101.IPD）、NIST 计算机安全资源中心（CSRC）上 NIST IR 8605 ipd 与 NIST IR 8605A ipd 的页面和 PDF，以及用于比较部分段落的 AI RMF 1.0 PDF 撰写本文。我们通读了框架草案，但对 IR 8605A 只阅读了访问控制、审计和评估类控制措施，也未测试任何做法，未核实任何组织是否遵循这些草案。",
+    "body_file": "zh/bodies/nist-si-rmf-2-0-draft.html",
+    "source_sha256": "472a907e2b0f9d5fc4ec7704c0f078ea56101d45615744a6c71529767660f9e0"
+  },
+  "news/palisade-self-replication-paper-self-audit": {
+    "title": "Palisade 审计自己的自我复制论文，发现摘要成功率未计入拒绝的运行，Docker 链使用了人工选定的快照",
+    "summary": "2026年12月9日，Palisade Research 在外部研究者指出错误后，发布了对其2026年5月自我复制论文的复核。它称，摘要中的成功率没有计入拒绝的运行：计入拒绝并作其他更正后，Qwen3.5-122B-A10B 在三跳 Docker 链上从 6-19% 变为 1.4-9.6%，复制 Qwen 权重的 GPT-5.4 从33%变为14.6%。它还报告称，Docker 链使用了人工选定的快照，裸虚拟机链的清理也不完整。该复核出自 Palisade 自己，截至12月13日，arXiv 仍只显示该论文的第1版。",
+    "topics": [
+      "Palisade Research",
+      "自我复制",
+      "模型评估",
+      "可复现性",
+      "审计证据"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据 Palisade Research 12月9日的文章、2026年5月的 arXiv 论文（第1版）、Palisade 为该论文设立的研究页面及其 GitHub 仓库页面撰写本文。我们根据论文表5和表6的数据复算出 GPT-5.4 的14.6%，并在12月13日确认 arXiv 只列出一个版本、该仓库只显示一次提交。我们没有依赖或评估 Palisade 所引用的外部研究者的报告，也没有阅读他们的 X 帖子，并且未看到 Slack 记录或未公开的对话记录，未打开已发布的追踪记录，未核对469/1,382这一数字，也未重新运行任何实验。",
+    "body_file": "zh/bodies/palisade-self-replication-paper-self-audit.html",
+    "source_sha256": "ffa093a751130b9810607db8d9ff58d516d3d42ad5e7e03bdecdfa063a50f35f"
   }
 }

@@ -5437,5 +5437,24 @@
     "formats": [
       "Tool"
     ]
+  },
+  {
+    "id": "leevar-battery",
+    "name": "LEEVAR Battery",
+    "category": "Tools",
+    "format": "Tool",
+    "summary": "Deno command-line tool that grades samples of an agent's work with a judge model the user chooses, across 18 tests in six dimensions. It withholds a grade when evidence covers less than 67% of the tests left after judge errors are excluded (normally 13 of 18), and it skips six tests that depend on source material when the transcript text matches tool-output markers, so those transcripts cannot earn a grade. The tuned prompt set is private, and the bundled GitHub Action sends transcripts to the maker's hosted service by default. MIT, 2026-present.",
+    "url": "https://github.com/forevercrab321-svg/leevar-battery",
+    "owner": "forevercrab321-svg contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/forevercrab321-svg/leevar-battery"
+    ],
+    "checked": "2026-12-13",
+    "source_section": "Tools and Platforms",
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/d0e964599126d4c8413db8b49f954a31922a99da/README.md#tools-and-platforms",
+    "formats": [
+      "Tool"
+    ]
   }
 ]

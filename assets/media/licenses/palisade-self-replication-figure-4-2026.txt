@@ -1,0 +1,7 @@
+Alena Air, Reworr, Nikolaj Kotov, Dmitrii Volkov, John Steidley and Jeffrey Ladish (Palisade Research), Language Models Can Autonomously Hack and Self-Replicate (arXiv 2605.06760v1), Figure 4
+https://arxiv.org/abs/2605.06760v1
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Rendered from page 8 of the arXiv v1 PDF (SHA-256 232c5659f34d6da1a3a556b4f0224a2d95214a40bf59d759cb85feeef1430b18) at 220 dpi, clipped to x 66–529 pt and y 66–280 pt to keep Figure 4 without its caption; nothing added or redrawn; displayed at responsive sizes.
+arXiv lists the article under CC BY 4.0.
+Paper submitted May 7, 2026.
+Retrieved December 13, 2026.

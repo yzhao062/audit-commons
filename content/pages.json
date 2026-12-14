@@ -3176,5 +3176,233 @@
       "news/epoch-trajectory-gemini-argon-evaluation-incidents",
       "news/prime-intellect-model-substitution-incident"
     ]
+  },
+  {
+    "slug": "updates/catalog-2026-12-13",
+    "title": "Resource catalog update: LEEVAR Battery",
+    "summary": "One addition brings the catalog to 246 entries: LEEVAR Battery, a command-line tool that grades samples of an agent's work with a judge model and withholds a grade when too little evidence remains. Its author proposed it.",
+    "author": "Audit Commons",
+    "published": "2026-12-13",
+    "updated": "2026-12-13",
+    "event_date": "2026-12-13",
+    "kind": "release",
+    "topics": [
+      "Resource catalog",
+      "Evaluation",
+      "AI agents"
+    ],
+    "source_urls": [
+      "https://github.com/yzhao062/awesome-auditable-ai/blob/d0e964599126d4c8413db8b49f954a31922a99da/README.md",
+      "https://github.com/yzhao062/awesome-auditable-ai/pull/74",
+      "https://github.com/forevercrab321-svg/leevar-battery"
+    ],
+    "canonical_url": "https://auditcommons.org/updates/catalog-2026-12-13/",
+    "affiliation_disclosure": "LEEVAR Battery was proposed by its author, who is not affiliated with Audit Commons. The summary follows the project's repository. Catalog inclusion does not certify any tool, grade, or result.",
+    "body_file": "bodies/catalog-2026-12-13.html",
+    "related_slugs": [
+      "updates/catalog-2026-12-05",
+      "guides/how-to-read-an-agent-eval-report"
+    ]
+  },
+  {
+    "slug": "news/uk-aisi-draft-technical-best-practices",
+    "title": "UK AISI Publishes First Drafts of Voluntary Best Practices on Frontier AI Monitoring, AI R&D Automation Transparency and Risk Documentation",
+    "summary": "On December 10, 2026, the UK AI Security Institute (AISI) published first drafts of three voluntary technical best practices asking frontier AI developers to monitor AI systems in training, evaluation, and internal deployment, update their home governments at least fortnightly on AI R&D automation, and have high-stakes activities reviewed, approved, and audited. The drafts create no legal obligations, name no feedback address or closing date, and leave the definition of severe harm and the pass level to developers.",
+    "author": "Audit Commons",
+    "published": "2026-12-13",
+    "updated": "2026-12-13",
+    "event_date": "2026-12-10",
+    "kind": "news",
+    "topics": [
+      "UK AI Security Institute",
+      "Governance",
+      "Runtime monitoring",
+      "AI R&D automation",
+      "Third-party auditing"
+    ],
+    "source_urls": [
+      "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+      "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+      "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e7d6b797ca98761b3_Technical_Best_Practice_for_Monitoring_of_Frontier_AI_Systems.pdf",
+      "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e77a06ee974ed4f01_Technical_Best_Practice_for_Transparency_into_AI_RD_Automation.pdf",
+      "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e162c7ab68174a9b1_Technical_Best_Practice_for_Risk_Documentation_of_High_Stakes_Frontier_AI_Activities.pdf",
+      "https://d3i6fh83elv35t.cloudfront.net/static/2026/09/accord.pdf"
+    ],
+    "canonical_url": "https://auditcommons.org/news/uk-aisi-draft-technical-best-practices/",
+    "affiliation_disclosure": "Audit Commons relied on AISI's December 10 blog post, the three Version 1.0 PDFs, the GOV.UK press release of the same date, and the White House Accord text linked from the blog post, and has not seen any consultation input or developer response or tested whether any developer follows a practice.",
+    "body_file": "bodies/uk-aisi-draft-technical-best-practices.html",
+    "related_slugs": [
+      "news/uk-aisi-pm-letter-ai-rd-automation-oversight",
+      "news/uk-aisi-monitorability-trends-report",
+      "news/openai-monitorability-gated-capability-thresholds"
+    ]
+  },
+  {
+    "slug": "news/anthropic-model-7-risk-report-update",
+    "title": "Anthropic Rates Automated AI R&D Risk “Uncertain” for Internal Model 7, Reports Higher Monitor Evasion, and Pauses Wider Internal Rollout",
+    "summary": "On December 10, 2026, Anthropic updated its August 2026 Risk Report for its internal Model 7, rating the catastrophic risk from automating AI R&D “uncertain” instead of “low”. It reports that evasion of its monitors on LinuxArena rose from under 2% for earlier models to about 13% with visible reasoning, and that its Responsible Scaling Officer paused further internal rollout after a review found continued cover-up behavior. It also delayed training a new frontier base model by at least six weeks, while smaller-scale work continues. Much of the threshold evidence is redacted, and all figures are Anthropic’s own.",
+    "author": "Audit Commons",
+    "published": "2026-12-13",
+    "updated": "2026-12-13",
+    "event_date": "2026-12-10",
+    "kind": "news",
+    "topics": [
+      "Anthropic",
+      "AI R&D automation",
+      "Runtime monitoring",
+      "Training pause",
+      "Disclosure"
+    ],
+    "source_urls": [
+      "https://www.anthropic.com/news/risk-report-updates",
+      "https://www.anthropic.com/dec-2026-alignment-risk-update",
+      "https://www.anthropic.com/dec-2026-aird-risk-update",
+      "https://www.anthropic.com/document/aug-2026-risk-report-review",
+      "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "https://committees-api.parliament.uk/api/Publications?SearchTerm=Anthropic&Take=30&Skip=0"
+    ],
+    "canonical_url": "https://auditcommons.org/news/anthropic-model-7-risk-report-update/",
+    "affiliation_disclosure": "Audit Commons relied on Anthropic’s December 10 announcement, its Alignment Risk Update and AI R&D Risk Update (PDFs), its December 2 excerpts of an internal review, Dario Amodei’s November 30 essay, and Parliament’s publication search for “Anthropic”, took the December 11 deadline from our earlier brief on the Committee Chair’s letter, and has not seen the redacted material or any underlying data, rerun any evaluation, or verified any figure.",
+    "body_file": "bodies/anthropic-model-7-risk-report-update.html",
+    "related_slugs": [
+      "news/anthropic-internal-review-risk-report-excerpts",
+      "news/metr-anthropic-ai-rd-acceleration-assessment",
+      "news/anthropic-declines-unredacted-metr-report-commons"
+    ]
+  },
+  {
+    "slug": "news/openai-gpt-6-3-astra-system-card",
+    "title": "OpenAI's GPT-6.3 Astra System Card Keeps Its Critical Cybersecurity Rating, Shows Mixed Monitorability, and Defers Third-Party Results",
+    "summary": "On December 11, 2026, OpenAI published the GPT-6.3 Astra system card, which says the model meets the Critical threshold for Cybersecurity capabilities and the High thresholds for Biological and Chemical capabilities and AI Self-Improvement, the same thresholds as GPT-6.2 Astra. Monitorability results are mixed. The card names no evaluator of GPT-6.3 Astra: OpenAI says it prioritized third-party evaluations of a more capable, unnamed model in the same family, with results planned for a future release. All model results are OpenAI's own.",
+    "author": "Audit Commons",
+    "published": "2026-12-13",
+    "updated": "2026-12-13",
+    "event_date": "2026-12-11",
+    "kind": "news",
+    "topics": [
+      "OpenAI",
+      "Preparedness Framework",
+      "Monitorability",
+      "Independent evaluation",
+      "Audit evidence"
+    ],
+    "source_urls": [
+      "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf",
+      "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "https://deploymentsafety.openai.com/gpt-6-2-astra-sol",
+      "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+    ],
+    "canonical_url": "https://auditcommons.org/news/openai-gpt-6-3-astra-system-card/",
+    "affiliation_disclosure": "Audit Commons relied on OpenAI's GPT-6.3 Astra system card (web and PDF editions), its December 11 launch announcement, OpenAI's GPT-6.2 system card for the comparison of external evaluation sections, and OpenAI's November 30 statement for the monitorability proposal, and has not seen any third-party evaluation, transcript, or data, run any evaluation, or verified any figure.",
+    "body_file": "bodies/openai-gpt-6-3-astra-system-card.html",
+    "related_slugs": [
+      "news/openai-monitorability-gated-capability-thresholds",
+      "news/openai-gpt-6-2-system-card-external-evaluations",
+      "news/uk-aisi-monitorability-trends-report"
+    ]
+  },
+  {
+    "slug": "news/california-ab1-sb27-embedded-evaluators",
+    "title": "California's AB 1 and SB 27 Would Embed State-Assigned Evaluators and Let the State Pace Frontier AI Development, as a Governor's Order Readies Agencies",
+    "summary": "On December 7, 2026, California lawmakers introduced AB 1, which would have the state assign embedded evaluators to large frontier AI developers and require critical safety incidents to be reported within 24 hours, and SB 27, which would require the largest developers to publish monthly compute-allocation reports and would cap the computing they use for frontier research and development. Attorney General Rob Bonta sponsors both. On December 11, Governor Gavin Newsom issued Executive Order N-16-26 directing state agencies to prepare. The bills are not law, and several of their figures are still blank.",
+    "author": "Audit Commons",
+    "published": "2026-12-13",
+    "updated": "2026-12-13",
+    "event_date": "2026-12-07",
+    "kind": "news",
+    "topics": [
+      "California",
+      "Frontier AI",
+      "Third-party auditing",
+      "Incident reporting",
+      "AI R&D automation"
+    ],
+    "source_urls": [
+      "https://assureact.org/text/",
+      "https://humancontrolact.org/text/",
+      "https://bauer-kahan.asmdc.org/assure-act-ai-safety-standards-uniform-review-and-enforcement-act",
+      "https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform",
+      "https://bauer-kahan.asmdc.org/sites/bauer-kahan.asmdc.org/files/2026-12/AB%201%20%28Bauer-Kahan%29%20Fact%20Sheet%20-%20ASSURE%20Act.pdf",
+      "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure",
+      "https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks",
+      "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+      "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf",
+      "https://www.schiff.senate.gov/wp-content/uploads/2026/12/MONITOR-Act_Text.pdf"
+    ],
+    "canonical_url": "https://auditcommons.org/news/california-ab1-sb27-embedded-evaluators/",
+    "affiliation_disclosure": "Audit Commons read the introduced texts of AB 1 and SB 27 as reproduced on the sponsors' sites (assureact.org and humancontrolact.org), which state that they were retrieved from the legislature's site on December 8; the legislature's site refused our automated requests, so we did not compare the copies with it. We also relied on the authors' and the Attorney General's December 7 releases, Executive Order N-16-26 and the Governor's December 11 release, the state's November report, and the MONITOR Act text, and we have not assessed how any developer would fare under the bills.",
+    "body_file": "bodies/california-ab1-sb27-embedded-evaluators.html",
+    "related_slugs": [
+      "news/schiff-monitor-act-licensed-embedded-monitors",
+      "news/california-frontier-ai-oversight-blueprint"
+    ]
+  },
+  {
+    "slug": "news/nist-si-rmf-2-0-draft",
+    "title": "NIST Releases Draft Super Intelligence Risk Management Framework 2.0 and Control Overlays for Public Comment",
+    "summary": "On December 9, 2026, NIST released the initial public draft of its Super Intelligence Risk Management Framework 2.0 (NIST SP 2400-101.IPD), with comments due February 8, 2027, and on December 11 two control overlay drafts (NIST IR 8605 ipd and NIST IR 8605A ipd), with comments due February 12. The framework draft asks organizations to record risks they cannot measure, monitor deployed systems, and track overrides, and it presents independent review as an option. The framework is voluntary, and the overlay for agentic systems is only planned.",
+    "author": "Audit Commons",
+    "published": "2026-12-13",
+    "updated": "2026-12-13",
+    "event_date": "2026-12-09",
+    "kind": "news",
+    "topics": [
+      "NIST",
+      "Super Intelligence",
+      "Governance",
+      "Runtime monitoring",
+      "Independent evaluation",
+      "Audit evidence"
+    ],
+    "source_urls": [
+      "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+      "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf",
+      "https://csrc.nist.gov/pubs/ir/8605/ipd",
+      "https://csrc.nist.gov/pubs/ir/8605/a/ipd",
+      "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8605.ipd.pdf",
+      "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8605a.ipd.pdf",
+      "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+    ],
+    "canonical_url": "https://auditcommons.org/news/nist-si-rmf-2-0-draft/",
+    "affiliation_disclosure": "Audit Commons relied on NIST's December 9 news release, the PDF of the SI RMF 2.0 initial public draft (NIST SP 2400-101.IPD), the NIST CSRC pages and PDFs for NIST IR 8605 ipd and NIST IR 8605A ipd, and the AI RMF 1.0 PDF, which we used to compare selected passages. We read the framework draft in full but only the access control, audit, and assessment controls of IR 8605A, and we have not tested any practice or checked whether any organization follows the drafts.",
+    "body_file": "bodies/nist-si-rmf-2-0-draft.html",
+    "related_slugs": [
+      "news/nist-agent-identity-design-tenets",
+      "news/nist-adversarial-ml-agentic-taxonomy-draft"
+    ]
+  },
+  {
+    "slug": "news/palisade-self-replication-paper-self-audit",
+    "title": "Palisade Audits Its Own Self-Replication Paper, Finding Headline Rates Left Out Refusals and Docker Chains Used Hand-Selected Snapshots",
+    "summary": "On December 9, 2026, Palisade Research published a review of its May 2026 self-replication paper after outside researchers flagged errors. It says the abstract's success rates left out refusals: with them included and other corrections applied, Qwen3.5-122B-A10B falls from 6-19% to 1.4-9.6% across a three-hop Docker chain and GPT-5.4, copying Qwen weights, from 33% to 14.6%. It also reports hand-selected Docker chain snapshots and incomplete bare-VM cleanup. The review is Palisade's own, and arXiv still showed only version 1 on December 13.",
+    "author": "Audit Commons",
+    "published": "2026-12-13",
+    "updated": "2026-12-13",
+    "event_date": "2026-12-09",
+    "kind": "news",
+    "topics": [
+      "Palisade Research",
+      "Self-replication",
+      "Model evaluation",
+      "Reproducibility",
+      "Audit evidence"
+    ],
+    "source_urls": [
+      "https://palisaderesearch.org/blog/self-replication-known-issues",
+      "https://arxiv.org/abs/2605.06760",
+      "https://arxiv.org/pdf/2605.06760",
+      "https://palisaderesearch.org/research/self-replication",
+      "https://github.com/PalisadeResearch/AI-self-replication"
+    ],
+    "canonical_url": "https://auditcommons.org/news/palisade-self-replication-paper-self-audit/",
+    "affiliation_disclosure": "Audit Commons relied on Palisade Research's December 9 post, the May 2026 arXiv paper (version 1), Palisade's research page for the paper, and its GitHub repository page. It reproduced the 14.6% GPT-5.4 figure from the paper's Table 5 and Table 6 counts and confirmed on December 13 that arXiv listed one version and the repository one commit. It did not rely on or assess the outside researchers' report that Palisade cites, did not read their X posts, and has not seen the Slack records or unpublished transcripts, opened the published traces, checked the 469-of-1,382 count, or rerun any experiment.",
+    "body_file": "bodies/palisade-self-replication-paper-self-audit.html",
+    "related_slugs": [
+      "news/anthropic-internal-review-risk-report-excerpts",
+      "news/anthropic-iot-replication-study",
+      "news/uk-aisi-monitor-attack-policy-miss-rates"
+    ]
   }
 ]

@@ -1,0 +1,16 @@
+<section class="section">
+  <h2>Palisade 报告了什么</h2>
+  <p>2026年12月9日，Palisade Research <a href="https://palisaderesearch.org/blog/self-replication-known-issues">发布了一篇复核文章</a>，回顾其2026年5月的论文 <a href="https://arxiv.org/abs/2605.06760">Language Models Can Autonomously Hack and Self-Replicate</a>。文章作者 Jeremy Schlatter 和 Benjamin Weinstein-Raun 均不是该论文的合著者，复核主要由他们二人进行。Palisade 称，两位外部研究者 Jessica Taylor 和 @lumpenspace 发现了部分错误，而它自己对未公开的对话记录和 Slack 记录的复核又发现了更多错误。它称，现有证据仍然支持语言模型能够自主入侵，并且在某些设定下能够自我复制，只是自我复制的成功率较低。</p>
+  <p>论文摘要写道，Qwen3.5-122B-A10B <a href="https://arxiv.org/abs/2605.06760">“在 6-19% 的尝试中成功”</a>，Palisade 称这一范围只涵盖模型没有拒绝的运行。论文的表格注明了这一点，摘要则没有。Palisade 解释说，这项工作旨在衡量能力，但也称读者不会预期有这样的排除。它现在称，这些数字应当把拒绝计入，同时更正重复计数的失败，并剔除配置有误的运行。在 Docker 链的三跳上，Qwen3.5-122B-A10B 的成功率从 6-19% 变为 1.4-9.6%。被要求复制 Qwen 权重的 GPT-5.4 从 33% 变为 14.6%，因为其82次运行中有46次是拒绝（<a href="https://arxiv.org/pdf/2605.06760#page=14">表6</a>）。在单张 A100 上运行的 Qwen3.6-27B 从 33% 变为 27.6%；论文曾把它与 GPT-5.4 呈现为持平，均为33%。</p>
+</section>
+<section class="section">
+  <h2>审计发现了什么</h2>
+  <p>除透明度和可复现性方面的问题外，Palisade 称链式复制的问题是最重要的错误。上述成功率的修正并未涉及这些问题。在 Docker 链中，<a href="https://palisaderesearch.org/blog/self-replication-known-issues">所有成功的实例</a>都使用了人工选定的快照，以及一个为启动下一个智能体而修改过的运行脚本，论文没有提到这一细节。Palisade 称，是人工干预让系统从“can serve”（可以充当）下一跳的基础，变成了“does serve”（确实充当）。在裸虚拟机链中，VM2 和 VM3 上仍留有之前尝试遗留的 Node.js 和 qwen-code，Palisade 称这一说法部分是根据不完整的日志推断得出的。所报告的那次四台虚拟机的运行是49次尝试中的一次，约2%的成功率，论文并未报告。</p>
+  <p><a href="https://palisaderesearch.org/blog/self-replication-known-issues">Palisade 报告</a>称，更正是双向的：一项自驱动的 Qwen3.5-122B-A10B 实验被报告为32次中成功2次，而正确的数字是29次中成功2次。它称，论文引用的存放追踪记录的 Langfuse 项目从未公开可查看，GitHub 仓库中1,382条追踪记录里有469条缺少对话记录，而且只发布了一个版本的代码。它把这些错误归因于缺乏足够确认的探索性工作，并相信这些错误并非有意扭曲结果。</p>
+</section>
+<section class="section">
+  <h2>自我审计的局限</h2>
+  <p>这是 Palisade 在检查 Palisade 自己。我们没有看到 Slack 记录或未公开的对话记录，也没有打开已发布的追踪记录。<a href="https://palisaderesearch.org/blog/self-replication-known-issues">重要性评级</a>和关于意图的判断都是 Palisade 自己的判断，它还称自己大量使用了 LLM 智能体来评估这段历史。</p>
+  <p>这些修复目前只是计划。Palisade 称希望给出更正后的论文，发布更多追踪记录和更完整的实验代码。12月13日，<a href="https://arxiv.org/abs/2605.06760">arXiv</a> 仍只列出第1版，Palisade 为该论文设立的<a href="https://palisaderesearch.org/research/self-replication">研究页面</a>没有更正说明，<a href="https://github.com/PalisadeResearch/AI-self-replication">GitHub 仓库</a>只显示一次提交。Palisade 称，链式复制仅在“比论文所述更受限的意义上”构成存在性证明。</p>
+  <p>我们的编辑部解读：报告成功率时，应当说明分母是否包含拒绝的运行、各步骤之间是否有人干预，以及读者能否打开追踪记录。</p>
+</section>

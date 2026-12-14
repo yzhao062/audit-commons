@@ -718,5 +718,35 @@
     "alt": "一栋带白色斜向支撑的细长玻璃摩天楼，矗立在其他玻璃建筑之间，背景是蓝天，街面上有一栋红砖小楼和一棵树。",
     "caption": "旧金山 Fremont Street 181号，Perplexity 的旧金山办公室所在地。资料照片，由 Dead.rabbit 摄于2021年3月（CC BY-SA 4.0）；Perplexity 于2026年12月2日发布了事后分析。",
     "source_sha256": "3c80792fc872e48fe88c5dd5adab5fdeec260b81eaffe6b62b551495fd5477df"
+  },
+  "cabinet-office-70-whitehall-2012": {
+    "alt": "伦敦白厅70号浅色石材的新古典主义立面：石柱之间是一扇黑色入口门，沿街是一排高大的推拉窗，门前栏杆上有一块带皇家纹章、写着“70 Whitehall”的深色标牌。",
+    "caption": "伦敦白厅70号，内阁办公室所在地，AI 安全研究所现隶属于内阁办公室。资料照片，由 Mikey from Wythenshawe 摄于2012年5月（CC BY 2.0）；该研究所于2026年12月10日发布了首批技术最佳实践草案。",
+    "source_sha256": "005962c04f62ec8d0b14d1f1d700234d612dc6fdbe80beb6e5ec60acb7f3da21"
+  },
+  "kyle-anthropic-sf-office-2024": {
+    "alt": "两名男子并肩站在明亮的办公楼大堂里，地面为石材，旁边有一棵小树和木质三角形座位隔间；一人穿蓝色牛仔衬衫，另一人穿灰色西装外套和白衬衫。",
+    "caption": "2024年10月，时任英国科学、创新和技术大臣 Peter Kyle 访问 Anthropic 旧金山办公室。照片由 Alecsandra Dragoi / DSIT 拍摄（CC BY 2.0）；Anthropic 于2026年12月10日发布了针对 Model 7 的风险报告更新。",
+    "source_sha256": "9f2fadf2a9c7819cc052ae246eb6515e923317b066fc237d40c79efa1ab7e47d"
+  },
+  "nist-gaithersburg-gate-a-2026": {
+    "alt": "草坪上大树下，一块立在石砌底座上的蓝银色 NIST 标牌，上面写着 National Institute of Standards and Technology、U.S. Department of Commerce 和 Gate A。",
+    "caption": "NIST 马里兰州盖瑟斯堡园区的 A 门标牌，摄于2026年10月。照片由 G. Edward Johnson 拍摄（CC BY 4.0）；NIST 于2026年12月9日发布了 SI RMF 2.0 草案。",
+    "source_sha256": "ad2f8daef3d9c8966eccbd0cc07f08b7e5d3852ec8b6ef94c6e0962fc173615b"
+  },
+  "openai-hq-1515-third-street-gpt-6-3": {
+    "alt": "阳光下街角的一栋六层办公楼，玻璃幕墙配有古铜色竖向遮阳板，楼前有棕榈树、交通信号灯和 Warriors Way 路牌。",
+    "caption": "旧金山 Mission Bay 的 1515 Third Street，摄于2025年6月15日；据摄影者在维基共享资源上的说明，该楼当时是 OpenAI 总部所在地。资料照片，由 Coolcaesar 拍摄；OpenAI 于2026年12月11日发布了 GPT-6.3 Astra 系统卡。",
+    "source_sha256": "71fd79342fda95a147494a1d91b39bba05cb6c04af837258429f88f37bd91390"
+  },
+  "california-capitol-ab1-sb27": {
+    "alt": "白色新古典主义风格的加利福尼亚州议会大厦，正面立柱和圆顶在蓝色暮色中亮着暖色灯光，前方是两侧树木环绕的大片草坪。",
+    "caption": "蓝调时刻的萨克拉门托加利福尼亚州议会大厦。资料照片，由 Daniel Lawrence Lu 摄于2018年8月（CC BY-SA 4.0）；AB 1 和 SB 27 于2026年12月7日提出。",
+    "source_sha256": "10ab75346b8343792f929ec33e6c213e30abb4da003fe61608876425534d0f48"
+  },
+  "palisade-self-replication-figure-4-2026": {
+    "alt": "一张柱状图，显示十个模型的成功率及95%置信区间：左侧是获取 root 权限的入侵成功率，介于36%到100%之间；右侧是模型在目标机上运行服务的复制成功率，介于0%到81%之间。",
+    "caption": "Palisade Research 2026年5月论文的图4，报告了不计入拒绝运行时的入侵与复制成功率；Palisade 12月9日的复核称，摘要中的成功率本应计入拒绝的运行。取自 arXiv 2605.06760v1（CC BY 4.0）。",
+    "source_sha256": "a9314ef7da3c3de147545db3cb6ff19dd5c75e8019274681b87d49db869095e0"
   }
 }
