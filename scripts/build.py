@@ -64,7 +64,7 @@ REQUIRED_NAV_ITEMS = [
     ("Blog", "/blog/"),
     ("Learn", "/learn/"),
     ("Resources", "/resources/"),
-    ("ICLR Workshop", "/workshops/a3-iclr-2027/"),
+    ("A³ Workshop", "/workshops/a3-iclr-2027/"),
     ("About", "/about/"),
 ]
 
@@ -317,7 +317,7 @@ def render_html_page(
     social_alt = f"{site_name}: {site_tagline}"
     if workshop:
         social_png_url = f"{base_url.rstrip('/')}/assets/workshops/a3-iclr-2027/social-preview.png"
-        social_alt = "A³: Auditing AI Agents. Proposed ICLR 2027 Workshop. Under Submission."
+        social_alt = "A³: Auditing AI Agents. Workshop Proposal. Resubmission Planned."
     if social_image_eligible(social_image):
         social_png_url = base_url.rstrip('/') + social_image['src']
         social_width, social_height = social_image['width'], social_image['height']
@@ -469,7 +469,7 @@ def render_html_page(
     <div class="container">
       <a href="#overview" class="brand a3-brand" aria-label="A³ Workshop Homepage">
         <img src="/assets/workshops/a3-iclr-2027/mark.svg" alt="" width="48" height="48">
-        <span class="brand-text"><span class="brand-title">Auditing AI Agents</span><span class="brand-subtitle">ICLR 2027 Workshop Proposal</span></span>
+        <span class="brand-text"><span class="brand-title">Auditing AI Agents</span><span class="brand-subtitle">Workshop Proposal</span></span>
       </a>
       <nav class="site-nav a3-nav" aria-label="Workshop Navigation">
         <a href="#overview">Overview</a><a href="#program">Program</a><a href="#participants">Speakers &amp; Panelists</a><a href="#organizers">Organizers</a><a href="#contributions">Contributions</a>
@@ -479,7 +479,7 @@ def render_html_page(
   </header>"""
         footer_html = """  <footer class="site-footer a3-site-footer">
     <div class="container a3-footer-inner">
-      <p>A<sup>3</sup> · Auditing AI Agents<br><span>Proposed ICLR 2027 Workshop · Under Submission</span></p>
+      <p>A<sup>3</sup> · Auditing AI Agents<br><span>Workshop Proposal · Resubmission Planned</span></p>
       <p class="a3-host-credit">Hosted by <a href="/">Audit Commons</a></p>
     </div>
   </footer>"""
@@ -2330,8 +2330,8 @@ def build_site(
     if workshop_body.is_file():
         workshop_slug = "workshops/a3-iclr-2027"
         workshop_html = render_html_page(
-            title="A³: Auditing AI Agents | Proposed ICLR 2027 Workshop",
-            description="Evidence, Evaluation, and Accountability. A proposed ICLR 2027 workshop on auditing AI agents. Under submission; program and participation are tentative.",
+            title="A³: Auditing AI Agents | Workshop Proposal",
+            description="Evidence, Evaluation, and Accountability. A proposed workshop on auditing AI agents, planned for resubmission. Program and participation are tentative.",
             canonical_url=canonical_for(effective_base_url, workshop_slug, "en"),
             base_url=effective_base_url,
             site_data=site_data,

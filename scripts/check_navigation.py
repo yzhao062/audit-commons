@@ -4,8 +4,8 @@ scripts/check_navigation.py - Dedicated Acceptance Suite for Site Navigation & L
 
 Verifies:
 1. 6-item Main Navigation:
-   - English: Latest, Blog, Learn, Resources, ICLR Workshop, About across portal pages
-   - Chinese (/zh/): 最新, 博客, 学习, 资源, ICLR 工作坊, 关于 across portal pages
+   - English: Latest, Blog, Learn, Resources, A³ Workshop, About across portal pages
+   - Chinese (/zh/): 最新, 博客, 学习, 资源, A³ 工作坊, 关于 across portal pages
    - "Features" / "专栏" is NEVER present as a primary navigation item
 2. Active Navigation Highlighting:
    - /latest/, /news/*, /updates/* activate Latest; /blog/, /features/* activate Blog
