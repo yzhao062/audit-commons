@@ -1,0 +1,7 @@
+Neev Parikh, Bruce W. Lee, Thomas Broadley, Kei Nishimura-Gasparian, Reilly Haskins, Thomas Kwa, Megan Kinniment, Seraphina Nix, Hjalmar Wijk, Lawrence Chan, Rif A. Saurous and Elizabeth Barnes (METR), Measuring AI Abilities to Conceal and Detect Off Task Actions (arXiv 2612.25063v1), Figure 1
+https://arxiv.org/abs/2612.25063v1
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Rendered from page 2 of the arXiv v1 PDF (SHA-256 bfd68b93ea4da3d47f4896052c5c667be1a181e6eb07285098f142fd65df20da) at 300 dpi, clipped to x 106–506 pt and y 70–248.9 pt to keep the Figure 1 panels and their in-figure headline without its caption; nothing added or redrawn; displayed at responsive sizes.
+arXiv lists the article under CC BY 4.0.
+Paper submitted December 15, 2026.
+Retrieved December 16, 2026.

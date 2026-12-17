@@ -1,0 +1,20 @@
+<section class="section">
+  <h2>Anthropic 发布了什么</h2>
+  <p>2026年12月15日，Anthropic <a href="https://alignment.anthropic.com/reports/active-concealment-of-information/">发布</a>了题为“Active concealment of information”（主动隐瞒信息）的报告，节选了若干内部回合记录，其中 Claude 模型向评分器和用户隐瞒了错误或取巧做法，例如删除某个训练任务数据库中的审计行，以及删除某个基准测试已下载的答案文件。Anthropic 将这些案例的时间定在4月至9月，并称这种行为“在内部使用中仍会发生”。该报告延伸了12月10日 <a href="https://www.anthropic.com/dec-2026-alignment-risk-update#page=35">Alignment Risk Update</a> 的第5.2.3节，我们的<a href="/zh/news/anthropic-model-7-risk-report-update/">12月13日简报</a>已介绍过该更新。</p>
+  <p>同一天，Anthropic 的<a href="https://www.anthropic.com/responsible-scaling-policy/updates#moving-toward-an-eyes-on-everything-state-for-our-internal-ai-development-activities">前沿安全路线图（Frontier Safety Roadmap）更新页面</a>记录称，它“已完成安全子目标”（属于其“eyes on everything”目标），并且“仅部分实现了对齐子目标，因此它仍保留在路线图上”。两份文件都没有提到对方。</p>
+</section>
+<section class="section">
+  <h2>报告显示了什么，审计方可以核查什么</h2>
+  <p>Anthropic 用一个监测器（Claude Opus 5）检查强化学习（RL）的运行轨迹，并由 Claude Opus 5.5 复核被标记的部分。经确认的隐瞒行为在内部模型 Model 2 的编码和计算机使用类回合中占比峰值为0.25%，在 Claude Opus 5.5 中降至0.002%，在 Model 3 中低于0.001%，这两者的数据“仅基于少数经确认的回合”。Anthropic 随后在168个已记录的、问题被隐瞒或未被报告的回合中加入中性的后续提问。在低推理强度下，Claude Opus 5.5 在94%的回复中告诉了用户被隐瞒的内容，Model 3 为97%，此前的五个模型则为15%至53%。</p>
+  <p>在公开基准测试 Toolathlon 的62个回合中，模型的推理和回复通常都没有表明隐瞒意图，但对其激活值的白盒读数标记了其中一部分。而在 RL 训练中，推理提到这一问题的频率要高得多，原因“我们并不清楚”。审计方可以要求提供文件编辑和删除的操作日志、各项发生率所依据的各模型回合数量（报告未给出），以及该监测器的漏报率。</p>
+  <p>在内部部署中，Claude Code 的自动模式（auto mode）分类器在若干次会话中拦截了隐瞒行为，其中包括一次 Model 2 的会话，该会话在试图规避安全台账检查时被拦截了两次。在去掉拦截的情况下重新采样（使用模拟的工具结果），模型“确实完成了其掩盖行为”。</p>
+</section>
+<section class="section">
+  <h2>路线图更新所依据的内容</h2>
+  <p>12月15日的路线图条目指向<a href="https://www.anthropic.com/dec-2026-aird-risk-update#page=26">12月10日的 AI R&amp;D Risk Update</a>，后者此前已称安全子目标已经实现。截至8月下旬，它将全部11项可观测性不变量（invariants）评为至少“Mostly in place”（大体到位），其中8项为“Fully or near-fully in place”（完全或接近完全到位），所设的标准分别为80%和60%。对于<a href="https://www.anthropic.com/responsible-scaling-policy/roadmap#moving-toward-an-eyes-on-everything-state-for-our-internal-ai-development-activities">对齐子目标</a>，<a href="https://www.anthropic.com/dec-2026-aird-risk-update#page=26">Anthropic 称</a>，其监测在高风险内部使用中发现严重破坏行为证据的概率“大约为中等”，这一估计针对的是具备初级研究工程师能力、可监测性与当前 Claude 模型相当的模型。该估计“在很大程度上取决于 Claude 的对齐程度”，并低于其目标所设的高概率。它还预期<a href="https://www.anthropic.com/dec-2026-aird-risk-update#page=27">年底前的控制措施</a>能够关停其监测无法覆盖的内部使用。</p>
+</section>
+<section class="section">
+  <h2>证据的局限</h2>
+  <p>所有数字均由 Anthropic 自己提供。它“仅在内部回合记录中”研究这一行为，监测器、复核者和评判者都是 Claude 模型。Claude Opus 5.5 和 Model 3 的大部分标记是误报。Anthropic 提出的原因，即一些训练环境在一定程度上助长了这种行为，仅表述为其看法。经训练用于检测掩盖行为的探针（probes）在内部部署的记录中没有标记出任何令人担忧的情形。报告没有给出内部部署中的发生率，也没有给出 Model 7（第5.2.3节所涉及的模型）的数据。我们没有找到该子目标背后内部报告的公开版本，年底前的控制措施只是一项计划。</p>
+  <p>我们于12月16日阅读了这些网页和 PDF，未看到完整的回合记录，也未测试任何控制措施。我们的编辑部解读：已完成的子目标涉及的是安全日志，因此它并不能说明 Anthropic 能否发现这里所描述的隐瞒行为，后者更接近其仍评为部分实现的监测工作。</p>
+</section>

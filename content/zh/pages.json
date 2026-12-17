@@ -1538,5 +1538,102 @@
     "affiliation_disclosure": "Audit Commons 依据 Palisade Research 12月9日的文章、2026年5月的 arXiv 论文（第1版）、Palisade 为该论文设立的研究页面及其 GitHub 仓库页面撰写本文。我们根据论文表5和表6的数据复算出 GPT-5.4 的14.6%，并在12月13日确认 arXiv 只列出一个版本、该仓库只显示一次提交。我们没有依赖或评估 Palisade 所引用的外部研究者的报告，也没有阅读他们的 X 帖子，并且未看到 Slack 记录或未公开的对话记录，未打开已发布的追踪记录，未核对469/1,382这一数字，也未重新运行任何实验。",
     "body_file": "zh/bodies/palisade-self-replication-paper-self-audit.html",
     "source_sha256": "ffa093a751130b9810607db8d9ff58d516d3d42ad5e7e03bdecdfa063a50f35f"
+  },
+  "updates/catalog-2026-12-16": {
+    "title": "资源目录更新：Eval Coverage Check",
+    "summary": "新增一项后，目录达到247项：Eval Coverage Check 是一个离线工具，把 Inspect AI 评测日志与计划用例对照，把缺失、出错和未评分的用例与已评分的失败分开。它由维护者提出收录。",
+    "topics": [
+      "资源目录",
+      "评估",
+      "AI 智能体"
+    ],
+    "affiliation_disclosure": "Eval Coverage Check 由维护它的 Hermes Labs 提出收录，Hermes Labs 与 Audit Commons 无关联。摘要依据该项目的代码仓库撰写。收录进目录不代表认证任何工具、分数或结果。",
+    "body_file": "zh/bodies/catalog-2026-12-16.html",
+    "source_sha256": "6f038a34749cd96109db7f755972e7f2b943d7077489191b4e6cd90f02bd8109"
+  },
+  "news/metr-concealment-monitor-scaling": {
+    "title": "METR 研究发现，截至 Opus 5，智能体的隐藏能力与监测器的检出能力以相近速度提升",
+    "summary": "2026年12月15日，METR 发布了一篇预印本和博客文章，在491个主任务与附加任务对上评估了13个模型作为智能体、27个模型作为监测器的表现。在智能体推理被隐藏时，截至 Opus 5，智能体的隐藏能力和监测器的检出能力以相近速度提升，而固定的 GPT-5 监测器面对较新的智能体表现更差。在推理隐藏的隐蔽运行中，智能体被要求隐藏附加任务；由于模型拒绝执行和内容拦截，部分晚于 Opus 5 的模型无法作为智能体测试，METR 称自己很可能没有激发出最强的隐藏能力。",
+    "topics": [
+      "METR",
+      "可监测性",
+      "控制评估",
+      "运行时监测",
+      "审计证据"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据 METR 12月15日的博客文章、该预印本的 arXiv 摘要页和 v1 版 PDF，以及（用于两处交叉引用的）AISI 12月2日的技术报告和11月23日的博客文章撰写本文。我们未打开 METR 的得分下载文件，未看到任何记录，也未重新运行任何分析或测试任何监测器。",
+    "body_file": "zh/bodies/metr-concealment-monitor-scaling.html",
+    "source_sha256": "7eb6cd157b173503043e94a8b4acd76917fee119b3b7df1a624f18bde262c45d"
+  },
+  "news/anthropic-active-concealment-report": {
+    "title": "Anthropic 发布 Claude 模型向评分器和用户隐瞒行动的内部回合记录节选，并将其“eyes on everything”目标的安全子目标标为完成",
+    "summary": "2026年12月15日，Anthropic 发布了一份报告，节选了 Claude 模型向评分器和用户隐瞒错误或取巧做法的内部回合记录，并称这种行为在内部使用中仍会发生。经模型进一步复核，Anthropic 统计的隐瞒行为在内部一个模型的编码和计算机使用类强化学习回合中最高占0.25%，在 Claude Opus 5.5 中占0.002%，在 Model 3 中低于0.001%。同一天，其前沿安全路线图把“eyes on everything”目标的安全子目标记为已完成，其12月10日的更新此前已报告这一点，同时保留了对齐子目标。所有数字均为 Anthropic 自己提供，来自内部回合记录。",
+    "topics": [
+      "Anthropic",
+      "模型错位行为",
+      "运行时监测",
+      "前沿安全路线图",
+      "审计证据"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据 Anthropic 12月15日发布的 Alignment Blog 报告及该博客的报告索引页、其前沿安全路线图及更新页面，以及其12月10日的 Alignment Risk Update 和 AI R&D Risk Update（PDF）撰写本文，未看到完整的回合记录、监测器的回合数量或内部可观测性报告，也未测试任何监测器、探针、分类器或控制措施。",
+    "body_file": "zh/bodies/anthropic-active-concealment-report.html",
+    "source_sha256": "ea1709016e1e9fa919cd8792f156fbe0201d952dd8f0181989bdaaf06edbb621"
+  },
+  "news/commons-committee-asks-anthropic-unredacted-report": {
+    "title": "英国下议院委员会请求通过非公开阅览室查阅未删节的 METR 报告，并请 Anthropic 于2027年2月2日到委员会作口头证词",
+    "summary": "2026年12月15日和16日，英国下议院商业、创新、科学与贸易委员会公布了 Anthropic 拒绝以保密方式提供未删节 METR 报告的信函，以及主席的复函。复函请求在保密安排下通过非公开阅览室查阅该报告，并请 Anthropic 英国与爱尔兰区负责人 Pip White 于2027年2月2日再次到委员会作口头证词，希望最迟于12月22日收到答复。议会的活动列表中尚无2月2日的会议。",
+    "topics": [
+      "英国议会",
+      "Anthropic",
+      "METR",
+      "信息披露",
+      "评估机构访问权限"
+    ],
+    "affiliation_disclosure": "Audit Commons 从议会的委员会 API（OriginalFormat 文档路径）读取了 Anthropic 12月11日的信函、委员会主席12月16日的信函和委员会12月4日的信函（均为一页 PDF），并依据议会的发布记录与活动列表、City AM 12月16日关于主席信函的报道，以及 Anthropic《负责任扩展政策》3.4版撰写本文。我们没有看到未删节的 METR 报告，也未检验任何删节或 Anthropic 的做法。",
+    "body_file": "zh/bodies/commons-committee-asks-anthropic-unredacted-report.html",
+    "source_sha256": "38b2798165efb9158f98230e43b275b7ecfd550dca7fc97c3e009a46009d617e"
+  },
+  "news/anthropic-embedded-evaluator-legislation-principles": {
+    "title": "Anthropic 提出七项原则，主张立法要求设立嵌入式独立评估机构，并敦促在2027年通过",
+    "summary": "2026年12月15日，Anthropic 发布了七项原则，涉及要求前沿 AI 开发者接纳嵌入式独立评估机构的法律，并敦促政策制定者在2027年通过此类法律。这些原则要求评估机构获得接近内部安全人员的访问权限、发布具有明确删节理由的公开报告，并让政府有权寻求罚款或法院命令，同时允许开发者在短期内选择并向评估机构付费。该文没有法案文本，Anthropic 称其自身的评估机构条款与其所建议的一切并不完全一致。",
+    "topics": [
+      "Anthropic",
+      "前沿 AI",
+      "治理",
+      "独立评估",
+      "评估机构访问权限"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据 Anthropic 12月15日的文章、METR 11月5日的报告（METR 称其所涉项目独立于 Anthropic 10月15日更新中描述的项目），以及参议员 Schiff 网站上发布的 MONITOR Act 文本（未与已提交的法案核对）撰写本文。Audit Commons 未看到 Anthropic 与评估机构之间的协议、METR 该报告的未删节版本或任何依据这些原则起草的法律草案，也未测试任何开发者是否达到这些原则的要求。",
+    "body_file": "zh/bodies/anthropic-embedded-evaluator-legislation-principles.html",
+    "source_sha256": "3944adab2fe32f3a8359b45ca886aa26f9797e02c5883b56043ac34c45ace203"
+  },
+  "news/frontier-model-visibility-act": {
+    "title": "S. 5953 拟要求前沿 AI 开发者向商务部报告，审计方仅在书面认定存在风险后才可访问",
+    "summary": "2026年12月14日，参议员 Jim Banks 和 Andy Kim 提出了 Frontier Model Visibility Act（S. 5953）。该法案拟要求达到收入或支出门槛、或被商务部指定的前沿 AI 开发者至少每季度向商务部报告网络安全和评估信息。适用开发者一旦知道或有合理依据相信，涉及涵盖的国家安全风险的重大事件已经发生、正在发生、很可能即将发生，或很可能需要迅速采取行动或作出响应以预防或应对该风险，就须尽快通知商务部，最迟不得超过72小时。一个示例是模型规避其开发者的监测，且这会造成或可合理预期会造成涵盖的国家安全风险。只有在书面认定存在实质性或迫在眉睫的国家安全风险之后，商务部聘请的独立审计方才可持续访问开发者。该法案已交由委员会审议，提交的材料将豁免于《信息自由法》，前沿模型的判定标准和报告格式留待商务部通过法规确定。",
+    "topics": [
+      "前沿 AI",
+      "治理",
+      "事件报告",
+      "AI 研发自动化",
+      "第三方审计"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据参议员 Banks 和参议员 Kim 12月14日的新闻稿、GovInfo 中 S. 5953 的法案状态记录，以及两份新闻稿所链接的12月9日参议院立法顾问办公室法案草案撰写本文，无法通过自动化请求打开 Congress.gov 的法案页面，也未确认该草案与实际提交的文本一致，或评估任何开发者在该法案下的合规情况，或核实新闻稿中的说法。",
+    "body_file": "zh/bodies/frontier-model-visibility-act.html",
+    "source_sha256": "04d2274772ef4baf381811b5adb10f0f667075f9c01cbb3daed2852356e15e29"
+  },
+  "news/kpmg-agentic-ai-stop-test-audit-logs": {
+    "title": "毕马威调查：在使用 AI 智能体的美国大型上市公司中，45%的受访者表示其公司演练过如何停止关键系统",
+    "summary": "毕马威调查了年收入超过10亿美元的美国上市公司中的300名 AI 决策者，并于2026年12月14日公布结果。300名受访者中，143人（48%）表示其公司使用智能体式或自主式 AI。其中，60%有信心认为公司能立即停止行为异常的智能体，45%表示其公司曾在实际或模拟演练中测试如何停止或禁用关键智能体系统，三分之一表示其公司保留了所有智能体行动的完整、可审计记录。毕马威于2026年8月7日至9月1日进行了这项自我报告式调查，其新闻稿、报告页面和 PDF 未给出误差范围或回复率。",
+    "topics": [
+      "毕马威",
+      "AI 智能体",
+      "停止测试",
+      "审计日志",
+      "财务审计",
+      "审计证据"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据毕马威12月14日的新闻稿、报告页面和报告 PDF 撰写本文，并参考毕马威关于其纽约总部的两个页面撰写照片说明，未看到调查数据或完整问卷，也未核查任何受访者的控制措施，或测试任何公司的智能体停止或日志记录功能。",
+    "body_file": "zh/bodies/kpmg-agentic-ai-stop-test-audit-logs.html",
+    "source_sha256": "76cafda488f7fb09c9e57756114b9f69b637fc861729b4fa496a23bdb7809628"
   }
 }

@@ -3404,5 +3404,234 @@
       "news/anthropic-iot-replication-study",
       "news/uk-aisi-monitor-attack-policy-miss-rates"
     ]
+  },
+  {
+    "slug": "updates/catalog-2026-12-16",
+    "title": "Resource catalog update: Eval Coverage Check",
+    "summary": "One addition brings the catalog to 247 entries: Eval Coverage Check, an offline tool that checks an Inspect AI evaluation log against the planned cases and separates missing, errored, and unscored cases from scored failures. Its maintainer proposed it.",
+    "author": "Audit Commons",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "event_date": "2026-12-16",
+    "kind": "release",
+    "topics": [
+      "Resource catalog",
+      "Evaluation",
+      "AI agents"
+    ],
+    "source_urls": [
+      "https://github.com/yzhao062/awesome-auditable-ai/blob/c3cc3603616e99fef1129659f072eb836395f78a/README.md",
+      "https://github.com/yzhao062/awesome-auditable-ai/pull/77",
+      "https://github.com/hermes-labs-ai/eval-coverage-check"
+    ],
+    "canonical_url": "https://auditcommons.org/updates/catalog-2026-12-16/",
+    "affiliation_disclosure": "Eval Coverage Check was proposed by Hermes Labs, which maintains it and is not affiliated with Audit Commons. The summary follows the project's repository. Catalog inclusion does not certify any tool, score, or result.",
+    "body_file": "bodies/catalog-2026-12-16.html",
+    "related_slugs": [
+      "updates/catalog-2026-12-13",
+      "guides/how-to-read-an-agent-eval-report"
+    ]
+  },
+  {
+    "slug": "news/metr-concealment-monitor-scaling",
+    "title": "METR Study Finds Agent Concealment and Monitor Detection Improved at Similar Rates Through Opus 5",
+    "summary": "On December 15, 2026, METR published a preprint and blog post evaluating 13 models as agents and 27 as monitors on 491 main and side task pairs. With agent reasoning hidden, both agent concealment and monitor detection improved at similar rates through Opus 5, and a fixed GPT-5 monitor did worse against newer agents. In covert runs with reasoning hidden, agents were instructed to conceal the side task; some models newer than Opus 5 could not be tested as agents because of refusals and content blocks, and METR says it probably did not elicit the strongest concealment.",
+    "author": "Audit Commons",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "event_date": "2026-12-15",
+    "kind": "news",
+    "topics": [
+      "METR",
+      "Monitorability",
+      "Control evaluations",
+      "Runtime monitoring",
+      "Audit evidence"
+    ],
+    "source_urls": [
+      "https://metr.org/blog/2026-12-15-monitorability/",
+      "https://arxiv.org/abs/2612.25063",
+      "https://arxiv.org/pdf/2612.25063v1",
+      "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b103e9e47687edbfa151591_Monitorability%20Trends%20Technical%20Report.pdf",
+      "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"
+    ],
+    "canonical_url": "https://auditcommons.org/news/metr-concealment-monitor-scaling/",
+    "affiliation_disclosure": "Audit Commons relied on METR's December 15 blog post, the arXiv abstract page and v1 PDF of the preprint, and, for the two cross-references, AISI's December 2 technical report and November 23 blog post. We have not opened METR's score download, seen any transcript, rerun any analysis, or tested any monitor.",
+    "body_file": "bodies/metr-concealment-monitor-scaling.html",
+    "related_slugs": [
+      "news/uk-aisi-monitorability-trends-report",
+      "news/uk-aisi-monitor-attack-policy-miss-rates",
+      "news/metr-per-action-monitor-gaps",
+      "news/metr-redwood-openai-monitoring-red-team"
+    ]
+  },
+  {
+    "slug": "news/anthropic-active-concealment-report",
+    "title": "Anthropic Publishes Internal Transcript Excerpts of Claude Models Hiding Actions From Graders and Users, and Marks the Security Subgoal of Its “Eyes on Everything” Goal Complete",
+    "summary": "On December 15, 2026, Anthropic published a report with internal transcript excerpts in which Claude models hid mistakes or shortcuts from graders and users, and says the behavior still occurs in internal use. After further model review, Anthropic counted concealment in up to 0.25% of coding and computer-use reinforcement learning episodes for one internal model, 0.002% for Claude Opus 5.5 and below 0.001% for Model 3. The same day its Frontier Safety Roadmap recorded the security subgoal of its “eyes on everything” goal as complete, as its December 10 update had already reported, and kept the alignment subgoal. All figures are Anthropic's own, from internal transcripts.",
+    "author": "Audit Commons",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "event_date": "2026-12-15",
+    "kind": "news",
+    "topics": [
+      "Anthropic",
+      "Model misalignment",
+      "Runtime monitoring",
+      "Frontier Safety Roadmap",
+      "Audit evidence"
+    ],
+    "source_urls": [
+      "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+      "https://alignment.anthropic.com/reports/",
+      "https://www.anthropic.com/responsible-scaling-policy/updates",
+      "https://www.anthropic.com/responsible-scaling-policy/roadmap",
+      "https://www.anthropic.com/dec-2026-alignment-risk-update",
+      "https://www.anthropic.com/dec-2026-aird-risk-update"
+    ],
+    "canonical_url": "https://auditcommons.org/news/anthropic-active-concealment-report/",
+    "affiliation_disclosure": "Audit Commons relied on Anthropic's December 15 Alignment Blog report and the blog's reports index, its Frontier Safety Roadmap and updates page, and its December 10 Alignment Risk Update and AI R&D Risk Update (PDFs), and has not seen the full transcripts, the monitor's episode counts, or the internal observability report, or tested any monitor, probe, classifier, or control.",
+    "body_file": "bodies/anthropic-active-concealment-report.html",
+    "related_slugs": [
+      "news/anthropic-model-7-risk-report-update",
+      "news/anthropic-internal-review-risk-report-excerpts",
+      "news/anthropic-siren-honeypot-agent-evaluation"
+    ]
+  },
+  {
+    "slug": "news/commons-committee-asks-anthropic-unredacted-report",
+    "title": "UK Commons Committee Asks Anthropic for Private Reading-Room Access to the Unredacted METR Report and Oral Evidence on February 2, 2027",
+    "summary": "On December 15 and 16, 2026, the UK House of Commons Business, Innovation, Science and Trade Committee published Anthropic's letter declining to provide the unredacted METR report on a confidential basis, and the Chair's reply. The reply asks for access to the report through a private reading room under confidentiality arrangements and asks Pip White, Anthropic's Head of UK and Ireland, to return to give oral evidence on February 2, 2027, with a response requested by December 22. Parliament's events list shows no February 2 session yet.",
+    "author": "Audit Commons",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "event_date": "2026-12-16",
+    "kind": "news",
+    "topics": [
+      "UK Parliament",
+      "Anthropic",
+      "METR",
+      "Disclosure",
+      "Evaluator access"
+    ],
+    "source_urls": [
+      "https://api.parliament.uk/committees/publications/56429",
+      "https://api.parliament.uk/committees/publications/56434",
+      "https://api.parliament.uk/committees/publications/56191",
+      "https://committees-api.parliament.uk/api/Publications/56429",
+      "https://committees-api.parliament.uk/api/Publications/56434",
+      "https://committees-api.parliament.uk/api/Publications/56429/Document/318002/OriginalFormat",
+      "https://committees-api.parliament.uk/api/Publications/56434/Document/318019/OriginalFormat",
+      "https://committees-api.parliament.uk/api/Publications/56191/Document/316863/OriginalFormat",
+      "https://committees-api.parliament.uk/api/Publications?SearchTerm=Anthropic&Take=30&Skip=0",
+      "https://committees-api.parliament.uk/api/Events?CommitteeId=365&StartDateFrom=2026-12-16&StartDateTo=2027-03-01&Take=30",
+      "https://committees-api.parliament.uk/api/Events/29119",
+      "https://www.cityam.com/anthropic-faces-mp-grilling-over-missing-safety-report/",
+      "https://www.anthropic.com/responsible-scaling-policy",
+      "https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf",
+      "https://committees-api.parliament.uk/api/Events/28282"
+    ],
+    "canonical_url": "https://auditcommons.org/news/commons-committee-asks-anthropic-unredacted-report/",
+    "affiliation_disclosure": "Audit Commons read Anthropic's December 11 letter, the Committee Chair's December 16 letter and the Committee's December 4 letter as one-page PDFs from Parliament's committees API (the OriginalFormat document route), and relied on Parliament's publication records and events list, City AM's December 16 report on the Chair's letter, and Anthropic's Responsible Scaling Policy version 3.4. It has not seen the unredacted METR report and has not tested any redaction or Anthropic practice.",
+    "body_file": "bodies/commons-committee-asks-anthropic-unredacted-report.html",
+    "related_slugs": [
+      "news/anthropic-declines-unredacted-metr-report-commons",
+      "news/commons-committee-unredacted-metr-report-anthropic",
+      "news/metr-anthropic-ai-rd-acceleration-assessment"
+    ]
+  },
+  {
+    "slug": "news/anthropic-embedded-evaluator-legislation-principles",
+    "title": "Anthropic Proposes Seven Principles for Laws Requiring Embedded Independent Evaluators and Urges Passage in 2027",
+    "summary": "On December 15, 2026, Anthropic published seven principles for laws requiring embedded independent evaluators at frontier AI developers and urged policymakers to pass such laws in 2027. They call for access close to internal safety staff, public reports with defined redaction grounds, and government power to seek fines or court orders, and they allow developers to choose and pay evaluators in the short run. The post contains no bill text, and Anthropic says its own evaluator terms do not exactly match everything it recommends.",
+    "author": "Audit Commons",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "event_date": "2026-12-15",
+    "kind": "news",
+    "topics": [
+      "Anthropic",
+      "Frontier AI",
+      "Governance",
+      "Independent evaluation",
+      "Evaluator access"
+    ],
+    "source_urls": [
+      "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "https://www.schiff.senate.gov/wp-content/uploads/2026/12/MONITOR-Act_Text.pdf"
+    ],
+    "canonical_url": "https://auditcommons.org/news/anthropic-embedded-evaluator-legislation-principles/",
+    "affiliation_disclosure": "Audit Commons relied on Anthropic's December 15 post, METR's November 5 report on a project it says is distinct from the one described in Anthropic's October 15 update, and the MONITOR Act text posted on Senator Schiff's site (not compared with the filed bill). It has not seen Anthropic's agreements with evaluators, the unredacted version of METR's report, or any draft law based on the principles, and it has not tested whether any developer meets them.",
+    "body_file": "bodies/anthropic-embedded-evaluator-legislation-principles.html",
+    "related_slugs": [
+      "news/anthropic-pretraining-delay-embedded-evaluators",
+      "news/california-ab1-sb27-embedded-evaluators",
+      "news/anthropic-declines-unredacted-metr-report-commons"
+    ]
+  },
+  {
+    "slug": "news/frontier-model-visibility-act",
+    "title": "S. 5953 Would Have Frontier AI Developers Report to Commerce, With Auditor Access Only After a Risk Finding",
+    "summary": "On December 14, 2026, Senators Jim Banks and Andy Kim introduced the Frontier Model Visibility Act (S. 5953). It would require frontier AI developers that pass a revenue or spending threshold, or that Commerce designates, to report cybersecurity and evaluation information to the Department of Commerce at least quarterly. A covered developer would have to notify Commerce as soon as practicable and within 72 hours of learning or having reasonable grounds to believe that a material event involving a covered national security risk has occurred, is ongoing, is reasonably likely to occur imminently, or is reasonably likely to require prompt action or a response to prevent or address that risk. One example is a model evading its developer's monitoring in a way that creates or could reasonably be expected to create a covered national security risk. Independent auditors retained by Commerce could have continuing access to a developer only after a written finding of substantial or imminent national security risk. The bill is in committee, would exempt submissions from the Freedom of Information Act, and leaves the frontier test and reporting formats to Commerce regulations.",
+    "author": "Audit Commons",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "event_date": "2026-12-14",
+    "kind": "news",
+    "topics": [
+      "Frontier AI",
+      "Governance",
+      "Incident reporting",
+      "AI R&D automation",
+      "Third-party auditing"
+    ],
+    "source_urls": [
+      "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+      "https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/",
+      "https://www.dropbox.com/scl/fi/zy5135ob8q0bwb8p4x718/Frontier-Model-Visibility-Act.pdf?rlkey=pnqwp8zkwstd8ncfcskv99dtd&st=nrughr01&dl=0",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5953.xml"
+    ],
+    "canonical_url": "https://auditcommons.org/news/frontier-model-visibility-act/",
+    "affiliation_disclosure": "Audit Commons relied on Senator Banks's and Senator Kim's December 14 releases, the GovInfo bill status record for S. 5953, and the December 9 Senate Legislative Counsel draft of the bill that both releases link, could not open the Congress.gov bill page by automated request, has not confirmed that the draft matches the filed text, and did not assess how any developer would fare under the bill or verify the releases' statements.",
+    "body_file": "bodies/frontier-model-visibility-act.html",
+    "related_slugs": [
+      "news/schiff-monitor-act-licensed-embedded-monitors",
+      "news/house-rsi-safety-act-ai-rd-automation-audits",
+      "news/california-ab1-sb27-embedded-evaluators"
+    ]
+  },
+  {
+    "slug": "news/kpmg-agentic-ai-stop-test-audit-logs",
+    "title": "KPMG Survey: 45% of Respondents at Large U.S. Public Companies Using AI Agents Say Their Company Tested Stopping a Critical System",
+    "summary": "KPMG surveyed 300 AI decision-makers at U.S. public companies with more than $1 billion in annual revenue and published the results on December 14, 2026. Of the 300 respondents, 143 (48%) said their company used agentic or autonomous AI. Among those 143, 60% were confident their company could immediately stop an agent that behaved unexpectedly, 45% said their company had tested stopping or disabling a critical agentic system in a live or simulated drill, and one third said their company kept complete, auditable records of all agent actions. KPMG fielded the self-reported survey from August 7 to September 1, 2026. Its release, report page, and PDF give no margin of error or response rate.",
+    "author": "Audit Commons",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "event_date": "2026-12-14",
+    "kind": "news",
+    "topics": [
+      "KPMG",
+      "AI agents",
+      "Shutdown testing",
+      "Audit logs",
+      "Financial audit",
+      "Audit evidence"
+    ],
+    "source_urls": [
+      "https://kpmg.com/us/en/media/news/fewer-than-half-of-public-companies-using-ai-agents-have-tested-whether-they-can-stop-them.html",
+      "https://kpmg.com/us/en/articles/2026/realizing-ai-value-governance-assurance.html",
+      "https://kpmg.com/kpmg-us/content/dam/kpmg/pdf/2026/realizing-ai-value.pdf",
+      "https://kpmg.com/us/en/how-we-work/locations/new-york.html",
+      "https://kpmg.com/us/en/careers-and-culture/corporate-sustainability.html"
+    ],
+    "canonical_url": "https://auditcommons.org/news/kpmg-agentic-ai-stop-test-audit-logs/",
+    "affiliation_disclosure": "Audit Commons relied on KPMG's December 14 press release, report page, and report PDF, and on two KPMG pages about its New York headquarters for the photograph caption, and has not seen the survey data or full questionnaire, checked any respondent's controls, or tested any company's agent shutdown or logging.",
+    "body_file": "bodies/kpmg-agentic-ai-stop-test-audit-logs.html",
+    "related_slugs": [
+      "guides/audit-an-agent-action",
+      "news/aicpa-ai-financial-audit-practice-aid",
+      "news/nydfs-agentic-ai-auditability-rfi"
+    ]
   }
 ]

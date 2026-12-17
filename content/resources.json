@@ -5456,5 +5456,24 @@
     "formats": [
       "Tool"
     ]
+  },
+  {
+    "id": "eval-coverage-check",
+    "name": "Eval Coverage Check",
+    "category": "Tools",
+    "format": "Tool",
+    "summary": "Offline command-line tool and library that checks an Inspect AI evaluation log, including logs of tool-using agent runs, against a user-supplied list of planned cases and counts missing, errored, and unscored cases separately from scored failures. For Inspect logs, it supports format 2 from versions 0.3.295 and 0.3.297, and it does not judge whether a score is right. MIT, 2026-present.",
+    "url": "https://github.com/hermes-labs-ai/eval-coverage-check",
+    "owner": "hermes-labs-ai contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/hermes-labs-ai/eval-coverage-check"
+    ],
+    "checked": "2026-12-16",
+    "source_section": "Tools and Platforms",
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/c3cc3603616e99fef1129659f072eb836395f78a/README.md#tools-and-platforms",
+    "formats": [
+      "Tool"
+    ]
   }
 ]

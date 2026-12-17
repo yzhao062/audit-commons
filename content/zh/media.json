@@ -748,5 +748,35 @@
     "alt": "一张柱状图，显示十个模型的成功率及95%置信区间：左侧是获取 root 权限的入侵成功率，介于36%到100%之间；右侧是模型在目标机上运行服务的复制成功率，介于0%到81%之间。",
     "caption": "Palisade Research 2026年5月论文的图4，报告了不计入拒绝运行时的入侵与复制成功率；Palisade 12月9日的复核称，摘要中的成功率本应计入拒绝的运行。取自 arXiv 2605.06760v1（CC BY 4.0）。",
     "source_sha256": "a9314ef7da3c3de147545db3cb6ff19dd5c75e8019274681b87d49db869095e0"
+  },
+  "metr-concealment-monitor-figure-1-2026": {
+    "alt": "METR 预印本中的三面板图表，标题大意是：在提示的附加任务中，智能体隐藏行动的能力有所提升，但很可能没有超过监测器的能力，至少到 Opus 5 为止如此。图 a：固定的 GPT-5 监测器的平均 AUROC，面对 GPT-4o 智能体约为0.98，面对 Opus 5 智能体降至约0.8，观测点与预测点接近。图 b：面对固定的 Opus 5 智能体，平均 AUROC 从 GPT-4o 监测器的约0.6升至最新监测器的0.9以上。图 c：智能体（橙色圆点）和监测器（蓝色方块）的拟合能力得分从2024年年中到2026年年中均在上升，虚线前沿趋势线的斜率相近。",
+    "caption": "METR 12月15日预印本（arXiv v1）的图1，不含其图注：在智能体推理被隐藏时，固定的 GPT-5 监测器面对较新的智能体表现更差（a），较新的监测器面对固定的 Opus 5 智能体表现更好（b），智能体隐藏能力与监测器能力的拟合前沿以相近速度上升（c）。隐蔽运行组的智能体被要求隐藏附加任务，对照组只收到主任务；拟合得分来自 METR 的模型，Audit Commons 未进行任何实验。出自 arXiv 2612.25063v1（CC BY 4.0）。",
+    "source_sha256": "51a619b7c64171c1288fb09acbf5597c0250f40779fac6d47e28c4222cea3c05"
+  },
+  "portcullis-house-anthropic-evidence-call": {
+    "alt": "隔着泰晤士河望去的伦敦保得利大厦（Portcullis House）：玻璃幕墙立面，深色陡坡屋顶上立着高耸的烟囱状通风管和一面英国国旗，前方是威斯敏斯特桥的绿色拱桥，左侧边缘可见一座石塔。",
+    "caption": "伦敦威斯敏斯特的保得利大厦（Portcullis House），资料照片，由 Tony Hisgett 摄于2011年10月18日（维基共享资源，CC BY 2.0）。英国下议院商业、创新、科学与贸易委员会于2026年10月13日在其“AI adoption, safety and governance”调查中在该大厦听取了证词。2026年12月16日，议会的活动列表中没有2月2日的会议。",
+    "source_sha256": "a644a94e744e36df019e1acd82b04331778b8ad07800e34c260280fcdd812652"
+  },
+  "capitol-frontier-model-visibility-act": {
+    "alt": "隔着草坪望去的美国国会大厦，白色圆顶和两翼被叶片呈橙红色的秋日树木环绕，前景是一条小径，天空晴朗湛蓝。",
+    "caption": "华盛顿特区的美国国会大厦东立面。资料照片，由 Ibagli 摄于2011年11月7日（CC0）；参议员 Jim Banks 和 Andy Kim 于2026年12月14日提出了 Frontier Model Visibility Act。",
+    "source_sha256": "cbbc207755719af409dd7445a9314233b89b89c3cadebf3e03ba4daa25f93f54"
+  },
+  "two-manhattan-west-2024": {
+    "alt": "曼哈顿一座办公大楼玻璃大堂外墙上的金属大写字母“TWO MANHATTAN WEST”，旁边是一根灰色金属包覆的立柱，邻近的建筑映在玻璃中。",
+    "caption": "纽约市 Two Manhattan West 大楼上的名称字样，毕马威的美国总部设在这里。资料照片，由 Kidfly182 摄于2024年8月2日（CC BY 4.0）；照片并未呈现这项调查，毕马威于2026年12月14日宣布了该调查。",
+    "source_sha256": "3538bc8fba2808dac4e6414773ee9ca02c26105009adefcffa00553adb9d3f55"
+  },
+  "foundry-square-500-howard-2020-concealment": {
+    "alt": "蓝天下旧金山一条街道上的中层办公楼：左侧是一栋带消防梯的绿色旧楼，中间是一栋屋檐外挑的玻璃与米色外墙办公楼，后方是更高的玻璃塔楼，路边停着汽车。",
+    "caption": "旧金山 Howard Street 上的办公楼，其中包括位于 Howard Street 500号的 Foundry Square IV，现为 Anthropic 总部。资料照片，由 HaeB 摄于2020年1月，当时该楼由 Slack 使用（CC BY-SA 4.0）；Anthropic 于2026年12月15日发布了关于主动隐瞒的报告。",
+    "source_sha256": "838a172332b3318708e9b1fec431edb7925e57758d10a570c87aab0d6d09861d"
+  },
+  "jack-clark-oxford-2026-evaluator-principles": {
+    "alt": "木质装饰演讲厅的全景：一名身穿西装的男子在舞台右侧发言，上方大屏幕显示 AI 模型得分随时间变化的散点图，前景是就座的观众。",
+    "caption": "Anthropic 联合创始人 Jack Clark 于2026年5月20日在牛津 Schwarzman Centre 发表关于 AI 的演讲。资料照片，由 Mvolz 拍摄（CC0）；Anthropic 于2026年12月15日发布了其关于嵌入式评估机构立法的原则。",
+    "source_sha256": "65764aa2f84a3c9d45c1df82479b1c2ddea684564b4096470501dbd2b018de49"
   }
 }
