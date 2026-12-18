@@ -3650,8 +3650,6 @@
     "source_urls": [
       "https://hermes-labs.ai/research/examples/eval-coverage-check/pair.mjs",
       "https://inspect.aisi.org.uk/eval-logs.html",
-      "https://inspect.aisi.org.uk/extensions/",
-      "https://hermes-labs.ai/research/inspect-ai-score-missing-samples",
       "https://hermes-labs.ai/research/examples/eval-coverage-check/index.html#compare"
     ],
     "canonical_url": "https://auditcommons.org/guides/compare-agent-evaluations-by-case/",

@@ -1645,7 +1645,7 @@
       "证据评估"
     ],
     "body_file": "zh/bodies/compare-agent-evaluations-by-case.html",
-    "source_sha256": "a26812aa00c8f580396ed6b4b6462e554fde6e3d9dda4f41117bd103b9c161ee",
+    "source_sha256": "43c3aff51adb0db4089ce044d9e543f630ad0c4314bd03a3de731fb43dc751c3",
     "affiliation_disclosure": "本练习由 Eval Coverage Check 的维护方 Hermes Labs 在 AI 辅助下撰写，使用合成数据。收录本练习不代表 Audit Commons 或英国人工智能安全研究所对该工具的认可。"
   }
 }

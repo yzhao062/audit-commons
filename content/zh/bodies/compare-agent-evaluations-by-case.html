@@ -4,7 +4,7 @@
   <p>请看下面的假设示例。任务名称是虚构的，六行结果对应 <a href="https://hermes-labs.ai/research/examples/eval-coverage-check/index.html#compare">Eval Coverage Check 的合成对照示例</a>。示例没有实际运行智能体。往下读之前，先数数有多少项可以比较，再选出你最想优先排查的一项。</p>
   <div class="table-wrapper table-compact" role="region" aria-label="计划评估的六项任务" tabindex="0">
     <table>
-      <caption>每项任务计划运行一次，两轮使用同一个评分器</caption>
+      <caption>合成数据。每项任务计划运行一次，两轮使用同一个评分器</caption>
       <thead><tr><th scope="col">任务</th><th scope="col">旧版</th><th scope="col">新版</th></tr></thead>
       <tbody>
         <tr><th scope="row">查找空闲时段</th><td>通过</td><td>通过</td></tr>
@@ -29,8 +29,9 @@
   <h2 id="repeat">用自己的评估报告复查</h2>
   <ol>
     <li>评估前保存计划中的用例标识符和重复轮次，记录任务版本、评分器、预算和准备采用的阈值。</li>
-    <li>按用例和轮次将每份日志与计划逐项核对。使用 <a href="https://inspect.aisi.org.uk/eval-logs.html">Inspect AI 评估日志</a>时，可以用样本标识符和轮次（epoch）配对。<a href="https://hermes-labs.ai/research/examples/eval-coverage-check/pair.mjs">示例数据</a>特意颠倒了第二份日志的行序，按行号配对就会把不同的任务放在一起。配对前先检查是否有重复键，输入是否有变化。如果发生重试，要明确采用哪一次尝试的记录。</li>
+    <li>使用 <a href="https://inspect.aisi.org.uk/eval-logs.html">Inspect AI 评估日志</a>时，先确认两份日志的 <code>status</code> 都是 <code>success</code>。否则，报告运行状态，暂不比较得分。</li>
+    <li>按用例和轮次将每份日志与计划逐项核对。在 Inspect 中，用样本标识符和轮次（epoch）配对。<a href="https://hermes-labs.ai/research/examples/eval-coverage-check/pair.mjs">示例数据</a>特意颠倒了第二份日志的行序，按行号配对就会把不同的任务放在一起。配对前先检查是否有重复键，输入是否有变化。如果发生重试，要明确采用哪一次尝试的记录。</li>
     <li>报告可比较的配对数和计划总数。其余情况要区分记录缺失、已记录的错误、评分缺失和评分尺度不同。分别列出进步和退步的项目，注明各自影响哪些上线条件。</li>
   </ol>
-  <p>要复核计算过程，请打开 <a href="https://hermes-labs.ai/research/inspect-ai-score-missing-samples">Hermes Labs 的操作说明</a>，打开两轮总分相同的示例。在工具中点击“Try two runs with matching totals”，再展开“Show planned case states locally”。<code>c-to-i</code> 和 <code>i-to-c</code> 就是发生变化的两行。<a href="https://inspect.aisi.org.uk/extensions/">Inspect 扩展目录</a>在 Analysis 类别下收录了这项工具。用纸笔也能完成同样的练习。</p>
+  <p>也可以用纸笔复核结果。若要在 Eval Coverage Check 中验证，点击“Try two runs with matching totals”，再展开“Show planned case states locally”。<code>c-to-i</code> 和 <code>i-to-c</code> 就是发生变化的两行。</p>
 </section>

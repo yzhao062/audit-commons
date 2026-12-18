@@ -4,7 +4,7 @@
   <p>Try this hypothetical example. The task names below are invented. The six rows follow the <a href="https://hermes-labs.ai/research/examples/eval-coverage-check/index.html#compare">synthetic comparison in Eval Coverage Check</a>. No agent ran. Before reading on, count the cases you can compare and decide which one you would investigate first.</p>
   <div class="table-wrapper table-compact" role="region" aria-label="Six planned tasks" tabindex="0">
     <table>
-      <caption>One planned attempt per task, with the same scorer in both runs</caption>
+      <caption>Synthetic data. One planned attempt per task, with the same scorer in both runs</caption>
       <thead><tr><th scope="col">Task</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
       <tbody>
         <tr><th scope="row">Find a free slot</th><td>Pass</td><td>Pass</td></tr>
@@ -29,8 +29,9 @@
   <h2 id="repeat">Repeat the check on a report</h2>
   <ol>
     <li>Save the planned case identifiers and repetitions before running the evaluation. Record the task version, scorer, budget and any threshold you will apply.</li>
-    <li>Match each run to that list by case and repetition. In <a href="https://inspect.aisi.org.uk/eval-logs.html">Inspect AI evaluation logs</a>, use the sample ID and epoch. The <a href="https://hermes-labs.ai/research/examples/eval-coverage-check/pair.mjs">example data</a> deliberately reverse the row order in the second log. Matching by position would pair different tasks. Check for duplicate keys and changed inputs before pairing rows. A retry needs an explicit rule for choosing the attempt.</li>
+    <li>For <a href="https://inspect.aisi.org.uk/eval-logs.html">Inspect AI evaluation logs</a>, check that both runs have <code>status</code> set to <code>success</code>. Otherwise, report the run status and pause the comparison.</li>
+    <li>Match each run to the plan by case and repetition. In Inspect, use the sample ID and epoch. The <a href="https://hermes-labs.ai/research/examples/eval-coverage-check/pair.mjs">example data</a> deliberately reverse the row order in the second log. Matching by position would pair different tasks. Check for duplicate keys and changed inputs before pairing rows. A retry needs an explicit rule for choosing the attempt.</li>
     <li>Report the number of comparable pairs over the planned total. For the rest, distinguish an absent record from a recorded error, a missing score and a score on a different scale. List improvements and regressions separately, with any release requirements they affect.</li>
   </ol>
-  <p>To check the arithmetic, follow the matching-totals example in the <a href="https://hermes-labs.ai/research/inspect-ai-score-missing-samples">Hermes Labs walkthrough</a>. In the checker, click “Try two runs with matching totals” and expand “Show planned case states locally”. The rows <code>c-to-i</code> and <code>i-to-c</code> are the two changes. The <a href="https://inspect.aisi.org.uk/extensions/">Inspect extensions gallery</a> lists the checker under Analysis. You can do the same exercise on paper.</p>
+  <p>You can check the arithmetic on paper. To replay the example in Eval Coverage Check, click “Try two runs with matching totals” and expand “Show planned case states locally”. The rows <code>c-to-i</code> and <code>i-to-c</code> are the two changes.</p>
 </section>
