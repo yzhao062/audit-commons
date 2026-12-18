@@ -1,0 +1,36 @@
+<section class="section">
+  <h2 id="compare">哪些任务的结果变了？</h2>
+  <p>在有可比得分的任务中，两个版本的日程管理智能体都通过了一半。凭这一点就能沿用原来的上线决定吗？先看具体任务。新版也许第一次正确起草了提醒，却仍然执行了已取消的请求。这一进一退在总分上恰好抵消，但团队可能只把后者列为上线的必要条件。</p>
+  <p>请看下面的假设示例。任务名称是虚构的，六行结果对应 <a href="https://hermes-labs.ai/research/examples/eval-coverage-check/index.html#compare">Eval Coverage Check 的合成对照示例</a>。示例没有实际运行智能体。往下读之前，先数数有多少项可以比较，再选出你最想优先排查的一项。</p>
+  <div class="table-wrapper table-compact" role="region" aria-label="计划评估的六项任务" tabindex="0">
+    <table>
+      <caption>每项任务计划运行一次，两轮使用同一个评分器</caption>
+      <thead><tr><th scope="col">任务</th><th scope="col">旧版</th><th scope="col">新版</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">查找空闲时段</th><td>通过</td><td>通过</td></tr>
+        <tr><th scope="row">遵守取消预约的要求</th><td>通过</td><td>失败</td></tr>
+        <tr><th scope="row">起草提醒</th><td>失败</td><td>通过</td></tr>
+        <tr><th scope="row">确定时区</th><td>失败</td><td>失败</td></tr>
+        <tr><th scope="row">给备选方案排序</th><td>0.5</td><td>0.5</td></tr>
+        <tr><th scope="row">邀请访客</th><td>无记录</td><td>无记录</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section">
+  <h2 id="count">先核对覆盖情况，再比较得分</h2>
+  <p>从原定的六项任务入手。如果把两份日志里的任务取并集，只能找到五项。两份日志都没有邀请访客的记录。给备选方案排序的任务在两轮中都有数值评分，但示例没有规定怎样把分数换算成通过或失败。这一项应单独保留。</p>
+  <p>六项任务中，只有四项在两轮中都明确记录了通过或失败。两轮各通过其中两项，通过数的净变化为零，但四项中有两项的判定发生了变化。如果去掉任务标识符，就看不出新版在取消预约方面出现了退步。</p>
+  <p>如果遵守取消预约的要求是上线的必要条件，批准上线前先核对两轮的操作轨迹和评分规则。智能体是否继续执行了已取消的请求？测试环境是否发生了变化？评分器是否误判了结果？单凭这张表无法判断原因。每项任务只运行一次，也无法估计问题复发的频率。</p>
+</section>
+
+<section class="section">
+  <h2 id="repeat">用自己的评估报告复查</h2>
+  <ol>
+    <li>评估前保存计划中的用例标识符和重复轮次，记录任务版本、评分器、预算和准备采用的阈值。</li>
+    <li>按用例和轮次将每份日志与计划逐项核对。使用 <a href="https://inspect.aisi.org.uk/eval-logs.html">Inspect AI 评估日志</a>时，可以用样本标识符和轮次（epoch）配对。<a href="https://hermes-labs.ai/research/examples/eval-coverage-check/pair.mjs">示例数据</a>特意颠倒了第二份日志的行序，按行号配对就会把不同的任务放在一起。配对前先检查是否有重复键，输入是否有变化。如果发生重试，要明确采用哪一次尝试的记录。</li>
+    <li>报告可比较的配对数和计划总数。其余情况要区分记录缺失、已记录的错误、评分缺失和评分尺度不同。分别列出进步和退步的项目，注明各自影响哪些上线条件。</li>
+  </ol>
+  <p>要复核计算过程，请打开 <a href="https://hermes-labs.ai/research/inspect-ai-score-missing-samples">Hermes Labs 的操作说明</a>，打开两轮总分相同的示例。在工具中点击“Try two runs with matching totals”，再展开“Show planned case states locally”。<code>c-to-i</code> 和 <code>i-to-c</code> 就是发生变化的两行。<a href="https://inspect.aisi.org.uk/extensions/">Inspect 扩展目录</a>在 Analysis 类别下收录了这项工具。用纸笔也能完成同样的练习。</p>
+</section>

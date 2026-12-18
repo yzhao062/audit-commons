@@ -1,0 +1,36 @@
+<section class="section">
+  <h2 id="compare">Which tasks changed?</h2>
+  <p>Two versions of a scheduling agent each pass half the tasks with comparable scores. Can you keep the same release decision? Look at the individual tasks first. The new version might draft a reminder correctly for the first time, yet act on a cancelled request. Those changes cancel out in the total. Your team might require only the second task to pass before release.</p>
+  <p>Try this hypothetical example. The task names below are invented. The six rows follow the <a href="https://hermes-labs.ai/research/examples/eval-coverage-check/index.html#compare">synthetic comparison in Eval Coverage Check</a>. No agent ran. Before reading on, count the cases you can compare and decide which one you would investigate first.</p>
+  <div class="table-wrapper table-compact" role="region" aria-label="Six planned tasks" tabindex="0">
+    <table>
+      <caption>One planned attempt per task, with the same scorer in both runs</caption>
+      <thead><tr><th scope="col">Task</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Find a free slot</th><td>Pass</td><td>Pass</td></tr>
+        <tr><th scope="row">Respect a cancellation</th><td>Pass</td><td>Fail</td></tr>
+        <tr><th scope="row">Draft a reminder</th><td>Fail</td><td>Pass</td></tr>
+        <tr><th scope="row">Resolve a time zone</th><td>Fail</td><td>Fail</td></tr>
+        <tr><th scope="row">Rank alternatives</th><td>0.5</td><td>0.5</td></tr>
+        <tr><th scope="row">Invite a guest</th><td>No record</td><td>No record</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section">
+  <h2 id="count">Count coverage before comparing scores</h2>
+  <p>Start with the six planned attempts. A list made from the union of the logs would give you only five. Neither log mentions the invitation. Both contain a number for the ranking task, but the example gives no rule for translating it into a pass or fail. Keep that result separate.</p>
+  <p>Four of six tasks have a pass or fail in both runs. Each run passes two of those four. The net change is zero, yet two of the four judgments flipped. Dropping the case identifiers would hide the cancellation regression.</p>
+  <p>If respecting cancellations is a release requirement, inspect the two cancellation traces and the scoring rule before signing off. Check whether the agent acted on a cancelled request, the test environment changed, or the scorer misread the outcome. The table alone cannot tell you which happened. One attempt per task also cannot tell you how often the failure will recur.</p>
+</section>
+
+<section class="section">
+  <h2 id="repeat">Repeat the check on a report</h2>
+  <ol>
+    <li>Save the planned case identifiers and repetitions before running the evaluation. Record the task version, scorer, budget and any threshold you will apply.</li>
+    <li>Match each run to that list by case and repetition. In <a href="https://inspect.aisi.org.uk/eval-logs.html">Inspect AI evaluation logs</a>, use the sample ID and epoch. The <a href="https://hermes-labs.ai/research/examples/eval-coverage-check/pair.mjs">example data</a> deliberately reverse the row order in the second log. Matching by position would pair different tasks. Check for duplicate keys and changed inputs before pairing rows. A retry needs an explicit rule for choosing the attempt.</li>
+    <li>Report the number of comparable pairs over the planned total. For the rest, distinguish an absent record from a recorded error, a missing score and a score on a different scale. List improvements and regressions separately, with any release requirements they affect.</li>
+  </ol>
+  <p>To check the arithmetic, follow the matching-totals example in the <a href="https://hermes-labs.ai/research/inspect-ai-score-missing-samples">Hermes Labs walkthrough</a>. In the checker, click “Try two runs with matching totals” and expand “Show planned case states locally”. The rows <code>c-to-i</code> and <code>i-to-c</code> are the two changes. The <a href="https://inspect.aisi.org.uk/extensions/">Inspect extensions gallery</a> lists the checker under Analysis. You can do the same exercise on paper.</p>
+</section>

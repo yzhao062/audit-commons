@@ -1635,5 +1635,17 @@
     "affiliation_disclosure": "Audit Commons 依据毕马威12月14日的新闻稿、报告页面和报告 PDF 撰写本文，并参考毕马威关于其纽约总部的两个页面撰写照片说明，未看到调查数据或完整问卷，也未核查任何受访者的控制措施，或测试任何公司的智能体停止或日志记录功能。",
     "body_file": "zh/bodies/kpmg-agentic-ai-stop-test-audit-logs.html",
     "source_sha256": "76cafda488f7fb09c9e57756114b9f69b637fc861729b4fa496a23bdb7809628"
+  },
+  "guides/compare-agent-evaluations-by-case": {
+    "title": "两轮智能体评估得分相同，哪些任务的表现变了？",
+    "summary": "用纸笔逐项核对六项计划任务，找出相同通过率掩盖的一处退步，弄清还有哪两项没有纳入比较。",
+    "topics": [
+      "评估",
+      "智能体审计",
+      "证据评估"
+    ],
+    "body_file": "zh/bodies/compare-agent-evaluations-by-case.html",
+    "source_sha256": "a26812aa00c8f580396ed6b4b6462e554fde6e3d9dda4f41117bd103b9c161ee",
+    "affiliation_disclosure": "本练习由 Eval Coverage Check 的维护方 Hermes Labs 在 AI 辅助下撰写，使用合成数据。收录本练习不代表 Audit Commons 或英国人工智能安全研究所对该工具的认可。"
   }
 }

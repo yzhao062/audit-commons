@@ -1267,6 +1267,9 @@ button[data-filter]:focus-visible {
 .table-wrapper { max-width: 100%; overflow-x: auto; }
 .table-wrapper table { min-width: 560px; }
 .table-wrapper th[scope="row"] { width: 24%; min-width: 8rem; text-transform: none; letter-spacing: 0; overflow-wrap: normal; }
+.table-compact table { min-width: 0; }
+.table-compact th[scope="row"] { width: 44%; min-width: 0; overflow-wrap: anywhere; }
+.table-compact :is(th, td) { padding: 0.7rem 0.25rem; }
 .article-body th, .article-body td { overflow-wrap: normal; }
 .article-body th[scope="row"] { white-space: nowrap; }
 .article-body > .section { padding: 0 0 1.25rem; }
