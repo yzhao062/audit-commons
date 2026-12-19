@@ -17,7 +17,7 @@
   },
   "catchbench": {
     "summary": "一个用于审计智能体故障的基准。其离线 PRE 快速入门无需模型 API 密钥即可运行；其他基准测试路径则有额外的配置要求。",
-    "source_sha256": "22520d51e6aa7ab3a7a531b23a5f7d62cad2beff8d00becc87a296d203c407e5"
+    "source_sha256": "9800276a495633e3e4b5a4e417ce0ea17d34ead7b25f542bf26a05d804f1e4f3"
   },
   "auditable-agents": {
     "summary": "一个生态系统汇总页面，连接用于检查、策略执行及审查智能体行为的工具。各组件代码仓记录了当前最新能力。",
@@ -986,5 +986,13 @@
   "eval-coverage-check": {
     "summary": "离线命令行工具和库，将 Inspect AI 评测日志（包括使用工具的智能体运行日志）与用户提供的计划用例清单对照，把缺失、出错和未评分的用例与已评分的失败分开计数。对于 Inspect 日志，它支持 0.3.295 和 0.3.297 两个版本的格式 2 日志，也不判断分数本身是否正确。采用 MIT 许可，2026 年至今。",
     "source_sha256": "f73ae71bbe49a7d3eb1f64d15c16ec63bbe3b53415e02f5c3919b31ed081b70a"
+  },
+  "workgrade-evaluation-harness": {
+    "summary": "离线 Node.js 评分器，附带72个公开的合成商务用例，依据确定性断言和硬性政策门槛检查智能体提交的工具调用、回答和最终状态，例如未经批准支付发票；触犯这类门槛的运行在本地得零分。它不运行智能体；经评审的 Wave 1 分数加入了评分细则评审，并把这类违规的得分上限定为100分中的49分，其开发方 Utlyze 保留了所编写的240个用例中的168个不公开。代码采用 MIT 许可，公开用例和分数目录采用 CC BY 4.0 许可，2026 年至今。",
+    "source_sha256": "d689f6f753af096ab55b53e0e13d6dae2b9ae1de9aac3e448857b830d882dadd"
+  },
+  "neomundi-evidence-verify": {
+    "summary": "离线验证器，也以 neomundi-evidence-verify 之名发布在 PyPI 上，用于检查 NeoMundi 闭源引擎导出的证据归档：摘要是否一致、分离式 Ed25519 证明是否对应 NeoMundi 管理的密钥，以及 OpenTimestamps 证明中绑定的摘要。每次运行会报告哪些检查通过、哪些未经测试；要认证一个归档，需要可信的签名并与其签名摘要相符，而任何检查都不能说明记录完整或其中的回答真实。验证器采用 Apache-2.0 许可，规范、一致性语料、OpenTimestamps 示例和信任库以保留权利的方式发布，2026 年至今。",
+    "source_sha256": "55f1016b2fa6eb6a27184d4a73e5ff27797b56787c0aa51926adc22abff686f1"
   }
 }

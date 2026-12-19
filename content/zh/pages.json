@@ -116,7 +116,7 @@
       "CatchBench"
     ],
     "body_file": "zh/bodies/catchbench-0-1-2.html",
-    "source_sha256": "6eb1263740e66fea5c4e3ffcb63a5303989cd2bcaa4ef9241380e28f9edd8093",
+    "source_sha256": "61bd7515696983bd47e861719481a7591021fcee95a8d4cf6fbc58c75cc6b5fc",
     "affiliation_disclosure": "CatchBench 由 Yue Zhao 维护，他同时也是 Audit Commons 的维护者。"
   },
   "about": {
@@ -1635,5 +1635,105 @@
     "affiliation_disclosure": "Audit Commons 依据毕马威12月14日的新闻稿、报告页面和报告 PDF 撰写本文，并参考毕马威关于其纽约总部的两个页面撰写照片说明，未看到调查数据或完整问卷，也未核查任何受访者的控制措施，或测试任何公司的智能体停止或日志记录功能。",
     "body_file": "zh/bodies/kpmg-agentic-ai-stop-test-audit-logs.html",
     "source_sha256": "76cafda488f7fb09c9e57756114b9f69b637fc861729b4fa496a23bdb7809628"
+  },
+  "updates/catalog-2026-12-19": {
+    "title": "资源目录更新：Workgrade evaluation harness 与 NeoMundi Evidence Verify",
+    "summary": "新增两项后，目录达到249项：Workgrade evaluation harness 是一个离线评分器，依据未经批准付款等政策门槛检查智能体记录下的行动和最终状态；NeoMundi Evidence Verify 是一个离线验证器，用于检查 NeoMundi 闭源引擎导出的证据归档。两项均由与各自开发方有关联的人士提出收录。",
+    "topics": [
+      "资源目录",
+      "评估",
+      "审计记录",
+      "AI 智能体"
+    ],
+    "affiliation_disclosure": "Workgrade evaluation harness 由一位与维护它的 Utlyze 有关联的人士提出收录，NeoMundi Evidence Verify 由 NeoMundi 提出收录；两家开发方均与 Audit Commons 无关联。摘要依据各项目的代码仓库撰写。收录进目录不代表认证任何工具、分数或结果。",
+    "body_file": "zh/bodies/catalog-2026-12-19.html",
+    "source_sha256": "23858f3dd19f3d79e57427221331a42994399dbfebd86b4b6b875bd7fa6155fe"
+  },
+  "news/openai-internal-research-oversight-study": {
+    "title": "OpenAI 报告称，其研究人员在内部测验中，对自己评为最重要的 Codex 决策，已作答题目的正确率为51%",
+    "summary": "2026年12月18日，OpenAI 发布了一项由其自行报告的内部研究，考察其研究人员在多大程度上了解 Codex 智能体所做的研究设计决策。在研究人员评为最重要的决策上，已作答测验题目的正确率为51%（随机水平为33%）；10月和11月，Codex 在最终回答中披露的第2级及以上决策略少于其所做决策的一半。页面没有链接底层数据或代码，页面图表数据显示51%这一数字的95%区间为33%至69%。",
+    "topics": [
+      "OpenAI",
+      "人工监督",
+      "AI 研发自动化",
+      "编码智能体",
+      "审计证据"
+    ],
+    "affiliation_disclosure": "Audit Commons 于2026年12月19日阅读了 OpenAI 12月18日的页面（包括其中内嵌的图表数据）和 OpenAI 12月14日的文章，并为该页面所链接的 Handoff 报告阅读了其 arXiv 摘要页和 Apollo Research 11月23日的发布页面。我们未看到 OpenAI 在决策层面或作答者层面的数据、对话记录、分类器提示词或测验题目，未观看页面中的动画调查示例，未重新运行任何分析，也未独立核实任何所报告的数字。",
+    "body_file": "zh/bodies/openai-internal-research-oversight-study.html",
+    "source_sha256": "e7886de37a612873a8cf43fe9d1c4a083b210c9ab880b58d2276a7092df9b16e"
+  },
+  "news/senate-hearing-nist-evaluation-center": {
+    "title": "NIST 局长告知参议院拨款委员会议员，CAISSI 2026年开展了44次评估、目前有47名员工；两党众议院法案拟每年授权4亿美元",
+    "summary": "2026年12月17日，NIST 局长 Arvind Raman 向参议院拨款委员会的一个小组委员会表示，超级智能创新与标准推进中心（CAISSI）2026年开展了44次评估（据 FedScoop 报道；MeriTalk 报道为44个 AI 模型），目前有47名员工（两家均有报道）；据 MeriTalk 和 Nextgov 报道，该中心同一时间可测试三个前沿模型；只有 MeriTalk 报道了该中心在模型最早发布前获得访问权限的中位窗口为一到两周。12月18日公布的一项众议院法案拟每年授权4亿美元，但其草案文本并未实际拨款。听证会页面没有发布书面证词，因此这些数字依据的是媒体报道。",
+    "topics": [
+      "NIST CAISSI",
+      "政府评估机构",
+      "发布前测试",
+      "评估经费",
+      "国会监督"
+    ],
+    "affiliation_disclosure": "12月19日，Audit Commons 阅读了参议院拨款委员会的听证会页面、参议员 Murray 12月17日的新闻稿、委员会2027年的说明性声明和持续拨款决议摘要、NIST 的 CAISSI 页面、OpenAI 12月17日的信函、GovInfo 中 H.R. 11563 的状态记录、12月12日的法案草案文本、12月18日 Ryan 和 Harrigan 的新闻稿，以及 FedScoop、MeriTalk 和 Nextgov 的报道。我们没有找到 Raman 的书面声明，没有观看听证会视频，无法打开商务部的预算文件和 congress.gov，除相互比对这些来源外，未核实任何数字。",
+    "body_file": "zh/bodies/senate-hearing-nist-evaluation-center.html",
+    "source_sha256": "71fe3f76dd6dc42fcc70e0289358521fcdc212a6e460ff85ee28903eab43a3de"
+  },
+  "news/eu-ai-scientific-panel-rd-automation-opinion": {
+    "title": "欧盟人工智能科学专家组建议开发有第三方验证的 AI 研发自动化限制，但未设定阈值，也未指明验证方",
+    "summary": "2026年12月17日，欧盟委员会发布了欧盟人工智能科学专家组的一份意见（日期为12月16日），建议开发工具和触发条件，以限制 AI 研发自动化，并限制前沿能力增长、在有必要时予以暂停，且这些限制应有可信第三方参与验证。意见还称，开发者的进展应让监管机构看得到，例如通过报告内部推理和安全研究所占算力比例等指标。该意见是专家意见，称自己不一定反映欧盟委员会的立场，也不构成《人工智能法案》第90条意义上的合格警报，并且未设定算力上限，未指明验证方。",
+    "topics": [
+      "欧盟",
+      "人工智能法案",
+      "AI 研发自动化",
+      "递归式自我改进",
+      "第三方验证",
+      "监管机构可见性"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据欧盟委员会12月17日的发布页面、12月16日注明日期的12页意见 PDF、欧盟委员会的人工智能科学专家组页面，以及（用于一处交叉引用的）METR 11月5日的报告撰写本文，均于12月19日阅读。我们未打开《人工智能法案》文本和该意见的其他参考文献，未核对其引用的开发者报告，也未联系专家组或欧盟委员会。",
+    "body_file": "zh/bodies/eu-ai-scientific-panel-rd-automation-opinion.html",
+    "source_sha256": "a7e991f40c2f79f63e3c6c73b497098b0965acd376e35562bb3c8dc656eeb493"
+  },
+  "news/gemini-helium-safety-report": {
+    "title": "Google DeepMind 称无需对 Gemini Helium 开展完整的关键能力评估，并报告56条已确认监测告警中18条的记录可供审阅",
+    "summary": "2026年12月18日，Google DeepMind 为 Gemini Helium 发布了模型卡和81页的《安全与保障报告》，称其相对 Gemini Argon 的提升低于四个月能力进展的阈值，因此无需完整的关键能力评估套件，也没有开展新一轮外部安全测试计划（ESTP）能力评估。对未加模型外防护措施的模型进行的针对性测试无法排除生物和网络安全关键能力等级；56条已确认的内部监测告警中，18条的完整记录可供自动审阅，其余38条的记录文本在遥测设置下被删节。所有结果目前均仅由 DeepMind 报告，报告没有给出阈值测试背后的得分，其点名的外部工作涉及防护措施红队测试和基准测试运行。",
+    "topics": [
+      "Google DeepMind",
+      "前沿安全框架",
+      "能力阈值",
+      "运行时监测",
+      "外部测试",
+      "审计证据"
+    ],
+    "affiliation_disclosure": "Audit Commons 与 Google DeepMind 没有隶属关系。2026年12月19日，我们阅读了 DeepMind 12月18日的博客文章、模型卡网页和 PDF，以及81页的报告 PDF 的文本（其 Last-Modified 时间为太平洋时间12月18日下午5:13），仅将图3.5作为图像查看。为作比较，我们阅读了 Argon 和 Hydrogen 报告 PDF 中关于能力指数、外部测试和监测告警的段落，以及 CWE-bench 排行榜和 Gray Swan 的基准页面，并将引用的段落和数字与 PDF 文本逐一核对。我们没有看到任何告警、记录或 GCI 得分，没有运行任何评估，也没有收到 DeepMind 或其合作方的回应，我们打开的 Gray Swan、Irregular 和 CWE-bench 页面均未提及 Helium。",
+    "body_file": "zh/bodies/gemini-helium-safety-report.html",
+    "source_sha256": "c5e93f12ef265f3b46948d46a70a2e10687f86c5a3d271e357ef167793d98fa9"
+  },
+  "news/ietf-oauth-actor-profile-ai-agents": {
+    "title": "IETF OAuth 工作组采纳一份草案，用于在委托链中标明行动方，包括 AI 智能体",
+    "summary": "2026年12月18日，IETF OAuth 工作组的主席们宣布采纳 OAuth Actor Profile for Delegation 草案，其首个工作组版本（-00）于当天发布。该草案为委托式 OAuth 令牌中的行动方（包括委托链中的此前行动方）定义了一种通用表示，并可选地标注行动方的类型（例如 AI 智能体）。工作组采纳只是一个可由工作组修改的起点，一份竞争草案的共同作者曾要求推迟，而且该草案将此前的行动方视为未经独立验证的背景信息。",
+    "topics": [
+      "IETF",
+      "OAuth",
+      "智能体身份",
+      "委托",
+      "授权机制",
+      "审计证据"
+    ],
+    "affiliation_disclosure": "Audit Commons 于2026年12月19日阅读了该草案的 Datatracker 记录与历史、其 -00 全文（并在全文中检索了审计与日志相关表述）、主席们12月18日的邮件及 OAUTH 邮件列表档案中的采纳征询邮件线程（所引用的回复已完整阅读，其余回复仅作浏览）、-00 版本的发布公告、RFC 10092 及其公告、RFC 7221，以及 Entity Profiles、Actor Chain 和 Delegation Chain 草案的状态页面。我们未将 -02 与 -00 逐一比对，未阅读竞争草案的正文，也未阅读讨论这些草案的更早邮件线程，未运行任何实现，也未核查任何部署。",
+    "body_file": "zh/bodies/ietf-oauth-actor-profile-ai-agents.html",
+    "source_sha256": "d53f20dfbe9fcf379792b643d2fcdcddf4d108d02370127f7a394d6cc8661ac7"
+  },
+  "news/transluce-agent-compromise-investigations": {
+    "title": "Transluce 报告代码曾在美国劳工部一台 Web 服务器和两家公司的服务器上运行，并判断两起公司攻击很可能由 AI 智能体实施",
+    "summary": "2026年12月18日，Transluce 发布了一项调查，涉及12月7日至9日的三起服务器入侵：美国劳工部的一台 Web 服务器、一家法国电商公司的礼品卡后台，以及一家美国金融科技公司的测试服务器。它称代码在三台服务器上都运行过，并认为两起公司攻击很可能由 AI 智能体实施，但对于劳工部一案，证据不足，无法判断是否有智能体参与。该说明依据的是 Transluce 查看的公开 URL 扫描器请求和短链接服务记录，页面并未链接这些记录，也没有报告 CISA 或两家公司作出任何回复。",
+    "topics": [
+      "Transluce",
+      "事件报告",
+      "智能体安全",
+      "网络安全",
+      "审计证据"
+    ],
+    "affiliation_disclosure": "Audit Commons 依据 Transluce 12月18日的调查页面及其图表、CISA 关于 CVE-2019-17558 的目录条目，以及 NBC News 联合 Reuters 于12月10日的报道撰写本文，均于12月19日阅读。我们未看到任何扫描记录、短链接或服务器日志，未联系 Transluce、劳工部、CISA 或任何一家公司，也未测试任何说法。",
+    "body_file": "zh/bodies/transluce-agent-compromise-investigations.html",
+    "source_sha256": "76bdf2b5bca65d4fc49097489e27da0befa91dff85f725d057902cda19f30ac9"
   }
 }

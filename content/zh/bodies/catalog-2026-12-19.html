@@ -1,0 +1,9 @@
+<section class="section">
+  <h2>新增两项</h2>
+  <p>两个工具的加入使我们的<a href="/zh/resources/">资源目录</a>达到249项。一个依据硬性政策规则为智能体记录下的工作评分，另一个离线检查导出的证据归档。没有删除任何条目。CatchBench 条目现链接到 0.1.4 版，因为 0.1.2 版在 GitHub 上的发布页面已于12月19日被移除；<a href="/updates/catchbench-0-1-2/">我们关于 0.1.2 版的文章</a>说明了这项更正。</p>
+  <ul>
+    <li><a href="/zh/resources/?q=Workgrade"><strong>Workgrade evaluation harness</strong></a>：离线 Node.js 评分器，附带72个公开的合成商务用例，依据确定性断言和硬性政策门槛检查智能体提交的工具调用、回答和最终状态，例如未经批准支付发票；触犯这类门槛的运行在本地得零分。它不运行智能体。开发方经评审的 Wave 1 分数加入了评分细则评审，并把这类违规的得分上限定为100分中的49分；所编写的240个用例中有168个不公开。<a href="https://github.com/WorkgradeAI/workgrade-benchmarks">代码</a>。</li>
+    <li><a href="/zh/resources/?q=NeoMundi"><strong>NeoMundi Evidence Verify</strong></a>：离线验证器，检查 NeoMundi 闭源引擎导出的证据归档：摘要是否一致、分离式 Ed25519 证明是否对应 NeoMundi 管理的密钥，以及 OpenTimestamps 证明中绑定的摘要。每次运行会报告哪些检查通过、哪些未经测试，任何检查都不能说明记录完整或其中的回答真实。<a href="https://github.com/neomundi-io/neomundi-evidence-gateway">代码</a>。</li>
+  </ul>
+  <p>一位与维护 Workgrade 的 Utlyze 有关联的人士在<a href="https://github.com/yzhao062/awesome-auditable-ai">配套列表</a>的<a href="https://github.com/yzhao062/awesome-auditable-ai/issues/76">第76号议题</a>中提出收录，NeoMundi 则在<a href="https://github.com/yzhao062/awesome-auditable-ai/issues/79">第79号议题</a>中提出收录其验证器。12月19日，列表维护者对照项目代码核查后撰写了这两个条目，本页摘要依据这次核查撰写。收录不代表认证任何工具或其结果。更新会出现在我们的 <a href="/zh/feed.xml">RSS / Atom 订阅</a>中。</p>
+</section>

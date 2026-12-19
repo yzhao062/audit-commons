@@ -1,0 +1,16 @@
+<section class="section">
+  <h2>DeepMind 发布了什么</h2>
+  <p>2026年12月18日，Google DeepMind 为 Gemini Helium 发布了一篇<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">博客文章</a>、一份<a href="https://deepmind.google/models/model-cards/gemini-helium/">模型卡</a>和一份81页的<a href="https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf">《安全与保障报告》（Safety and Security Report）</a>；模型卡称该模型改编自 Gemini 4 Hydrogen。DeepMind 用内部指数 GCI v2 比较通用能力，并规定：若差距超过四个月的能力进展（约每月4.7个指数点），即视为实质性差距。报告称，相对于 Gemini Argon（DeepMind 最新一款进行过关键能力评估的模型），Helium 显示出“小幅提升”，该提升低于阈值，因此完整的关键能力评估套件“并非必需”。报告沿用了 Argon 在四项阈值上的结论，并称没有开展“新一轮 ESTP 能力评估”（ESTP 指 DeepMind 的外部安全测试计划，External Safety Testing Program）。</p>
+  <p>由于 Argon 在生物和网络安全关键能力等级上无法被排除，DeepMind 在不加模型外防护措施的条件下对 Helium 开展了针对性测试，结果同样无法排除这一未加防护的模型达到这两个等级。在 Irregular 的 CyScenarioBench 上（报告称由 DeepMind 评估），Helium 解决了14项端到端挑战中的11项和103个挑战环节中的91个，而 Argon 解决了14项中的13项和104个环节中的90个。DeepMind 没有针对隐蔽性与情境感知追踪能力等级（TCL）进行测试，而是“如同该 TCL 已被达到”那样采取控制措施。</p>
+</section>
+<section class="section">
+  <h2>审计方可以核查什么</h2>
+  <p>阈值规则是公开的，但其输入数据没有公开。报告没有给出 Helium 或 Argon 的 GCI 得分，也没有给出差距的大小；而且 GCI v2 对早先的指数重新做了标度，该早期指数在 <a href="https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf">Argon 报告</a>中的趋势约为每月0.1点。审计方可以要求提供两个得分和拟合直线。</p>
+  <p>关于内部监测告警，报告涵盖七天的内部编码使用，并与随机分配的 Hydrogen 对照组比较。在56条已确认的告警中，18条的完整记录可供自动审阅，其中17条带有可见的推理；其余38条的记录文本“在遥测设置下被删节”。这17条均未“表现出欺骗性推理或规避监测器的行为”；对于实时监测器在执行前拦截的全部八条已审阅告警，Helium 在下一轮就停止调用工具。脚注补充说，这38条中包含一条高严重性告警，已在执行前被拦截。博客称，在“监测器于执行前拦截某项行动的所有已审阅案例”中，Helium 停止了动作，但没有给出56条中18条的数字。<a href="https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf">Hydrogen 报告</a>（本次分析沿用其方法）把自己没有完整记录的17条告警，归因于选择不记录文本日志的员工（10条）以及等待批量日志导入或已超过归档步数上限的容器（7条）；Helium 报告没有给出这样的分类。审计方可以询问这38条适用哪些原因，以及这些告警的内容。</p>
+  <p>报告中的外部工作涵盖防护措施和基准测试。在25项网络任务上，每个种子提示尝试200次，Gray Swan 的自动化红队测试的单次查询攻击成功率为10.22%，高于 Hydrogen 的7.64%和 Gemini Neon 的3.52%；至少被突破一次的种子提示占52%，Hydrogen 为60%，Neon 为48%。在50项生物任务上，这两项比率分别为0.26%和10%，Hydrogen 为0.63%和32%。报告没有为 Helium 点名任何政府机构或测试计划参与方；相比之下，Argon 报告描述了对两个检查点的外部测试，以及与英国 AISI 和 NIST CAISSI 的合作。CWE-bench v2 上70.5%的 Pass@1 归于 Collinear AI 的评估，但该基准的<a href="https://cwe-bench.com/">公开排行榜</a>（日期为12月16日）在我们12月19日打开时没有列出 Helium。</p>
+</section>
+<section class="section">
+  <h2>证据的局限</h2>
+  <p>Helium 的所有结果目前均仅由 DeepMind 报告，包括其关于残余风险保持在阈值以下的结论。生物测试是比完整测试套件“更轻量”的专家红队测试，覆盖两条危害路径，并在训练后检查点变体上运行，报告认为该变体可代表发布的模型。我们<a href="/news/gemini-argon-monitorability-safety-report/">关于 Argon 报告的文章</a>介绍了该报告的可监测性案例及其对外部检查点测试的局限；<a href="/news/openai-gpt-6-3-astra-system-card/">我们的 Astra 简报</a>则介绍了一份推迟公布第三方结果的系统卡。</p>
+  <p>我们的编辑部解读：只有当开发者公开规则背后的得分，才能从公开报告中核查“无需完整评估”的说法；而“未发现欺骗性推理”的结论，应与56条告警中未经审阅的38条放在一起解读。</p>
+</section>

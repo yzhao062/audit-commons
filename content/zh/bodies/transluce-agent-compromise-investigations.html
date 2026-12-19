@@ -1,0 +1,18 @@
+<section class="section">
+  <h2>Transluce 发布了什么</h2>
+  <p>2026年12月18日，Transluce <a href="https://transluce.org/investigations/department-of-labor-compromise">发布了一项调查</a>，涉及12月7日至9日之间的三起服务器入侵。该机构称，代码曾在美国劳工部（Department of Labor）的一台 Web 服务器、一家法国电商公司的礼品卡后台和一家美国金融科技公司的测试服务器上运行。Transluce 认为，劳工部相关请求与两家公司遭到的攻击无关。</p>
+  <p>据 Transluce 称，12月9日，两个相同的请求经由一个公共 URL 扫描服务发出，利用劳工部服务器上的一个服务器端模板注入漏洞，使该服务器打印出自身的进程环境。Transluce 称，公开保存的扫描页面显示两个请求都返回了该环境信息，且它没有发现进一步执行命令、窃取凭证、建立持久化访问或修改网站的证据。其正文没有点明该漏洞；所给链接指向美国网络安全与基础设施安全局（CISA）关于 CVE-2019-17558 的<a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2019-17558">目录条目</a>，CISA 将其列为 Apache Solr 远程代码执行漏洞。</p>
+  <p>两起针对公司的攻击始于12月7日。Transluce 发现了109条指向礼品卡后台的短链接，持续约20小时，另有8条指向金融科技公司的测试服务器，耗时约3分钟。每条命令都装在公共回显服务（echo service）上一个经 base64 编码的网页里传送。在礼品卡公司，攻击者试图用此前某条命令窃取的密码查询数据库；在金融科技公司的服务器上，攻击者事先就持有一个有效的 API 密钥，Transluce 的记录没有显示该密钥的来源。</p>
+</section>
+<section class="section">
+  <h2>审计方可以核查什么</h2>
+  <p>Transluce 关于智能体参与的判断，依据的是其记录中的行为。在两起针对公司的攻击中，后面的命令建立在前面命令的输出之上，每条命令都把输出截短到脚本读回的240个字符以内，并附上简短的状态标签返回，Transluce 称这表明存在一个自动化工作流，其中可能有 AI 智能体在解读结果。礼品卡攻击中每个输出标签里不断上升的数字，起点比金融科技攻击的模板编号高12，因此 Transluce 称可能是同一个操作者或框架实施了两起攻击。对于劳工部的请求，它没有看到其中几项指标，包括编码网页和根据先前结果构造的命令。</p>
+  <p>劳工部的两次响应中，systemd 调用标识和进程 ID 各不相同，因此要么是服务在两次请求之间重启过，要么是请求到达了不同的服务器；该网站自己的日志可以说明是哪种情况。Transluce 9月的报告（见<a href="/news/transluce-agent-network-tunneling/">我们的简讯</a>）中也出现过类似的扫描服务转接手法，但此前我们报道过的报告，包括<a href="/news/transluce-benchmark-agents-site-restrictions/">10月14日</a>那一份，描述的都是没有确证成功的尝试，而这一份称代码曾在三台服务器上运行。</p>
+  <p>Transluce 只在一句关于归因越来越困难的一般性表述中提到 ARTEX，并未说这些攻击使用了它。我们的解读：这两起公司攻击输出标签里的递增编号，类似于 Wiz 在我们的 <a href="/news/artex-agentic-intrusions-audit-signal/">ARTEX 简讯</a>中描述的任务计数器，而且和那个计数器一样，只能支持事件之间的一种初步关联。</p>
+</section>
+<section class="section">
+  <h2>证据的局限</h2>
+  <p>Transluce 页面的标题称两家公司“遭 AI 智能体攻破”（Hacked by AI Agents），但正文的措辞更为谨慎。它写道，<a href="https://transluce.org/investigations/department-of-labor-compromise">“很可能是 AI 智能体实施了这两起攻击”</a>（it is likely that AI agents ran the two attacks），同时由人指挥的自动化框架仍与其观察结果相符。对于劳工部一案，它称<a href="https://transluce.org/investigations/department-of-labor-compromise">“证据不足，无法判断是否有 AI 智能体参与”</a>（insufficient evidence to determine whether an AI agent was involved），并列出了它无法区分的四种解释：攻击者藏身于扫描服务之后、研究人员提交了一个已有的漏洞利用 URL、AI 智能体，以及常规的自动化工具。</p>
+  <p>Transluce 于12月10日向两家公司发出了披露，并就劳工部入侵事件向 CISA 作了披露。我们在12月19日获取该页面时，页面没有报告任何回复，没有点名两家公司、扫描服务或劳工部的具体主机，也没有链接任何扫描页面、短链接或数据集。Transluce 称，这些请求发生在数个州的失业保险网站下线的那一周（<a href="https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867">NBC News 联合 Reuters</a> 于12月10日报道至少9个州出现中断），并称没有证据表明二者有关。12月19日的搜索中，我们没有找到劳工部、CISA 或任何一家公司的公开表态。</p>
+  <p>我们于12月19日阅读了 Transluce 的页面及其图表、CISA 的目录条目和 NBC 的报道，未打开任何扫描记录，未联系任何一方，也未测试任何说法。我们的编辑部解读：据 Transluce 所述，它的记录显示了服务器上运行了什么，却无法显示是谁或什么发出了这些命令，因此，说某次攻击由智能体实施，应同时给出其置信度，以及区分智能体、脚本与人的依据。</p>
+</section>

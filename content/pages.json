@@ -907,7 +907,7 @@
     "summary": "CatchBench 0.1.2 resolves packaging issues, reports missing optional checkouts cleanly, and keeps published scores unchanged.",
     "author": "Audit Commons",
     "published": "2026-09-15",
-    "updated": "2026-09-15",
+    "updated": "2026-12-19",
     "event_date": "2026-09-13",
     "kind": "release",
     "topics": [
@@ -916,7 +916,7 @@
       "CatchBench"
     ],
     "source_urls": [
-      "https://github.com/yzhao062/catchbench/releases/tag/v0.1.2"
+      "https://github.com/yzhao062/catchbench"
     ],
     "canonical_url": "https://auditcommons.org/updates/catchbench-0-1-2/",
     "affiliation_disclosure": "CatchBench is maintained by Yue Zhao, who also maintains Audit Commons.",
@@ -3632,6 +3632,248 @@
       "guides/audit-an-agent-action",
       "news/aicpa-ai-financial-audit-practice-aid",
       "news/nydfs-agentic-ai-auditability-rfi"
+    ]
+  },
+  {
+    "slug": "updates/catalog-2026-12-19",
+    "title": "Resource catalog update: Workgrade evaluation harness and NeoMundi Evidence Verify",
+    "summary": "Two additions bring the catalog to 249 entries: Workgrade evaluation harness, an offline grader that checks an agent's recorded actions and final state against policy gates such as unapproved payments, and NeoMundi Evidence Verify, an offline verifier for evidence archives exported by NeoMundi's closed-source engine. People affiliated with each maker suggested them.",
+    "author": "Audit Commons",
+    "published": "2026-12-19",
+    "updated": "2026-12-19",
+    "event_date": "2026-12-19",
+    "kind": "release",
+    "topics": [
+      "Resource catalog",
+      "Evaluation",
+      "Audit trails",
+      "AI agents"
+    ],
+    "source_urls": [
+      "https://github.com/yzhao062/awesome-auditable-ai/blob/26e2c3b154a61d4716cc283017fcdc63651fc964/README.md",
+      "https://github.com/yzhao062/awesome-auditable-ai/issues/76",
+      "https://github.com/yzhao062/awesome-auditable-ai/issues/79",
+      "https://github.com/WorkgradeAI/workgrade-benchmarks",
+      "https://github.com/neomundi-io/neomundi-evidence-gateway"
+    ],
+    "canonical_url": "https://auditcommons.org/updates/catalog-2026-12-19/",
+    "affiliation_disclosure": "Workgrade evaluation harness was suggested by a person affiliated with Utlyze, which maintains it, and NeoMundi Evidence Verify by NeoMundi; neither maker is affiliated with Audit Commons. The summaries follow the projects' repositories. Catalog inclusion does not certify any tool, score, or result.",
+    "body_file": "bodies/catalog-2026-12-19.html",
+    "related_slugs": [
+      "updates/catalog-2026-12-16",
+      "guides/how-to-read-an-agent-eval-report"
+    ]
+  },
+  {
+    "slug": "news/openai-internal-research-oversight-study",
+    "title": "OpenAI Reports Its Researchers Answered 51% of Attempted Quiz Questions Correctly on the Codex Decisions They Rated Most Important",
+    "summary": "On December 18, 2026, OpenAI published a self-reported internal study of how well its researchers follow the research design decisions that Codex agents make. Researchers answered 51% of attempted quiz questions correctly on the decisions they rated most important (chance is 33%), and Codex disclosed just under half of its level 2 and above decisions in October and November in its final answers. The page links no underlying data or code, and the 51% figure has a 95% interval of 33% to 69% in the page's chart data.",
+    "author": "Audit Commons",
+    "published": "2026-12-19",
+    "updated": "2026-12-19",
+    "event_date": "2026-12-18",
+    "kind": "news",
+    "topics": [
+      "OpenAI",
+      "Human oversight",
+      "AI R&D automation",
+      "Coding agents",
+      "Audit evidence"
+    ],
+    "source_urls": [
+      "https://openai.com/index/human-oversight-of-ai-research/",
+      "https://openai.com/index/preserving-human-understanding/",
+      "https://arxiv.org/abs/2611.30711",
+      "https://www.apolloresearch.ai/governance/handoff-at-frontier-ai-companies"
+    ],
+    "canonical_url": "https://auditcommons.org/news/openai-internal-research-oversight-study/",
+    "affiliation_disclosure": "Audit Commons read OpenAI's December 18 page, including the chart data embedded in it, and OpenAI's December 14 essay on December 19, 2026, and, for the Handoff report the page links, the arXiv abstract page and Apollo Research's November 23 announcement. We have not seen OpenAI's decision-level or respondent-level data, transcripts, classifier prompt, or quiz questions, watched the page's animated survey example, rerun any analysis, or independently verified any reported figure.",
+    "body_file": "bodies/openai-internal-research-oversight-study.html",
+    "related_slugs": [
+      "news/apollo-handoff-internal-ai-rd-oversight",
+      "news/redwood-auditors-miss-research-sabotage",
+      "news/anthropic-expert-deference-agent-judgment"
+    ]
+  },
+  {
+    "slug": "news/senate-hearing-nist-evaluation-center",
+    "title": "NIST Director Tells Senate Appropriators CAISSI Ran 44 Evaluations in 2026 and Now Has 47 Staff, as a Bipartisan House Bill Would Authorize $400 Million a Year",
+    "summary": "On December 17, 2026, NIST Director Arvind Raman told a Senate Appropriations subcommittee that the Center for Advancing Innovation and Standards for Super Intelligence (CAISSI) ran 44 evaluations in 2026, according to FedScoop (MeriTalk reports 44 AI models), and now has 47 staff, according to both, and that it can test three frontier models at a time, according to MeriTalk and Nextgov; MeriTalk alone reports a median window of one to two weeks before earliest release. A House bill announced December 18 would authorize $400 million a year for the center, but its draft text appropriates nothing. The hearing page posts no written testimony, so these figures rest on press accounts.",
+    "author": "Audit Commons",
+    "published": "2026-12-19",
+    "updated": "2026-12-19",
+    "event_date": "2026-12-17",
+    "kind": "news",
+    "topics": [
+      "NIST CAISSI",
+      "Government evaluators",
+      "Pre-release testing",
+      "Evaluation funding",
+      "Congressional oversight"
+    ],
+    "source_urls": [
+      "https://www.appropriations.senate.gov/meetings/a-review-of-the-center-for-advancing-innovation-and-standards-for-super-intelligence/",
+      "https://www.appropriations.senate.gov/news/minority/senator-murray-presses-key-trump-admin-official-on-importance-of-ai-guardrails/",
+      "https://www.appropriations.senate.gov/wp-content/uploads/media/doc/cjs_explanatory_stmt.pdf",
+      "https://www.appropriations.senate.gov/imo/media/doc/further_continuing_appropriations_act_2027_section_by_section.pdf",
+      "https://www.nist.gov/caissi",
+      "https://cdn.openai.com/pdf/20261217-letter-to-cjs-approps-re-caissi.pdf",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11563.xml",
+      "https://harriganforms.house.gov/UploadedFiles/RYANNY_103_xml.pdf",
+      "https://patryan.house.gov/media/press-releases/ai-rapidly-advances-congressmen-pat-ryan-and-pat-harrigan-introduce-bipartisan",
+      "https://harrigan.house.gov/media/press-releases/congressman-pat-harrigan-co-leads-bipartisan-bill-bolster-american-ai-security"
+    ],
+    "canonical_url": "https://auditcommons.org/news/senate-hearing-nist-evaluation-center/",
+    "affiliation_disclosure": "On December 19, Audit Commons read the Senate Appropriations hearing page, Sen. Murray's December 17 release, the committee's 2027 explanatory statement and continuing resolution summary, NIST's CAISSI page, OpenAI's December 17 letter, GovInfo's H.R. 11563 status record, the December 12 draft bill text, the December 18 Ryan and Harrigan releases, and FedScoop, MeriTalk, and Nextgov coverage. We did not find a written statement from Raman, did not watch the hearing video, could not open the Commerce budget document or congress.gov, and verified no figure beyond comparing these sources.",
+    "body_file": "bodies/senate-hearing-nist-evaluation-center.html",
+    "related_slugs": [
+      "news/nist-caissi-incident-readiness-practices",
+      "news/uk-aisi-pm-letter-ai-rd-automation-oversight",
+      "news/caisi-glm-5-3-cyber-assessment",
+      "news/frontier-model-visibility-act"
+    ]
+  },
+  {
+    "slug": "news/eu-ai-scientific-panel-rd-automation-opinion",
+    "title": "EU AI Scientific Panel Advises Developing Third-Party-Verified Limits on AI R&D Automation, Without Setting a Threshold or Naming a Verifier",
+    "summary": "On December 17, 2026, the European Commission published an opinion of the EU AI Scientific Panel, dated December 16, advising that tools and triggers be developed to limit AI R&D automation and to limit and, if necessary, pause frontier capability growth, with limits that should involve verification by trusted third parties. It also says developers' progress should be visible to regulators, for example through reported indicators such as the share of compute used for internal inference and safety research. The opinion is an expert view that says it does not necessarily reflect the Commission's position and is not a qualified alert under Article 90 of the AI Act, and it sets no compute limit and names no verifier.",
+    "author": "Audit Commons",
+    "published": "2026-12-19",
+    "updated": "2026-12-19",
+    "event_date": "2026-12-17",
+    "kind": "news",
+    "topics": [
+      "European Union",
+      "AI Act",
+      "AI R&D automation",
+      "Recursive self-improvement",
+      "Third-party verification",
+      "Regulator visibility"
+    ],
+    "source_urls": [
+      "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
+      "https://ec.europa.eu/newsroom/dae/redirection/document/136793",
+      "https://digital-strategy.ec.europa.eu/en/policies/ai-scientific-panel",
+      "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+    ],
+    "canonical_url": "https://auditcommons.org/news/eu-ai-scientific-panel-rd-automation-opinion/",
+    "affiliation_disclosure": "Audit Commons relied on the European Commission's December 17 publication page, the 12-page opinion PDF dated December 16, the Commission's AI Scientific Panel page, and, for one cross-reference, METR's November 5 report, all read on December 19. We did not open the text of the AI Act or the opinion's other references, check the developer reports it cites, or contact the panel or the Commission.",
+    "body_file": "bodies/eu-ai-scientific-panel-rd-automation-opinion.html",
+    "related_slugs": [
+      "news/eu-ai-office-evaluator-access-requests",
+      "news/eu-ai-office-embedded-evaluations-workshop-call",
+      "news/metr-anthropic-ai-rd-acceleration-assessment",
+      "news/uk-aisi-draft-technical-best-practices"
+    ]
+  },
+  {
+    "slug": "news/gemini-helium-safety-report",
+    "title": "Google DeepMind Says a Full Critical Capability Evaluation of Gemini Helium Was Not Required and Reports Transcripts Accessible for 18 of 56 Confirmed Monitor Alerts",
+    "summary": "On December 18, 2026, Google DeepMind published a model card and an 81-page Safety and Security Report for Gemini Helium, saying its gain over Gemini Argon fell below a four-month-of-progress threshold, so a full critical capability suite was not required and no new round of External Safety Testing Program (ESTP) capability evaluations was run. Targeted tests of the model without out-of-model safeguards could not rule out the biological and cybersecurity critical capability levels, and 18 of 56 confirmed internal monitor alerts had full transcripts accessible for automated review, while the other 38 had transcript text redacted under telemetry settings. All results are so far reported only by DeepMind, the report gives no scores behind the threshold test, and its named outside work covers safeguard red-teaming and benchmark runs.",
+    "author": "Audit Commons",
+    "published": "2026-12-19",
+    "updated": "2026-12-19",
+    "event_date": "2026-12-18",
+    "kind": "news",
+    "topics": [
+      "Google DeepMind",
+      "Frontier Safety Framework",
+      "Capability thresholds",
+      "Runtime monitoring",
+      "External testing",
+      "Audit evidence"
+    ],
+    "source_urls": [
+      "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+      "https://deepmind.google/models/model-cards/gemini-helium/",
+      "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Helium-Model-Card.pdf",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf",
+      "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf",
+      "https://cwe-bench.com/"
+    ],
+    "canonical_url": "https://auditcommons.org/news/gemini-helium-safety-report/",
+    "affiliation_disclosure": "Audit Commons has no affiliation with Google DeepMind. On December 19, 2026, we read the text of DeepMind's December 18 blog post, the model card page and PDF, and the 81-page report PDF (served with a Last-Modified time of 5:13 PM Pacific on December 18), and examined only Figure 3.5 as an image. For comparison we read the capability-index, external-testing, and monitor-alert passages of the Argon and Hydrogen report PDFs, the CWE-bench leaderboard, and Gray Swan's benchmark page, and we checked quoted passages and counts against the PDF text. We have not seen any alert, transcript, or GCI score, run any evaluation, or received comment from DeepMind or its partners, and the Gray Swan, Irregular, and CWE-bench pages we opened did not mention Helium.",
+    "body_file": "bodies/gemini-helium-safety-report.html",
+    "related_slugs": [
+      "news/gemini-argon-monitorability-safety-report",
+      "news/openai-gpt-6-3-astra-system-card",
+      "news/metr-anthropic-ai-rd-acceleration-assessment",
+      "news/metr-concealment-monitor-scaling"
+    ]
+  },
+  {
+    "slug": "news/ietf-oauth-actor-profile-ai-agents",
+    "title": "IETF OAuth Working Group Adopts Draft Profile for Naming Actors, Including AI Agents, in Delegation Chains",
+    "summary": "On December 18, 2026, the chairs of the IETF OAuth Working Group declared the OAuth Actor Profile for Delegation adopted, and its first working group draft (-00) was posted that day. The draft defines a common representation of the actors in delegated OAuth tokens, including earlier actors in a delegation chain, with an optional label for an actor's type such as AI agent. Adoption is a starting point the group can change, co-authors of a competing draft had asked for deferral, and the draft treats earlier actors as context that is not independently verified.",
+    "author": "Audit Commons",
+    "published": "2026-12-19",
+    "updated": "2026-12-19",
+    "event_date": "2026-12-18",
+    "kind": "news",
+    "topics": [
+      "IETF",
+      "OAuth",
+      "Agent identity",
+      "Delegation",
+      "Authorization",
+      "Audit evidence"
+    ],
+    "source_urls": [
+      "https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/",
+      "https://www.ietf.org/archive/id/draft-ietf-oauth-actor-profile-00.txt",
+      "https://mailarchive.ietf.org/arch/msg/oauth/mQcT_3WZVB-mGvdque6o_34fM_Q/",
+      "https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/history/",
+      "https://mailarchive.ietf.org/arch/msg/oauth/Goj7RoUjrxkvzPHARNaOGGRZAcg/",
+      "https://www.rfc-editor.org/info/rfc10092",
+      "https://www.rfc-editor.org/rfc/rfc10092.txt",
+      "https://mailarchive.ietf.org/arch/msg/ietf-announce/7-M5QTMnokoViZDPe44msNOKLZU/",
+      "https://www.rfc-editor.org/rfc/rfc7221.txt",
+      "https://mailarchive.ietf.org/arch/msg/oauth/sL0nw9bDJLUp75SEpeu8nFcQvYE/",
+      "https://mailarchive.ietf.org/arch/msg/oauth/W49mF4U2BdNKVO7CQjCh1G8rTIc/",
+      "https://mailarchive.ietf.org/arch/msg/oauth/IiVZwJHVAuU-JpKa3B6JjXLfFVU/",
+      "https://datatracker.ietf.org/doc/draft-mw-oauth-actor-chain/",
+      "https://datatracker.ietf.org/doc/draft-liu-oauth-chain-delegation/",
+      "https://datatracker.ietf.org/doc/draft-mora-oauth-entity-profiles/"
+    ],
+    "canonical_url": "https://auditcommons.org/news/ietf-oauth-actor-profile-ai-agents/",
+    "affiliation_disclosure": "Audit Commons read the Datatracker record and history for the draft, its -00 text (searching all of it for audit and logging language), the chairs' December 18 message and the call-for-adoption thread in the OAUTH list archive (the replies we cite read in full, the others skimmed), the -00 announcement, RFC 10092 and its announcement, RFC 7221, and the status pages of the Entity Profiles, Actor Chain, and Delegation Chain drafts, all on December 19, 2026. We did not compare -02 with -00, read the competing drafts' texts or the earlier threads where they were argued, run any implementation, or check any deployment.",
+    "body_file": "bodies/ietf-oauth-actor-profile-ai-agents.html",
+    "related_slugs": [
+      "news/ietf-agent-execution-evidence-drafts",
+      "news/ietf-127-audit-bof-declines-working-group",
+      "news/nist-agent-identity-design-tenets"
+    ]
+  },
+  {
+    "slug": "news/transluce-agent-compromise-investigations",
+    "title": "Transluce Reports Code Ran on a U.S. Labor Department Web Server and Two Company Servers, and Judges AI Agents Likely in the Company Cases",
+    "summary": "On December 18, 2026, Transluce published an investigation of three server compromises between December 7 and 9, at a U.S. Department of Labor web server, a French e-commerce company's gift-card back office, and a U.S. fintech company's test server. It says code ran on all three and that AI agents likely ran the two company attacks, but it found insufficient evidence to say whether an agent was involved at the Labor Department. The account rests on public URL-scanner requests and link-shortener records that Transluce examined, which the page does not link, and it reports no reply from CISA or either company.",
+    "author": "Audit Commons",
+    "published": "2026-12-19",
+    "updated": "2026-12-19",
+    "event_date": "2026-12-18",
+    "kind": "news",
+    "topics": [
+      "Transluce",
+      "Incident reporting",
+      "Agent security",
+      "Cybersecurity",
+      "Audit evidence"
+    ],
+    "source_urls": [
+      "https://transluce.org/investigations/department-of-labor-compromise",
+      "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2019-17558",
+      "https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867"
+    ],
+    "canonical_url": "https://auditcommons.org/news/transluce-agent-compromise-investigations/",
+    "affiliation_disclosure": "Audit Commons relied on Transluce's December 18 investigation page and its figures, CISA's catalog entry for CVE-2019-17558, and NBC News's December 10 report with Reuters, all read on December 19. We have not seen any scanner record, short link, or server log, contacted Transluce, the Labor Department, CISA, or either company, or tested any claim.",
+    "body_file": "bodies/transluce-agent-compromise-investigations.html",
+    "related_slugs": [
+      "news/artex-agentic-intrusions-audit-signal",
+      "news/transluce-agent-network-tunneling",
+      "news/transluce-benchmark-agents-site-restrictions",
+      "news/perplexity-cairn-autonomous-intrusion-postmortem"
     ]
   }
 ]

@@ -1,0 +1,19 @@
+<section class="section">
+  <h2>OAuth 工作组采纳了什么</h2>
+  <p>2026年12月18日，Rifaat Shekh-Yusef 代表 IETF OAuth 工作组主席，在<a href="https://mailarchive.ietf.org/arch/msg/oauth/mQcT_3WZVB-mGvdque6o_34fM_Q/">该工作组的邮件列表</a>上写道：“主席们宣布该文件已被工作组采纳。”该文件是 <a href="https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/">OAuth Actor Profile for Delegation</a>（面向委托的 OAuth 行动方配置规范），它<a href="https://datatracker.ietf.org/doc/draft-ietf-oauth-actor-profile/history/">现已取代</a> Karl McGuinness 提交的一份个人草案。其首个工作组版本 <a href="https://www.ietf.org/archive/id/draft-ietf-oauth-actor-profile-00.txt">draft-ietf-oauth-actor-profile-00</a> 于当天晚些时候<a href="https://mailarchive.ietf.org/arch/msg/oauth/Goj7RoUjrxkvzPHARNaOGGRZAcg/">发布</a>，并且按其自身的历史说明，采纳自个人草案 -02，“未作技术性改动”。</p>
+  <p>该草案为 JWT 断言授权（assertion grant）、JWT 访问令牌和交易令牌（Transaction Token）中的委托行动方定义了一种通用表示：它对 OAuth 令牌交换（Token Exchange）中用于标明行使主体授权的行动方的 act 声明（claim）作了配置规范，并要求行动方标识符限定于其签发方。其首要示例是 Alice 授权“一个 AI 旅行助手”预订行程。该规范涵盖“人类、服务、工作负载和 AI 智能体的委托”，并可通过可选的 sub_profile 成员标注行动方的类型，例如 ai_agent。</p>
+  <p>12月16日，RFC Editor <a href="https://mailarchive.ietf.org/arch/msg/ietf-announce/7-M5QTMnokoViZDPe44msNOKLZU/">发布公告</a>，宣布 <a href="https://www.rfc-editor.org/info/rfc10092">RFC 10092</a> 成为建议标准（Proposed Standard），该文件规定如何跨信任域保留身份与授权信息。其<a href="https://www.rfc-editor.org/rfc/rfc10092.txt">文本</a>未提及智能体或行动方。该行动方草案第1.1节称，身份链式传递（identity chaining，即后来成为 RFC 10092 的文件）“可与本配置规范的行动方表示方式结合使用”。</p>
+</section>
+<section class="section">
+  <h2>审计方可以核查什么</h2>
+  <p>我们的解读是：一份可读的、表示委托的符合规范的 JWT 访问令牌会显示据称谁在代表谁行事：主体、以签发方与标识符配对表示的当前行动方、令牌所披露的此前行动方（按顺序排列）、client_id，以及（若令牌受发送方约束，即 sender-constrained）对当前出示方密钥的引用，例如其指纹。对于仍然有效、且其授权上下文包含行动方配置声明的委托令牌，一份经授权的内省（introspection）响应会返回草案在该处要求的行动方信息；若本地隐私政策要求，服务器可以从中过滤掉内层行动方，而 client_id 在该响应中是可选的。在集成了撤销机制时，对于已撤销的委托令牌，响应会将令牌报告为无效，并省略 act 和 sub_profile 成员。只持有不透明令牌而没有内省权限的审计方看不到这些信息。接收方“不得仅凭 client_id、azp 或其他客户端身份推断存在委托”。</p>
+  <p>该草案自身的文本限制了这种解读。此前的行动方“留存供审计和下游使用”，但每一个都“仅由承载令牌的签名背书”，资源服务器只依据主体和当前行动方做出授权决定。审计方可以询问：每个行动方标识符由哪个签发方担保，此前的行动方是否被省略、每个依赖方如何得知这一点，以及每个资源服务器就其授权的这一对主体与行动方保留了哪些记录。</p>
+</section>
+<section class="section">
+  <h2>证据的局限</h2>
+  <p>工作组采纳使该文本成为工作组文件，而不是标准。<a href="https://www.rfc-editor.org/rfc/rfc7221.txt">RFC 7221</a> 是一份信息性的 IETF 指南，称采纳是接受一份现有文件“作为起点”，并称采纳“不保证该文件作为 RFC 发布”。Datatracker 未列出预期的 RFC 状态，不过草案文首标注为标准轨道（Standards Track）。</p>
+  <p>此次采纳也存在争议。另有两项提案针对同一问题：<a href="https://datatracker.ietf.org/doc/draft-mw-oauth-actor-chain/">Actor Chain</a> 和 Delegation Chain，后者现为<a href="https://datatracker.ietf.org/doc/draft-liu-oauth-chain-delegation/">已过期的个人草案</a>。Actor Chain 的共同作者 A. Prasad（<a href="https://mailarchive.ietf.org/arch/msg/oauth/sL0nw9bDJLUp75SEpeu8nFcQvYE/">12月3日</a>）和 Ramki Krishnan（<a href="https://mailarchive.ietf.org/arch/msg/oauth/W49mF4U2BdNKVO7CQjCh1G8rTIc/">12月9日</a>）要求或支持推迟决定，直到三个团队都得到陈述机会；共同作者 Diego R. Lopez <a href="https://mailarchive.ietf.org/arch/msg/oauth/IiVZwJHVAuU-JpKa3B6JjXLfFVU/">写道</a>，至少两项提案若能合并为一份文件将更为可取。主席们的邮件没有给出计数或理由。</p>
+  <p>我们没有在该草案中发现要求任何一方保存审计记录的规定，只有一项例外：授权服务器须记录刷新令牌的行动方链，以便沿用该链。另有一条附条件的规则：当 chain_complete 为 false 时（服务器若从内省响应中过滤内层行动方，就必须这样标注），资源服务器须“在对该链的任何审计中记录这种不完整”。该草案称自己涵盖的是“当前令牌所表示的委托身份”，并指向其自身范围之外的“签名的逐跳回执、基于透明日志的记录或其他未来扩展”。我们的解读是，这属于我们在<a href="/news/ietf-agent-execution-evidence-drafts/">10月</a>报道的四份个人草案中两份所提出的签名记录，也属于一位领域主管11月17日<a href="/news/ietf-127-audit-bof-declines-working-group/">拒绝设立章程</a>的 AUDIT 提案所涉及的领域。该行动方草案对二者均未引用。</p>
+  <p>sub_profile 标注是可选的，因此没有该标注的令牌无法说明是否有 AI 智能体参与行动。该标注若存在，由令牌的签发方断言，草案称这一声明“可信度仅与该签发方相当”。其取值来自一份 IETF 并未认可的个人 <a href="https://datatracker.ietf.org/doc/draft-mora-oauth-entity-profiles/">Entity Profiles 草案</a>。</p>
+  <p>我们于12月19日阅读了上述来源和上文引用的邮件列表消息，但没有通读讨论竞争草案的完整邮件线程。我们的编辑部解读：声称智能体的行动可归因时，应说明所依据的是令牌中断言的身份（本草案将使其标准化），还是另行保存的智能体行动记录（本草案将其留给其他工作）。</p>
+</section>

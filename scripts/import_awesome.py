@@ -38,9 +38,9 @@ from urllib.parse import urlparse
 from resource_formats import resource_formats, formats_error
 
 # Pinned snapshot metadata - MUST be updated together on refresh
-PINNED_REVISION = "c3cc3603616e99fef1129659f072eb836395f78a"
-EXPECTED_SNAPSHOT_SHA256 = "8ac263e8dff3457efc8a290665d9f46c83bf823ef194365723920557bf14dee2"
-SNAPSHOT_REVIEW_DATE = "2026-12-16"
+PINNED_REVISION = "26e2c3b154a61d4716cc283017fcdc63651fc964"
+EXPECTED_SNAPSHOT_SHA256 = "de37e650d0adff5e3dfa7dead8958154c75eb318e3259cd47e231a52415a3062"
+SNAPSHOT_REVIEW_DATE = "2026-12-19"
 ORIGINAL_CURATION_DATE = "2026-09-15"
 
 CATALOG_SOURCE_BASE = (
