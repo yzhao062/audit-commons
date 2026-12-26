@@ -778,5 +778,35 @@
     "alt": "木质装饰演讲厅的全景：一名身穿西装的男子在舞台右侧发言，上方大屏幕显示 AI 模型得分随时间变化的散点图，前景是就座的观众。",
     "caption": "Anthropic 联合创始人 Jack Clark 于2026年5月20日在牛津 Schwarzman Centre 发表关于 AI 的演讲。资料照片，由 Mvolz 拍摄（CC0）；Anthropic 于2026年12月15日发布了其关于嵌入式评估机构立法的原则。",
     "source_sha256": "65764aa2f84a3c9d45c1df82479b1c2ddea684564b4096470501dbd2b018de49"
+  },
+  "openai-hq-1515-third-street-oversight-study": {
+    "alt": "阳光下街角的一栋六层办公楼，玻璃幕墙配有古铜色竖向遮阳板，楼前有棕榈树、交通信号灯和 Warriors Way 路牌。",
+    "caption": "旧金山 Mission Bay 的 1515 Third Street，摄于2025年6月15日；据摄影者在维基共享资源上的说明，该楼当时是 OpenAI 总部所在地。资料照片，由 Coolcaesar 拍摄；照片并未展现 OpenAI 于2026年12月18日发布的这项研究，也未展现其所描述的研究工作。",
+    "source_sha256": "e2ffa125732c767f7e6e97f1fdaaf899dd26f1e08bf8a2764609a3a772c7607f"
+  },
+  "nist-gate-a-senate-evaluation-hearing": {
+    "alt": "草坪上大树下，一块立在石砌底座上的蓝银色 NIST 标牌，上面写着 National Institute of Standards and Technology、U.S. Department of Commerce 和 Gate A。",
+    "caption": "NIST 马里兰州盖瑟斯堡园区的 A 门标牌，摄于2026年10月。照片由 G. Edward Johnson 拍摄（CC BY 4.0）；这是一张存档照片，并未拍到2026年12月17日 NIST 局长 Arvind Raman 就 CAISSI 在华盛顿参议院听证会上作证的场景。",
+    "source_sha256": "fc972e4821cc712c3650f26c6811713c2c29426f9562086c18e8b73f25f9d7c0"
+  },
+  "berlaymont-scientific-panel-rd-automation": {
+    "alt": "位于布鲁塞尔的欧盟委员会贝莱蒙总部大楼外部档案照片。",
+    "caption": "2020年8月8日摄于布鲁塞尔的欧盟委员会贝莱蒙总部大楼档案照片。该图不代表科学专家组或其意见于2026年12月发布的场景。",
+    "source_sha256": "dc574c755883a688f4155e9f6842f71a45a3bae54b1fca4c4a23aa55e0004dbe"
+  },
+  "demis-hassabis-gemini-helium": {
+    "alt": "一名光头、戴眼镜、身穿深色西装的男子在木质讲台后讲话，讲台上挂着瑞典皇家科学院的蓝色标牌，上方是明亮的青色屏幕。",
+    "caption": "Gemini 的开发方 Google DeepMind 的首席执行官 Demis Hassabis 在斯德哥尔摩大学举行的2024年诺贝尔讲座上，2024年12月8日。资料照片，由 Jay Dixit 拍摄（维基共享资源，CC BY-SA 4.0）；该照片并未显示 Gemini Helium 的发布或其报告。",
+    "source_sha256": "ceaec62fef6222bc0184559ab3cdf35247433a9e5ae6fd58cd2d2a36164dac58"
+  },
+  "ietf-125-plenary-oauth-actor-profile": {
+    "alt": "从观众席看去的会议厅：一名身穿红衣的发言人站在印有 IETF 字样的讲台后，台上两侧长桌坐着小组成员，中间过道上一名男子站在落地麦克风前。",
+    "caption": "2026年3月18日，在中国深圳举行的 IETF 125 全体会议的与会者。资料照片，由 Suzanne Lee/Panos Pictures 为 IETF 拍摄（CC BY 4.0）；主席们于2026年12月18日在 OAuth 工作组邮件列表上宣布采纳行动方配置规范草案，这张照片并未显示此事。",
+    "source_sha256": "a6456175718ed4493feba59fad517804de6bdba59946c137d94126b6394cdd9b"
+  },
+  "dol-frances-perkins-building-2017": {
+    "alt": "浅色混凝土外墙上、一处入口上方的深色立体字，写着 Frances Perkins Department of Labor Building，从下方仰拍，景深较浅。",
+    "caption": "位于华盛顿特区的美国劳工部总部 Frances Perkins 大楼上的字样，摄于2017年11月14日。资料照片，由 Shawn T. Moore 为劳工部拍摄（CC BY 2.0）；照片并未展现 Transluce 2026年12月18日报告中所述的网络服务器。",
+    "source_sha256": "73ff85639fabe8c34cd02f6f1d2886a683a6e4bc328dcf9e2d294437cd4600b3"
   }
 }

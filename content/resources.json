@@ -105,16 +105,16 @@
     "owner": "CatchBench contributors",
     "relationship": "Maintainer project",
     "source_urls": [
-      "https://github.com/yzhao062/catchbench/releases/tag/v0.1.2"
+      "https://github.com/yzhao062/catchbench/releases/tag/v0.1.4"
     ],
-    "checked": "2026-09-15",
+    "checked": "2026-12-19",
     "format": "Benchmark",
     "source_section": "Datasets and Benchmarks",
     "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/2ac4b36328e9d84dbfb7a99c64fbe507dae28288/README.md#datasets-and-benchmarks",
     "links": [
       {
-        "label": "Release v0.1.2",
-        "url": "https://github.com/yzhao062/catchbench/releases/tag/v0.1.2"
+        "label": "Release v0.1.4",
+        "url": "https://github.com/yzhao062/catchbench/releases/tag/v0.1.4"
       },
       {
         "label": "Paper",
@@ -5472,6 +5472,44 @@
     "checked": "2026-12-16",
     "source_section": "Tools and Platforms",
     "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/c3cc3603616e99fef1129659f072eb836395f78a/README.md#tools-and-platforms",
+    "formats": [
+      "Tool"
+    ]
+  },
+  {
+    "id": "workgrade-evaluation-harness",
+    "name": "Workgrade evaluation harness",
+    "category": "Tools",
+    "format": "Tool",
+    "summary": "Offline Node.js grader and 72 open synthetic business cases that check an agent's supplied tool calls, answers, and final state against deterministic assertions and hard policy gates, such as paying an invoice without approval, which score zero locally. It runs no agent; the reviewed Wave 1 scores add rubric reviews and cap such a breach at 49 of 100, and its maker, Utlyze, holds out 168 of the 240 authored cases. MIT code, CC BY 4.0 public cases and score catalog, 2026-present.",
+    "url": "https://github.com/WorkgradeAI/workgrade-benchmarks",
+    "owner": "WorkgradeAI contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/WorkgradeAI/workgrade-benchmarks"
+    ],
+    "checked": "2026-12-19",
+    "source_section": "Tools and Platforms",
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/26e2c3b154a61d4716cc283017fcdc63651fc964/README.md#tools-and-platforms",
+    "formats": [
+      "Tool"
+    ]
+  },
+  {
+    "id": "neomundi-evidence-verify",
+    "name": "NeoMundi Evidence Verify",
+    "category": "Governance",
+    "format": "Tool",
+    "summary": "Offline verifier, also on PyPI as neomundi-evidence-verify, that checks evidence archives exported by NeoMundi's closed-source engine for consistent digests, detached Ed25519 attestations against NeoMundi-governed keys, and the digests bound in OpenTimestamps proofs. A run reports which checks passed and which were not tested; authenticating an archive requires a trusted signature and a match to its signed digest, and no check shows that the record is complete or its answers true. Apache-2.0 verifier, with the specification, conformance corpus, OpenTimestamps examples, and trust store published with rights reserved, 2026-present.",
+    "url": "https://github.com/neomundi-io/neomundi-evidence-gateway",
+    "owner": "neomundi-io contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/neomundi-io/neomundi-evidence-gateway"
+    ],
+    "checked": "2026-12-19",
+    "source_section": "Audit Trails and Decision Records",
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/26e2c3b154a61d4716cc283017fcdc63651fc964/README.md#audit-trails-and-decision-records",
     "formats": [
       "Tool"
     ]

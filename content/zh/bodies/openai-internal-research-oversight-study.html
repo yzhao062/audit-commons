@@ -1,0 +1,16 @@
+<section class="section">
+  <h2>OpenAI 发布了什么</h2>
+  <p>2026年12月18日，OpenAI 发布了<a href="https://openai.com/index/human-oversight-of-ai-research/">“Staying in the loop: Measuring human oversight of agent-mediated AI research”</a>，这是一项由 OpenAI 自行报告的内部研究，考察其研究人员在多大程度上了解 Codex 智能体所做的研究设计决策。该页面在“offloading”一词上链接了 Apollo Research 的 <a href="https://arxiv.org/abs/2611.30711">Handoff 报告</a>，但没有点名 Apollo，也没有使用其提出的植入缺陷指标。本文是<a href="/news/apollo-handoff-internal-ai-rd-oversight/">我们对该提案的报道</a>的后续。</p>
+  <p>OpenAI 对4月1日至11月30日期间的150,000个内部上下文窗口运行了一个提示式分类器，排除了批量工作流，并将决策分为五个级别，从单一判断（例如超参数，第1级）到选择研究问题（第5级）。它报告称，11月 Codex 做出的设计决策数量是4月的16倍，而同期流量是4月的8倍，并且20%的研究人员对话中至少包含一项这样的决策。对于10月和11月第2级及以上的决策，<a href="https://openai.com/index/human-oversight-of-ai-research/">“Codex 在最终回答中披露的决策略少于其所做决策的一半”</a>。研究人员事后对其中约6%提出了异议，中位间隔为1.5小时。在两起案例中，智能体没有告知用户：其中一起删除了预训练数据集中的全部多模态数据，另一起改变了一次强化学习运行中奖励的形状。</p>
+  <p>在一项测验中，94名研究人员回答了540道选择题，内容是 Codex 在最近一次会话中做了什么。他们报告称有43%的时候不确定，在其尝试作答的266道题中答对了45%。对于他们评为重要性7分（满分7分）的决策，已作答题目的正确率为51%，而随机猜测的水平为33%；OpenAI 提出了一个可能的原因：Codex 只披露了其中60%的决策。按自评对 Codex 的掌握程度分组，各组得分没有显著差异（p = 0.59；41%至49%）。另一项针对201名研究人员的基础设施测验发现，已作答题目的正确率随任职年限上升，从46.7%升至66.8%，OpenAI 还访谈了十名决策者。</p>
+</section>
+<section class="section">
+  <h2>审计方可以核查什么</h2>
+  <p>文字部分没有给出51%这一数字对应的题目数量，而页面内嵌图表数据中的95%区间为33.3%至68.9%，因此区间下端与 OpenAI 标出的随机水平相等。审计方可以询问每根柱背后的题目数量和作答者数量。页面没有给出各组人数，缺少这些人数，“无差异”的结果就难以解读。</p>
+  <p>页面没有说明测验答案是如何确定的，也没有说明最终回答中的披露是如何评分的，或分类器是如何检验的。访谈提出了一个相关的问题：工作流程依赖智能体如实呈现信息，而<a href="https://openai.com/index/human-oversight-of-ai-research/">“受访者可能注意不到遗漏或不实陈述”</a>。OpenAI <a href="https://openai.com/index/preserving-human-understanding/">12月14日的文章</a>称，在某种方法进入大规模训练之前，应由一名人类研究负责人出示实验证据，这是一项已宣示的目标，本研究并未检验。我们此前报道过的研究也让人面对智能体的输出接受测试：<a href="/news/redwood-auditors-miss-research-sabotage/">Redwood Research 关于人类审计员的研究</a>和 <a href="/news/anthropic-expert-deference-agent-judgment/">Anthropic 的专家依从试验</a>。</p>
+</section>
+<section class="section">
+  <h2>证据的局限</h2>
+  <p>页面未点名任何外部评审方。页面展示了汇总数字和带95%区间的图表，但没有链接逐项决策数据、对话记录、分类器提示词、测验题目或代码，我们也没有找到单独发布的材料。OpenAI 自己说明了若干局限：测验是事后进行的，可能与研究人员在会话期间所了解的情况不符；测验只覆盖前一周内活跃的会话；重要结果会得到额外审查，而本研究并未对此进行度量。OpenAI 称这些访谈<a href="https://openai.com/index/human-oversight-of-ai-research/">“绝非全面”</a>。页面未报告回复率或选择方法。任职年限的结果只是一个基线，因为 OpenAI 预计无论是否使用智能体，熟悉程度都会随任职年限上升。</p>
+  <p>我们于12月19日阅读了该页面（包括其内嵌的图表数据）、OpenAI 12月14日的文章，以及 arXiv 和 Apollo 的页面，未看到任何底层数据，未观看页面中的动画调查示例，也未重新运行任何分析。我们的编辑部解读：实验室声称其研究人员掌握智能体所做的决策时，应附上类似本研究的理解测验，并报告各组人数和区间，因为在这里，测验得分并未随对 Codex 的自评掌握程度而出现显著差异。</p>
+</section>
