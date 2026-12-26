@@ -3634,6 +3634,32 @@
     ]
   },
   {
+    "slug": "guides/compare-agent-evaluations-by-case",
+    "title": "What changed when two agent evaluations scored the same?",
+    "summary": "Compare six planned tasks by hand. Find a regression hidden by a matching pass rate and two cases the comparison leaves out.",
+    "author": "Audit Commons",
+    "published": "2026-12-18",
+    "updated": "2026-12-18",
+    "kind": "guide",
+    "topics": [
+      "Evaluation",
+      "Agent auditing",
+      "Evidence assessment"
+    ],
+    "source_urls": [
+      "https://hermes-labs.ai/research/examples/eval-coverage-check/pair.mjs",
+      "https://inspect.aisi.org.uk/eval-logs.html",
+      "https://hermes-labs.ai/research/examples/eval-coverage-check/index.html#compare"
+    ],
+    "canonical_url": "https://auditcommons.org/guides/compare-agent-evaluations-by-case/",
+    "affiliation_disclosure": "Hermes Labs contributed this exercise with AI assistance and maintains Eval Coverage Check. The example uses synthetic data. Inclusion implies no endorsement by Audit Commons or the UK AI Security Institute.",
+    "body_file": "bodies/compare-agent-evaluations-by-case.html",
+    "related_slugs": [
+      "guides/how-to-read-an-agent-eval-report",
+      "updates/catalog-2026-12-16"
+    ]
+  },
+  {
     "slug": "updates/catalog-2026-12-19",
     "title": "Resource catalog update: Workgrade evaluation harness and NeoMundi Evidence Verify",
     "summary": "Two additions bring the catalog to 249 entries: Workgrade evaluation harness, an offline grader that checks an agent's recorded actions and final state against policy gates such as unapproved payments, and NeoMundi Evidence Verify, an offline verifier for evidence archives exported by NeoMundi's closed-source engine. People affiliated with each maker suggested them.",

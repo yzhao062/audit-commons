@@ -1636,6 +1636,18 @@
     "body_file": "zh/bodies/kpmg-agentic-ai-stop-test-audit-logs.html",
     "source_sha256": "76cafda488f7fb09c9e57756114b9f69b637fc861729b4fa496a23bdb7809628"
   },
+  "guides/compare-agent-evaluations-by-case": {
+    "title": "两轮智能体评估得分相同，哪些任务的表现变了？",
+    "summary": "用纸笔逐项核对六项计划任务，找出相同通过率掩盖的一处退步，弄清还有哪两项没有纳入比较。",
+    "topics": [
+      "评估",
+      "智能体审计",
+      "证据评估"
+    ],
+    "body_file": "zh/bodies/compare-agent-evaluations-by-case.html",
+    "source_sha256": "43c3aff51adb0db4089ce044d9e543f630ad0c4314bd03a3de731fb43dc751c3",
+    "affiliation_disclosure": "本练习由 Eval Coverage Check 的维护方 Hermes Labs 在 AI 辅助下撰写，使用合成数据。收录本练习不代表 Audit Commons 或英国人工智能安全研究所对该工具的认可。"
+  },
   "updates/catalog-2026-12-19": {
     "title": "资源目录更新：Workgrade evaluation harness 与 NeoMundi Evidence Verify",
     "summary": "新增两项后，目录达到249项：Workgrade evaluation harness 是一个离线评分器，依据未经批准付款等政策门槛检查智能体记录下的行动和最终状态；NeoMundi Evidence Verify 是一个离线验证器，用于检查 NeoMundi 闭源引擎导出的证据归档。两项均由与各自开发方有关联的人士提出收录。",
