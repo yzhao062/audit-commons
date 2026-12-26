@@ -2,7 +2,7 @@
 """
 scripts/import_awesome.py
 Imports and synchronizes the curated catalog from awesome-auditable-ai
-(pinned snapshot at commit a2e3603cfe3526f34224c3bc22e95e16bba081ef, CC0 1.0)
+(pinned snapshot at commit d9ebdb11387da1e6c9a771467aacdabc8ebe10ef, CC0 1.0)
 into content/resources.json for Audit Commons.
 
 Usage:
@@ -38,9 +38,9 @@ from urllib.parse import urlparse
 from resource_formats import resource_formats, formats_error
 
 # Pinned snapshot metadata - MUST be updated together on refresh
-PINNED_REVISION = "26e2c3b154a61d4716cc283017fcdc63651fc964"
-EXPECTED_SNAPSHOT_SHA256 = "de37e650d0adff5e3dfa7dead8958154c75eb318e3259cd47e231a52415a3062"
-SNAPSHOT_REVIEW_DATE = "2026-12-19"
+PINNED_REVISION = "d9ebdb11387da1e6c9a771467aacdabc8ebe10ef"
+EXPECTED_SNAPSHOT_SHA256 = "fef7ee7e3d9fe51f5dbdb0b34c405a0d9bdca33eb8d020b2171f29deae50c610"
+SNAPSHOT_REVIEW_DATE = "2026-12-26"
 ORIGINAL_CURATION_DATE = "2026-09-15"
 
 CATALOG_SOURCE_BASE = (
@@ -59,6 +59,8 @@ EXPECTED_ORIGINAL_IDS = [
 # Explicit canonical maintainer-affiliated identities verified against Yue Zhao's
 # public homepage publications registry (data/publications.json)
 MAINTAINER_CANONICAL_URLS = {
+    "https://arxiv.org/abs/2612.32716",
+    "https://github.com/yucheng-du/audittracebench",
     # grade
     "https://arxiv.org/abs/2606.22741",
     "https://github.com/yzhao062/grade",
@@ -90,6 +92,7 @@ MAINTAINER_CANONICAL_URLS = {
 }
 
 MAINTAINER_CANONICAL_IDS = {
+    "audittracebench",
     "awesome-auditable-ai",
     "auditable-agents",
     "catchbench",
@@ -513,6 +516,8 @@ def parse_awesome_markdown(source_text: str) -> List[Dict[str, Any]]:
 
 def get_entry_slug(name: str, url: str, is_text: bool) -> str:
     """Deterministic slug generation with explicit disambiguation for distinct resources."""
+    if url == "https://arxiv.org/abs/2610.14488":
+        return "ztac"
     if name.startswith("ReliabilityBench:"):
         return "reliabilitybench"
     if name.startswith("TRAIL:"):
@@ -618,7 +623,7 @@ def build_catalog(
         r["source_section"] = "Datasets and Benchmarks"
         r["catalog_source"] = f"{CATALOG_SOURCE_BASE}{SECTION_ANCHORS['Datasets and Benchmarks']}"
         r.setdefault("links", [
-            {"label": "Release v0.1.2", "url": "https://github.com/yzhao062/catchbench/releases/tag/v0.1.2"}
+            {"label": "Release v0.2.1", "url": "https://github.com/yzhao062/catchbench/releases/tag/v0.2.1"}
         ])
 
     if "auditable-agents" in known_original_ids:

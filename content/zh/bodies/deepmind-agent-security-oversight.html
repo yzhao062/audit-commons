@@ -1,0 +1,9 @@
+<section class="section">
+  <h2>两项指标分别衡量什么</h2>
+  <p><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind 于 12 月 21 日介绍</a>了一套执行前检查系统。它先用规则检查拟执行的操作，只在部分判断中调用 AI 模型。系统可以暂停向陌生目的地传输数据的操作并请求批准，也可以直接拦截。Google 称，内部实际工作流中近 99% 的操作未被打断。</p>
+</section>
+<section class="section">
+  <h2>审计时要核对什么</h2>
+  <p>Google 博客称，相比原有防护，成功的提示注入攻击降至约三分之一。<a href="https://deepmind.google/documents/63/SecurityOversightAgent.pdf">技术论文表 6.4</a> 给出了不同的比较基准。在 Gray Swan AI 使用 Gemini 3.8 Flash 的竞赛中，仅用原有防护时，平均攻击成功率为 0.999%，加入检查后降至 0.445%。只有用完全不设防时的 1.287% 作基准，才接近博客所说的比例。</p>
+  <p>仅凭中断次数无法判断拦截是否合理。Google 另行审查了内部交互会话中的 1,327 次拦截。排除错误类拦截后，39.5% 的被拦操作已获开发者先前的消息授权。审计人员可以逐项核对授权来自哪条指令，以及执行时是否仍然有效。</p>
+</section>

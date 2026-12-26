@@ -1,0 +1,9 @@
+<section class="section">
+  <h2>Two Measures of Oversight</h2>
+  <p>On December 21, <a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind described</a> a system that applies rules to proposed actions and calls on an AI model for selected judgments. It can pause an unfamiliar transfer for approval or block an action. Google says nearly 99% of actions in its live internal workflows passed without interruption.</p>
+</section>
+<section class="section">
+  <h2>What an Auditor Can Check</h2>
+  <p>Google’s blog describes nearly a threefold reduction in successful injections relative to existing safeguards. <a href="https://deepmind.google/documents/63/SecurityOversightAgent.pdf">Table 6.4 in its technical paper</a> gives a different comparison. In the Gray Swan AI competition with Gemini 3.8 Flash, mean attack success fell from 0.999% with existing safeguards to 0.445% with the additional checks. In the table, only the comparison with the undefended rate of 1.287% yields a nearly threefold reduction.</p>
+  <p>Interruption counts alone cannot tell reviewers whether a block was justified. In a separate audit of 1,327 blocks in internal interactive sessions, Google found that earlier developer messages had authorized 39.5% of the blocked actions after excluding errors. A reviewer could check which earlier instruction covered each action and whether it still applied.</p>
+</section>

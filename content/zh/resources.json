@@ -16,8 +16,8 @@
     "source_sha256": "e04c8e08885e5f2f9ec72e1bfb6a562322d7d1fcfbe1e681ea1d141bda4c7c80"
   },
   "catchbench": {
-    "summary": "一个用于审计智能体故障的基准。其离线 PRE 快速入门无需模型 API 密钥即可运行；其他基准测试路径则有额外的配置要求。",
-    "source_sha256": "9800276a495633e3e4b5a4e417ce0ea17d34ead7b25f542bf26a05d804f1e4f3"
+    "summary": "CatchBench 测试审计者能否在运行前、运行中和运行后发现智能体故障。0.2.1 版仅打包声明开放许可且许可声明生成器已取回许可文件的第三方运行前（PRE）记录。离线 PRE 评估集从 0.2.0 版的 1,187 项配置缩减至 565 项，因此两个版本的离线 PRE 分数不能直接比较。其他榜单分数未变。",
+    "source_sha256": "48569e8b86bad018b63696433d6d2cafd824a7310bf7c42dd409fdee02457174"
   },
   "auditable-agents": {
     "summary": "一个生态系统汇总页面，连接用于检查、策略执行及审查智能体行为的工具。各组件代码仓记录了当前最新能力。",
@@ -828,12 +828,12 @@
     "source_sha256": "f318a21ffffb1a4e29c1b805e592ba19c5f862e44833a587f0b5d1acd837a5a4"
   },
   "faias-financial-ai-independent-assurance-standard": {
-    "summary": "针对金融机构中生成式、智能体型与预测式 AI 的独立编制评估基线，包含跨九个领域的 109 个审查问题、证据要求、审查画布及非生产环境测试流程。Wonder Attah，v1.3.2，采用 CC BY 4.0 许可，2026 年。",
-    "source_sha256": "d122b3acce0312184142556f5ff9be324ef33402c1120053d8565baf5641ac8c"
+    "summary": "针对金融机构中生成式、智能体型与预测式 AI 的独立编制评估基线，包含跨九个领域的 109 个审查问题、证据要求、审查画布及非生产环境测试流程。Wonder Attah，v1.3.6，采用 CC BY 4.0 许可，2026 年。1.3.6 版修订了十项测试依据的置信评级。",
+    "source_sha256": "7f9c4459d946f0511b2632e907a5e754304815a20e669b45363a2f863275af02"
   },
   "ztac": {
-    "summary": "面向编码智能体请求的 macOS Seatbelt 与 Unix socket 代理原型，包含按解析后对象执行的策略、单次审批绑定和 Ed25519 签名的哈希链审计日志。评测使用脚本化攻击；部分限制也会阻断正常工作流程。MIT 许可，2026年至今。",
-    "source_sha256": "003a45518a6f6a0ae7ed143bc86a5550561f8120f24c50283419f25d3fc47f72"
+    "summary": "论文评估了按实际对象检查请求的 macOS 代理 ZTAC。部分限制也会阻碍正常工作。2026 年 12 月核查时原代码仓库已无法访问。",
+    "source_sha256": "e88fae217f7a97e45b7a912ef5c9aeee53f6ac7af0f325f8387591a25b6d5ade"
   },
   "centrol": {
     "summary": "本地 CLI 在编码智能体的 Git 工作树中记录文件事件，并记录经代理的 MCP 工具调用，形成 SHA-256 哈希链 JSONL 日志；提供代理调用策略关卡、离线验证器与运行前文件恢复。guard 模式观察写入，不对进程建立沙箱，也不隔离同一用户对日志的访问。核心采用 Apache-2.0，验证器采用 MIT 许可，2026年至今。",
@@ -994,5 +994,41 @@
   "neomundi-evidence-verify": {
     "summary": "离线验证器，也以 neomundi-evidence-verify 之名发布在 PyPI 上，用于检查 NeoMundi 闭源引擎导出的证据归档：摘要是否一致、分离式 Ed25519 证明是否对应 NeoMundi 管理的密钥，以及 OpenTimestamps 证明中绑定的摘要。每次运行会报告哪些检查通过、哪些未经测试；要认证一个归档，需要可信的签名并与其签名摘要相符，而任何检查都不能说明记录完整或其中的回答真实。验证器采用 Apache-2.0 许可，规范、一致性语料、OpenTimestamps 示例和信任库以保留权利的方式发布，2026 年至今。",
     "source_sha256": "55f1016b2fa6eb6a27184d4a73e5ff27797b56787c0aa51926adc22abff686f1"
+  },
+  "onedroid-indie": {
+    "summary": "用钩子记录 Claude Code 会话，依据本地签名记录核查智能体的陈述。系统可能误报，同一用户的进程也可访问签名密钥。Apache-2.0，2026 年至今。",
+    "source_sha256": "5bfd8975d5e65c24097269c3b19c3b71b5e4d72b863336090f7ceb7d46cffe2d"
+  },
+  "aigov-core": {
+    "summary": "依据提交的证据和配置的治理规则给出判定，并导出可核对哈希链的决策记录。AGPL-3.0，2026 年至今。",
+    "source_sha256": "06db3485e7889d6a837570b8230847cf921214158ab104250dbebd3aa23b50d3"
+  },
+  "sunglasses": {
+    "summary": "在本地按模式扫描文本、文件和 MCP 工具元数据，寻找提示注入、工具投毒和数据外传迹象。测试版可能漏报或误拦正常页面。MIT，2026 年至今。",
+    "source_sha256": "8bd4e9cef7033c64c47b18e6edb6a8616d7deeda4c7af5d7c9f17b0849f8282d"
+  },
+  "traceroot": {
+    "summary": "记录已接入追踪的模型调用和工具调用，并用带版本的数据集进行评估。核心采用 Apache 2.0 许可，企业版代码另有许可。2025 年至今。",
+    "source_sha256": "b8397942fcbad2e0d246f3c3da5dbe3bf2545a42d1383241af0bb0d73c17a8e7"
+  },
+  "agent-runtime-integrity-bench": {
+    "summary": "无需调用模型即可检查 OpenAI Agents SDK 会话存储如何处理并发写入、关闭和重复投递。有些失败反映的是调用方需要自行保证的行为。MIT，2026 年至今。",
+    "source_sha256": "26f89beacd7622703f1177a4c8bfd3e6a06de211855212d7f92b4eba2ba0b249"
+  },
+  "zal": {
+    "summary": "用于智能体工作流的类型化语言和虚拟机，可检查工具权限声明并记录已完成的检查点，便于恢复时重放。日志未签名，机构在额外授权范围之外用于生产需要商业许可。BSL 1.1，2026 年至今。",
+    "source_sha256": "ba61b757a1c1076bd8b183fbf83ca75b2aaf95b68d5515cdb1a21da682443e35"
+  },
+  "llm-judge-agreement": {
+    "summary": "对照人工和模型的二元标签，估计评判模型识别失败及放行成功样例的能力。MIT，2026 年至今。",
+    "source_sha256": "2728786b7c4dc349ca0e80607496d8fd465f07b29ebadb96a6fb19753877fdb6"
+  },
+  "audittracebench": {
+    "summary": "比较七种轨迹披露方式下审计者引用证据和放弃判断的表现。基准含 518 项主张，以语言模型为审计者的主要实验使用其中 125 项。",
+    "source_sha256": "12f63540fe01710ea9108e1554f72d876ba159fee0c5476167b0df21b5bd6e33"
+  },
+  "verifiable-ai-provenance-framework-vap": {
+    "summary": "VeritasChain Standards Organization 发布的框架草案，将跨系统的 AI 决策、后续操作及结果关联起来。记录完整性校验无法证明所有事件均已记录或决策正确。发布方称，该草案未获公认标准机构采纳。VSO，1.2.0 版草案第 3 稿，CC BY 4.0，2026 年。",
+    "source_sha256": "93727248740a7e05cfc9c872228b777bf267dd5ae62dfdee0724308e2640c407"
   }
 }

@@ -2699,6 +2699,23 @@
       "changes": "Unmodified Wikimedia-generated 1280-pixel thumbnail of the 6720 x 4480 original; displayed at responsive sizes.",
       "notice_file": "/assets/media/licenses/dol-frances-perkins-building-2017.txt",
       "sha256": "acf6173c4a8cc7ee7c97c2475155aaf61874e41f6dd9896b776613b48f5951fa"
+    },
+    "google-oversight-sign": {
+      "src": "/assets/media/google-1600-amphitheatre-2009.jpg",
+      "kind": "photo",
+      "width": 1280,
+      "height": 853,
+      "alt": "A white sign with the multicolored Google logo above the words 1600 Amphitheatre, in front of sunlit trees.",
+      "caption": "The entrance to Google headquarters in Mountain View, California, on November 14, 2009. Archive photograph by Håkan Dahlström.",
+      "credit": "Håkan Dahlström / Flickr (Wikimedia Commons)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Google_1600_Amphitheatre_(4136750386).jpg",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Google_1600_Amphitheatre_%284136750386%29.jpg/1280px-Google_1600_Amphitheatre_%284136750386%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "retrieved": "2026-11-09",
+      "changes": "Unmodified Wikimedia-generated 1280-pixel thumbnail of the 5194 x 3463 original; not cropped; displayed at responsive sizes.",
+      "notice_file": "/assets/media/licenses/google-1600-amphitheatre-2009.txt",
+      "sha256": "6a10870dd89c10bcfea4c1c61c1e04233111d31345e166c877cf40f51a308e1b"
     }
   },
   "articles": {
@@ -2810,7 +2827,10 @@
     "news/eu-ai-scientific-panel-rd-automation-opinion": "berlaymont-scientific-panel-rd-automation",
     "news/gemini-helium-safety-report": "demis-hassabis-gemini-helium",
     "news/ietf-oauth-actor-profile-ai-agents": "ietf-125-plenary-oauth-actor-profile",
-    "news/transluce-agent-compromise-investigations": "dol-frances-perkins-building-2017"
+    "news/transluce-agent-compromise-investigations": "dol-frances-perkins-building-2017",
+    "news/openai-eim1-access-review": "openai-hq-1515-third-street-2025",
+    "news/anthropic-internal-weight-copies": "peter-kyle-anthropic-2024",
+    "news/deepmind-agent-security-oversight": "google-oversight-sign"
   },
   "resources": {
     "nist-ai-rmf": "nist",
