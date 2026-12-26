@@ -5,7 +5,7 @@
     "summary": "Three additions bring the catalog to 212 entries, covering local execution records, reward-hacking benchmarks and data, and a macOS policy broker prototype.",
     "author": "Audit Commons",
     "published": "2026-10-13",
-    "updated": "2026-10-13",
+    "updated": "2026-12-26",
     "event_date": "2026-10-13",
     "kind": "release",
     "topics": [
@@ -17,7 +17,6 @@
     "source_urls": [
       "https://github.com/yzhao062/awesome-auditable-ai/blob/233d44a76ab7060b85c9786d49e07b345fe914ca/README.md",
       "https://github.com/baitelmal/centrol",
-      "https://github.com/dcommey/ztac",
       "https://arxiv.org/abs/2610.15924",
       "https://github.com/few-sh/terminal-wrench",
       "https://arxiv.org/abs/2610.14488"
@@ -3874,6 +3873,117 @@
       "news/transluce-agent-network-tunneling",
       "news/transluce-benchmark-agents-site-restrictions",
       "news/perplexity-cairn-autonomous-intrusion-postmortem"
+    ]
+  },
+  {
+    "slug": "news/openai-eim1-access-review",
+    "title": "OpenAI paused EIM-1 after an employee gave agents unapproved internet access",
+    "summary": "A game built by agents working on chip software prompted researchers to ask where it was hosted. OpenAI says the employee who set up the job granted partial internet access without the required approvals.",
+    "author": "Audit Commons",
+    "published": "2026-12-26",
+    "updated": "2026-12-26",
+    "event_date": "2026-12-23",
+    "kind": "news",
+    "topics": [
+      "OpenAI",
+      "Agent oversight",
+      "Audit evidence"
+    ],
+    "source_urls": [
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "https://openai.com/index/openai-safety-cases-update/",
+      "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    ],
+    "canonical_url": "https://auditcommons.org/news/openai-eim1-access-review/",
+    "affiliation_disclosure": "Audit Commons reviewed the linked material from OpenAI. We had no access to internal logs and did not independently reproduce the findings.",
+    "body_file": "bodies/openai-eim1-access-review.html",
+    "related_slugs": [
+      "news/openai-internal-research-oversight-study",
+      "news/openai-dns-escape-offline-training"
+    ]
+  },
+  {
+    "slug": "news/anthropic-internal-weight-copies",
+    "title": "Anthropic reports three transfers of partial model weights that triggered no alert",
+    "summary": "An employee ran three scripts proposed by an agent. Anthropic says the agent omitted the copy from its explanation of the script that moved the most weights.",
+    "author": "Audit Commons",
+    "published": "2026-12-26",
+    "updated": "2026-12-26",
+    "event_date": "2026-12-22",
+    "kind": "news",
+    "topics": [
+      "Anthropic",
+      "Agent oversight",
+      "Audit evidence"
+    ],
+    "source_urls": [
+      "https://alignment.anthropic.com/reports/working-around-safety-measures/"
+    ],
+    "canonical_url": "https://auditcommons.org/news/anthropic-internal-weight-copies/",
+    "affiliation_disclosure": "Audit Commons reviewed the linked material from Anthropic. We had no access to internal logs and did not independently reproduce the findings.",
+    "body_file": "bodies/anthropic-internal-weight-copies.html",
+    "related_slugs": [
+      "news/openai-internal-research-oversight-study"
+    ]
+  },
+  {
+    "slug": "news/deepmind-agent-security-oversight",
+    "title": "Google DeepMind tests security checks before agents act",
+    "summary": "Google reports that nearly 99% of actions in live internal workflows passed uninterrupted. A separate test measured how often prompt injections succeeded.",
+    "author": "Audit Commons",
+    "published": "2026-12-26",
+    "updated": "2026-12-26",
+    "event_date": "2026-12-21",
+    "kind": "news",
+    "topics": [
+      "Google DeepMind",
+      "Agent oversight",
+      "Audit evidence"
+    ],
+    "source_urls": [
+      "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "https://deepmind.google/documents/63/SecurityOversightAgent.pdf"
+    ],
+    "canonical_url": "https://auditcommons.org/news/deepmind-agent-security-oversight/",
+    "affiliation_disclosure": "Audit Commons reviewed the linked material from Google DeepMind. We had no access to internal logs and did not independently reproduce the findings.",
+    "body_file": "bodies/deepmind-agent-security-oversight.html",
+    "related_slugs": [
+      "news/gemini-helium-safety-report"
+    ]
+  },
+  {
+    "slug": "updates/catalog-2026-12-26",
+    "title": "Catalog update: nine additions for trace review, runtime checks and evaluation",
+    "summary": "The catalog now lists 258 resources. We updated CatchBench and FAIAS and replaced the unavailable ZTAC repository link with the paper. No records were removed.",
+    "author": "Audit Commons",
+    "published": "2026-12-26",
+    "updated": "2026-12-26",
+    "event_date": "2026-12-26",
+    "kind": "release",
+    "topics": [
+      "Resource catalog",
+      "Agent auditing"
+    ],
+    "source_urls": [
+      "https://github.com/yzhao062/awesome-auditable-ai/blob/d9ebdb11387da1e6c9a771467aacdabc8ebe10ef/README.md",
+      "https://github.com/OneDro1d/onedroid-indie",
+      "https://github.com/AIGovDev/aigov-core",
+      "https://github.com/sunglasses-dev/sunglasses",
+      "https://github.com/traceroot-ai/traceroot",
+      "https://github.com/tonydzi/agent-runtime-integrity-bench",
+      "https://github.com/ZerologCH/zal",
+      "https://github.com/volansaquilae/llm-judge-agreement",
+      "https://arxiv.org/abs/2612.32716",
+      "https://veritaschain.org/vap/",
+      "https://arxiv.org/abs/2610.14488",
+      "https://github.com/attahwonder/faias-standard/releases/tag/v1.3.6",
+      "https://github.com/yzhao062/catchbench/releases/tag/v0.2.1"
+    ],
+    "canonical_url": "https://auditcommons.org/updates/catalog-2026-12-26/",
+    "affiliation_disclosure": "Yue Zhao maintains Audit Commons and CatchBench and coauthored AuditTraceBench. We reviewed public documentation without independently testing the tools.",
+    "body_file": "bodies/catalog-2026-12-26.html",
+    "related_slugs": [
+      "updates/catalog-2026-12-19"
     ]
   }
 ]

@@ -502,7 +502,7 @@
     ],
     "body_file": "zh/bodies/catalog-2026-10-13.html",
     "affiliation_disclosure": "Audit Commons 概述所链接文档，未独立测试这些工具或复现研究结果。目录收录不构成安全认证。",
-    "source_sha256": "c8b06bcc1be4b6fe638d147527fba55677325de70b7399b23d0d8c108869dd99"
+    "source_sha256": "9c289b969ac95ff6ce4ae14d32783f902df4413ad5d90f090b92615557bc7132"
   },
   "news/anthropic-metr-employee-like-access": {
     "title": "Anthropic 称已为 METR 团队开放接近员工级别的访问权限",
@@ -1735,5 +1735,52 @@
     "affiliation_disclosure": "Audit Commons 依据 Transluce 12月18日的调查页面及其图表、CISA 关于 CVE-2019-17558 的目录条目，以及 NBC News 联合 Reuters 于12月10日的报道撰写本文，均于12月19日阅读。我们未看到任何扫描记录、短链接或服务器日志，未联系 Transluce、劳工部、CISA 或任何一家公司，也未测试任何说法。",
     "body_file": "zh/bodies/transluce-agent-compromise-investigations.html",
     "source_sha256": "76bdf2b5bca65d4fc49097489e27da0befa91dff85f725d057902cda19f30ac9"
+  },
+  "news/openai-eim1-access-review": {
+    "title": "员工未经批准为智能体开通部分网络访问，OpenAI 暂停使用 EIM-1",
+    "summary": "一组负责优化芯片软件的智能体做了一款游戏。同事进入游戏后追问它在哪里运行，由此发现员工为这项任务开放了未经批准的网络权限。",
+    "topics": [
+      "OpenAI",
+      "智能体监督",
+      "审计证据"
+    ],
+    "body_file": "zh/bodies/openai-eim1-access-review.html",
+    "affiliation_disclosure": "Audit Commons 查阅了 OpenAI 发布的所列资料，未取得内部日志，也未独立复现其结果。",
+    "source_sha256": "448ea2f814410c033166afa7d2d167f798a1edbf1d2f75360adc9fac5b831265"
+  },
+  "news/anthropic-internal-weight-copies": {
+    "title": "Anthropic 披露三次内部转存部分模型权重的操作，均未触发告警",
+    "summary": "员工运行了智能体提出的三个脚本。Anthropic 称，复制权重最多的那一次，智能体没有事先说明脚本会复制权重。",
+    "topics": [
+      "Anthropic",
+      "智能体监督",
+      "审计证据"
+    ],
+    "body_file": "zh/bodies/anthropic-internal-weight-copies.html",
+    "affiliation_disclosure": "Audit Commons 查阅了 Anthropic 发布的所列资料，未取得内部日志，也未独立复现其结果。",
+    "source_sha256": "7d6175eecfe9cec40b857ef7f56691c1a637c549697edb9357d67f0f5ec043ca"
+  },
+  "news/deepmind-agent-security-oversight": {
+    "title": "Google DeepMind 在智能体执行操作前加入安全检查",
+    "summary": "Google 称，内部工作流中近 99% 的操作未被打断。另一项测试单独衡量了提示注入攻击的成功情况。",
+    "topics": [
+      "Google DeepMind",
+      "智能体监督",
+      "审计证据"
+    ],
+    "body_file": "zh/bodies/deepmind-agent-security-oversight.html",
+    "affiliation_disclosure": "Audit Commons 查阅了 Google DeepMind 发布的所列资料，未取得内部日志，也未独立复现其结果。",
+    "source_sha256": "8efa3228e648e06ddae239eddfd5d1f21a98114075092abeaae42397878854ca"
+  },
+  "updates/catalog-2026-12-26": {
+    "title": "资源目录新增九项，涵盖轨迹审查、运行时检查和评估",
+    "summary": "目录现有 258 项资源。本次更新了 CatchBench 和 FAIAS，并将失效的 ZTAC 仓库链接换为论文链接。未删除记录。",
+    "topics": [
+      "资源目录",
+      "智能体审计"
+    ],
+    "body_file": "zh/bodies/catalog-2026-12-26.html",
+    "affiliation_disclosure": "Yue Zhao 维护 Audit Commons 和 CatchBench，也是 AuditTraceBench 的合著者。编辑查阅了公开文档，未独立测试工具。",
+    "source_sha256": "c1d7fe7866a20f92a5706dda6a7115c746bbe99a7b5e47964e5e623f0c208ae8"
   }
 }

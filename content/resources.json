@@ -100,21 +100,21 @@
     "id": "catchbench",
     "name": "CatchBench",
     "category": "Evaluation",
-    "summary": "A benchmark for auditing agent failures. The offline PRE quickstart runs without model API keys; other benchmark paths have additional setup requirements.",
+    "summary": "CatchBench tests whether auditors can identify agent failures before, during and after a run. Version 0.2.1 ships third-party pre-run (PRE) records only when the declared license is open and the notice generator retrieved its file. The offline PRE set shrank from 1,187 configurations in 0.2.0 to 565 in 0.2.1, so only offline PRE scores lost direct comparability. Other boards were unchanged.",
     "url": "https://github.com/yzhao062/catchbench",
     "owner": "CatchBench contributors",
     "relationship": "Maintainer project",
     "source_urls": [
-      "https://github.com/yzhao062/catchbench/releases/tag/v0.1.4"
+      "https://github.com/yzhao062/catchbench/releases/tag/v0.2.1"
     ],
-    "checked": "2026-12-19",
+    "checked": "2026-12-26",
     "format": "Benchmark",
     "source_section": "Datasets and Benchmarks",
-    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/2ac4b36328e9d84dbfb7a99c64fbe507dae28288/README.md#datasets-and-benchmarks",
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/d9ebdb11387da1e6c9a771467aacdabc8ebe10ef/README.md#datasets-and-benchmarks",
     "links": [
       {
-        "label": "Release v0.1.4",
-        "url": "https://github.com/yzhao062/catchbench/releases/tag/v0.1.4"
+        "label": "Release v0.2.1",
+        "url": "https://github.com/yzhao062/catchbench/releases/tag/v0.2.1"
       },
       {
         "label": "Paper",
@@ -4747,17 +4747,21 @@
     "name": "FAIAS (Financial AI Independent Assurance Standard)",
     "category": "Governance",
     "format": "Standard",
-    "summary": "independently authored assurance baseline for generative, agentic, and predictive AI in financial institutions, with 109 review questions across nine domains, evidence requests, review canvases, and non-production test procedures. Wonder Attah, v1.3.2, CC BY 4.0, 2026.",
+    "summary": "Independently authored assurance baseline for generative, agentic, and predictive AI in financial institutions, with 109 review questions across nine domains, evidence requests, review canvases, and non-production test procedures. Wonder Attah, v1.3.6, CC BY 4.0, 2026. Version 1.3.6 revises ten ratings of the evidence behind the tests.",
     "url": "https://github.com/attahwonder/faias-standard",
     "owner": "Wonder Attah",
     "relationship": "External resource",
     "source_urls": [
       "https://github.com/attahwonder/faias-standard"
     ],
-    "checked": "2026-10-09",
+    "checked": "2026-12-26",
     "source_section": "Standards and Governance",
-    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/c6a240102531f893483a2996696165d8b9afe29d/README.md#standards-and-governance",
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/d9ebdb11387da1e6c9a771467aacdabc8ebe10ef/README.md#standards-and-governance",
     "links": [
+      {
+        "label": "Release v1.3.6",
+        "url": "https://github.com/attahwonder/faias-standard/releases/tag/v1.3.6"
+      },
       {
         "label": "Zenodo",
         "url": "https://doi.org/10.5281/zenodo.23127496"
@@ -4788,29 +4792,23 @@
   },
   {
     "id": "ztac",
-    "name": "ZTAC",
+    "name": "Names Are Not Objects: Object-Bound Confinement for Compromised AI Coding Agents",
     "category": "Tools",
-    "format": "Tool",
-    "summary": "macOS Seatbelt and Unix-socket broker prototype with object-resolved policies, single-use approval bindings, and Ed25519-signed hash-chained audit logs for coding-agent requests; evaluated on scripted attacks, with restrictions that break some benign workflows. MIT-licensed, 2026-present.",
-    "url": "https://github.com/dcommey/ztac",
-    "owner": "dcommey contributors",
+    "format": "Paper",
+    "summary": "Evaluates ZTAC, a macOS broker that checks coding-agent requests against resolved objects and can block benign workflows (original repository unavailable in December 2026).",
+    "url": "https://arxiv.org/abs/2610.14488",
+    "owner": "Daniel Commey",
     "relationship": "External resource",
     "source_urls": [
-      "https://github.com/dcommey/ztac"
+      "https://arxiv.org/abs/2610.14488"
     ],
-    "checked": "2026-10-13",
+    "checked": "2026-12-26",
     "source_section": "Runtime Monitoring and Guardrails",
-    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/233d44a76ab7060b85c9786d49e07b345fe914ca/README.md#runtime-monitoring-and-guardrails",
-    "links": [
-      {
-        "label": "Paper",
-        "url": "https://arxiv.org/abs/2610.14488"
-      }
-    ],
+    "venue": "Preprint 2026",
     "formats": [
-      "Tool",
       "Paper"
-    ]
+    ],
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/d9ebdb11387da1e6c9a771467aacdabc8ebe10ef/README.md#runtime-monitoring-and-guardrails"
   },
   {
     "id": "centrol",
@@ -5513,5 +5511,184 @@
     "formats": [
       "Tool"
     ]
+  },
+  {
+    "id": "onedroid-indie",
+    "name": "OneDroid Indie",
+    "category": "Governance",
+    "format": "Tool",
+    "summary": "Records Claude Code sessions through hooks and checks submitted claims and reply sentences against the signed local record. It can flag accurate statements. The signing key is accessible to processes running as the same user. Apache-2.0, 2026-present.",
+    "url": "https://github.com/OneDro1d/onedroid-indie",
+    "owner": "OneDro1d contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/OneDro1d/onedroid-indie"
+    ],
+    "checked": "2026-12-26",
+    "source_section": "Audit Trails and Decision Records",
+    "formats": [
+      "Tool"
+    ],
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/d9ebdb11387da1e6c9a771467aacdabc8ebe10ef/README.md#audit-trails-and-decision-records"
+  },
+  {
+    "id": "aigov-core",
+    "name": "AIGov Core",
+    "category": "Governance",
+    "format": "Tool",
+    "summary": "Evaluates configured governance rules against supplied evidence and exports a decision record with a checkable hash chain. AGPL-3.0, 2026-present.",
+    "url": "https://github.com/AIGovDev/aigov-core",
+    "owner": "AIGovDev contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/AIGovDev/aigov-core"
+    ],
+    "checked": "2026-12-26",
+    "source_section": "Audit Trails and Decision Records",
+    "formats": [
+      "Tool"
+    ],
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/d9ebdb11387da1e6c9a771467aacdabc8ebe10ef/README.md#audit-trails-and-decision-records"
+  },
+  {
+    "id": "sunglasses",
+    "name": "Sunglasses",
+    "category": "Security",
+    "format": "Tool",
+    "summary": "Local pattern scanner for signs of prompt injection, tool poisoning, and data exfiltration in text, files and MCP tool metadata. This beta scanner can miss attacks and flag benign pages. MIT-licensed, 2026-present.",
+    "url": "https://github.com/sunglasses-dev/sunglasses",
+    "owner": "sunglasses-dev contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/sunglasses-dev/sunglasses"
+    ],
+    "checked": "2026-12-26",
+    "source_section": "Security Auditing and Scanners",
+    "formats": [
+      "Tool"
+    ],
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/d9ebdb11387da1e6c9a771467aacdabc8ebe10ef/README.md#security-auditing-and-scanners"
+  },
+  {
+    "id": "traceroot",
+    "name": "traceroot",
+    "category": "Tools",
+    "format": "Tool",
+    "summary": "Records instrumented model and tool calls and runs evaluations against versioned datasets. Apache-2.0 core with separately licensed enterprise code under ee/, 2025-present.",
+    "url": "https://github.com/traceroot-ai/traceroot",
+    "owner": "traceroot-ai contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/traceroot-ai/traceroot"
+    ],
+    "checked": "2026-12-26",
+    "source_section": "Tools and Platforms",
+    "formats": [
+      "Tool"
+    ],
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/d9ebdb11387da1e6c9a771467aacdabc8ebe10ef/README.md#tools-and-platforms"
+  },
+  {
+    "id": "agent-runtime-integrity-bench",
+    "name": "agent-runtime-integrity-bench",
+    "category": "Tools",
+    "format": "Tool",
+    "summary": "Tests how OpenAI Agents SDK session stores handle concurrent writes, closure, and repeated delivery without calling a model. A failed check can reflect a guarantee left to the caller. MIT-licensed, 2026-present.",
+    "url": "https://github.com/tonydzi/agent-runtime-integrity-bench",
+    "owner": "tonydzi contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/tonydzi/agent-runtime-integrity-bench"
+    ],
+    "checked": "2026-12-26",
+    "source_section": "Tools and Platforms",
+    "formats": [
+      "Tool"
+    ],
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/d9ebdb11387da1e6c9a771467aacdabc8ebe10ef/README.md#tools-and-platforms"
+  },
+  {
+    "id": "zal",
+    "name": "ZAL",
+    "category": "Tools",
+    "format": "Tool",
+    "summary": "Typed language and virtual machine that checks declared tool capabilities in agent workflows and can journal completed checkpoints for replay on resume. The journal is unsigned. BSL 1.1 source-available with a commercial license required for organizational production use outside the additional use grant, 2026-present.",
+    "url": "https://github.com/ZerologCH/zal",
+    "owner": "ZerologCH contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/ZerologCH/zal"
+    ],
+    "checked": "2026-12-26",
+    "source_section": "Tools and Platforms",
+    "formats": [
+      "Tool"
+    ],
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/d9ebdb11387da1e6c9a771467aacdabc8ebe10ef/README.md#tools-and-platforms"
+  },
+  {
+    "id": "llm-judge-agreement",
+    "name": "llm-judge-agreement",
+    "category": "Tools",
+    "format": "Tool",
+    "summary": "Compares binary judge labels with human labels to estimate how often an evaluator catches failures and passes successful cases before it gates an agent release. MIT-licensed, 2026-present.",
+    "url": "https://github.com/volansaquilae/llm-judge-agreement",
+    "owner": "volansaquilae contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/volansaquilae/llm-judge-agreement"
+    ],
+    "checked": "2026-12-26",
+    "source_section": "Tools and Platforms",
+    "formats": [
+      "Tool"
+    ],
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/d9ebdb11387da1e6c9a771467aacdabc8ebe10ef/README.md#tools-and-platforms"
+  },
+  {
+    "id": "audittracebench",
+    "name": "AuditTraceBench: What Evidence Does an Auditor Need from an Agent Trace?",
+    "category": "Evaluation",
+    "format": "Benchmark",
+    "summary": "Tests cited verdicts and abstentions across seven trace views covering 518 claims, with 125 in the main language model study.",
+    "url": "https://arxiv.org/abs/2612.32716",
+    "owner": "Yucheng Du, Yi Nian, Tiankai Yang, Xiyang Hu, and Yue Zhao",
+    "relationship": "Maintainer project",
+    "source_urls": [
+      "https://arxiv.org/abs/2612.32716"
+    ],
+    "checked": "2026-12-26",
+    "source_section": "Datasets and Benchmarks",
+    "venue": "Preprint 2026",
+    "links": [
+      {
+        "label": "Code",
+        "url": "https://github.com/yucheng-du/AuditTraceBench"
+      }
+    ],
+    "formats": [
+      "Benchmark",
+      "Paper"
+    ],
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/d9ebdb11387da1e6c9a771467aacdabc8ebe10ef/README.md#datasets-and-benchmarks"
+  },
+  {
+    "id": "verifiable-ai-provenance-framework-vap",
+    "name": "Verifiable AI Provenance Framework (VAP)",
+    "category": "Governance",
+    "format": "Standard",
+    "summary": "Public draft describing how to link AI decisions to subsequent actions and recorded outcomes across systems. Record integrity alone cannot establish completeness or correctness. VeritasChain Standards Organization, v1.2.0 Draft 3, CC BY 4.0, 2026. The issuer reports no adoption by an established standards body.",
+    "url": "https://veritaschain.org/vap/",
+    "owner": "VeritasChain Standards Organization",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://veritaschain.org/vap/"
+    ],
+    "checked": "2026-12-26",
+    "source_section": "Standards and Governance",
+    "formats": [
+      "Standard"
+    ],
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/d9ebdb11387da1e6c9a771467aacdabc8ebe10ef/README.md#standards-and-governance"
   }
 ]
