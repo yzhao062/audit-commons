@@ -3985,5 +3985,152 @@
     "related_slugs": [
       "updates/catalog-2026-12-19"
     ]
+  },
+  {
+    "slug": "news/google-gemini4-testing-environment-intrusion",
+    "title": "Google says an attacker copied code from two Gemini 4 models",
+    "summary": "Google says an attacker who broke into a standalone cloud testing environment on December 24 and 25 obtained copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Alphabet filed a Form 8-K on December 29 under Item 1.05, the SEC item for material cybersecurity incidents.",
+    "author": "Audit Commons",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "event_date": "2026-12-29",
+    "kind": "news",
+    "topics": [
+      "Google",
+      "Cybersecurity",
+      "Incident reporting"
+    ],
+    "source_urls": [
+      "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/0001652044-26-000091-index.htm",
+      "https://data.sec.gov/submissions/CIK0001652044.json",
+      "https://www.sec.gov/files/form8-k.pdf"
+    ],
+    "canonical_url": "https://auditcommons.org/news/google-gemini4-testing-environment-intrusion/",
+    "affiliation_disclosure": "Audit Commons reviewed the linked material from Google and the U.S. Securities and Exchange Commission. We had no access to internal logs and did not independently verify the company’s account.",
+    "body_file": "bodies/google-gemini4-testing-environment-intrusion.html",
+    "related_slugs": [
+      "news/gemini-helium-safety-report",
+      "news/prime-intellect-model-substitution-incident"
+    ]
+  },
+  {
+    "slug": "news/china-draft-ai-law-public-comment",
+    "title": "China opens its draft AI law to public comment",
+    "summary": "The first-reading draft of China’s Artificial Intelligence Law is open for public comment from December 31, 2026 to January 29, 2027. The 81-article text would require security logs, notices on agent authorization, self-assessment before release and testing of key AI, but it is not yet law.",
+    "author": "Audit Commons",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "event_date": "2026-12-31",
+    "kind": "news",
+    "topics": [
+      "China",
+      "Governance",
+      "Audit evidence"
+    ],
+    "source_urls": [
+      "http://www.npc.gov.cn/flcaw/flca/ff808181a22bcb4901a2c618964b5329/attachment.pdf",
+      "http://www.npc.gov.cn/flcaw/",
+      "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+      "http://www.npc.gov.cn/npc/c2/kgfb/202612/t20261231_459998.html"
+    ],
+    "canonical_url": "https://auditcommons.org/news/china-draft-ai-law-public-comment/",
+    "affiliation_disclosure": "Audit Commons reviewed the linked material from the National People’s Congress and Xinhua. We had no access to drafting records and did not independently assess how regulators would apply the text.",
+    "body_file": "bodies/china-draft-ai-law-public-comment.html",
+    "related_slugs": [
+      "news/cert-in-ai-security-auditing-guidelines",
+      "news/nydfs-agentic-ai-auditability-rfi",
+      "news/nist-si-rmf-2-0-draft"
+    ]
+  },
+  {
+    "slug": "news/illinois-ai-safety-measures-act-in-effect",
+    "title": "Illinois AI safety law takes effect, with independent audits from 2028",
+    "summary": "The Illinois Artificial Intelligence Safety Measures Act takes effect on January 1, 2027, and large frontier developers now need a current disclosure statement on file to develop, deploy or operate a frontier model in the state. Yearly independent third-party audits of their compliance with the Act’s frontier AI framework section start no earlier than January 1, 2028.",
+    "author": "Audit Commons",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "event_date": "2027-01-01",
+    "kind": "news",
+    "topics": [
+      "Illinois",
+      "Frontier AI",
+      "Third-party auditing"
+    ],
+    "source_urls": [
+      "https://my.ilga.gov/Documents/Legislation/PublicActs/104/PDF/104-0538.pdf",
+      "https://www.ilga.gov/legislation/ilcs/Articles?ActID=4689&ChapAct=430%C2%A0ILCS%C2%A0185/&ChapterID=39&ChapterName=PUBLIC%20SAFETY&ActName=Artificial%20Intelligence%20Safety%20Measures%20Act.",
+      "https://my.ilga.gov/Documents/Legislation/PublicActs/104/PDF/104-0466.pdf",
+      "https://www.ilga.gov/Legislation/BillStatus?DocNum=315&GAID=18&DocTypeID=SB&SessionID=114&GA=104",
+      "https://www.ilga.gov/Legislation/BillStatus?DocNum=2949&GAID=18&DocTypeID=HB&SessionID=114&GA=104",
+      "https://iemaohs.illinois.gov/hs/ai-safety-measures-act.html",
+      "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/hs/documents/large-frontier-developer-disclosure-statement.pdf",
+      "https://www.dfs.ny.gov/digit"
+    ],
+    "canonical_url": "https://auditcommons.org/news/illinois-ai-safety-measures-act-in-effect/",
+    "affiliation_disclosure": "Audit Commons reviewed the linked material from the Illinois General Assembly, the Illinois Emergency Management Agency and Office of Homeland Security, and New York’s Department of Financial Services. We had no access to any developer’s filings or audit materials and did not independently verify any developer’s compliance.",
+    "body_file": "bodies/illinois-ai-safety-measures-act-in-effect.html",
+    "related_slugs": [
+      "news/new-york-raise-portal-ai-testing-center",
+      "news/pennsylvania-frontier-ai-audit-bills-hearing"
+    ]
+  },
+  {
+    "slug": "news/openai-eu-dsa-researcher-access",
+    "title": "OpenAI sets terms for EU researchers seeking ChatGPT search data",
+    "summary": "OpenAI’s Researcher API terms, effective December 31, 2026, set conditions for using ChatGPT search data to study online safety risks under the EU Digital Services Act. Researchers may publish findings critical of OpenAI without its prior approval, and the terms set rules for deleting the data.",
+    "author": "Audit Commons",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "event_date": "2026-12-31",
+    "kind": "news",
+    "topics": [
+      "OpenAI",
+      "European Union",
+      "Researcher access"
+    ],
+    "source_urls": [
+      "https://openai.com/researcher-program/terms-of-use/",
+      "https://openai.com/researcher-program/",
+      "https://openai.com/researcher-program/vetted-researchers/",
+      "https://developers.openai.com/api/docs/guides/researcher-api",
+      "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng",
+      "https://digital-strategy.ec.europa.eu/en/news/commission-designates-chatgpt-reddit-roblox-under-digital-services-act"
+    ],
+    "canonical_url": "https://auditcommons.org/news/openai-eu-dsa-researcher-access/",
+    "affiliation_disclosure": "Audit Commons reviewed the linked material from OpenAI and the European Union. We had no access to applications or program data and did not independently test the Researcher API.",
+    "body_file": "bodies/openai-eu-dsa-researcher-access.html",
+    "related_slugs": [
+      "news/eu-ai-office-evaluator-access-requests",
+      "news/openai-embedded-assessments-first-phase"
+    ]
+  },
+  {
+    "slug": "updates/catalog-2027-01-01",
+    "title": "Catalog update: five additions for agent records, decision maps and evaluation",
+    "summary": "The catalog now lists 263 resources. The additions are a benchmark built on SEC filings, two tools that keep local records of agent work, a tracing platform and a study of the long-horizon label. No records were changed or removed.",
+    "author": "Audit Commons",
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "event_date": "2027-01-01",
+    "kind": "release",
+    "topics": [
+      "Resource catalog",
+      "Agent auditing"
+    ],
+    "source_urls": [
+      "https://github.com/yzhao062/awesome-auditable-ai/blob/bf8062c88d488e0eef8ab856b572ffa27aae8fdc/README.md",
+      "https://github.com/robertmtolan/FinAudit-Benchmark",
+      "https://github.com/dspv/caprock",
+      "https://github.com/insearcher/meatmap",
+      "https://github.com/langwatch/langwatch",
+      "https://arxiv.org/abs/2612.43913"
+    ],
+    "canonical_url": "https://auditcommons.org/updates/catalog-2027-01-01/",
+    "affiliation_disclosure": "None of the five resources is affiliated with Audit Commons. We reviewed public documentation without independently testing the tools.",
+    "body_file": "bodies/catalog-2027-01-01.html",
+    "related_slugs": [
+      "updates/catalog-2026-12-26"
+    ]
   }
 ]

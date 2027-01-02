@@ -9,9 +9,9 @@ This document records the provenance, licensing, schema contract, and synchroniz
 The Resource Catalog imports curated entries from the companion [Awesome Auditable AI](https://github.com/yzhao062/awesome-auditable-ai) repository.
 
 - **Upstream Repository**: [`https://github.com/yzhao062/awesome-auditable-ai`](https://github.com/yzhao062/awesome-auditable-ai)
-- **Pinned Commit Revision**: `d9ebdb11387da1e6c9a771467aacdabc8ebe10ef`
-- **Normalized LF UTF-8 SHA256**: `fef7ee7e3d9fe51f5dbdb0b34c405a0d9bdca33eb8d020b2171f29deae50c610`
-- **Snapshot Review Date**: `2026-12-26`
+- **Pinned Commit Revision**: `bf8062c88d488e0eef8ab856b572ffa27aae8fdc`
+- **Normalized LF UTF-8 SHA256**: `280ed6fb22de3b413056d9dbc1e1b818fcc523ed01d3a4988d79fe53fcdaa7fe`
+- **Snapshot Review Date**: `2027-01-01`
 - **Upstream License**: Creative Commons Zero v1.0 Universal (CC0 1.0) Public Domain Dedication ([`awesome-LICENSE`](https://creativecommons.org/publicdomain/zero/1.0/))
 - **Site-Wide License Status**: Site-wide license selection for Audit Commons remains **pending**. Upstream catalog metadata is imported under CC0 1.0 attribution, but Audit Commons does not inherit another site's license or bind unpublished sections.
 
@@ -42,6 +42,8 @@ A scoped sync on December 16 adds one tool at `c3cc360`, where the companion lis
 A scoped sync on December 19 adds two tools at `26e2c3b`, where the list maintainer wrote entries from two resource suggestions that day: Workgrade evaluation harness (issue #76) under Tools and Platforms and NeoMundi Evidence Verify (issue #79) under Audit Trails and Decision Records. Each was suggested by a person affiliated with the project's maker, Utlyze and NeoMundi respectively, and neither maker is affiliated with Audit Commons. Both records keep the External resource relationship, the importer's default owner label, and Tool as their only format. Their summaries are editorial rewrites that keep the projects' limits: Workgrade grades supplied records without running an agent, its reviewed scores cap a breach at 49 of 100 where the local grader gives zero, and 168 of its 240 authored cases are held out; NeoMundi verifies archives produced by a closed-source engine against keys NeoMundi governs, and a run shows neither completeness nor the truth of recorded answers. Only these two records receive the new snapshot revision. The same sync corrects the `catchbench` record, whose release link moves from the v0.1.2 page that the maintainer removed on December 19 to the v0.1.4 release, so three records carry the `2026-12-19` review date. The other 246 records remain unchanged, including `mcp-granite`, `agent-collusion`, and the stable IDs that a full import would replace, for 249 records with no removals. A bilingual digest records the batch in both Atom feeds.
 
 On December 26, the editors synced [the merged list](https://github.com/yzhao062/awesome-auditable-ai/commit/d9ebdb11387da1e6c9a771467aacdabc8ebe10ef) and added seven tools, the VAP draft and AuditTraceBench. The ZTAC record retains its ID but now points to the paper because the original repository returned 404. The FAIAS and CatchBench entries link to the reviewed releases. Yue Zhao coauthored AuditTraceBench. The bilingual [digest](https://auditcommons.org/updates/catalog-2026-12-26/) lists all twelve changes.
+
+On January 1, 2027, the editors synced [the merged list](https://github.com/yzhao062/awesome-auditable-ai/commit/bf8062c88d488e0eef8ab856b572ffa27aae8fdc) and added five records: FinAudit-Benchmark and Caprock from community PRs #92 and #93, Meat Map, which the list maintainer wrote from issue #90, LangWatch from PR #95, and a study of how agent papers use the long-horizon label from PR #96. Each was proposed by its project's author, except LangWatch, whose proposer disclosed working at LangWatch. None of the five is affiliated with Audit Commons, so each keeps the External resource relationship. The study codes published papers and releases no benchmark, so the catalog lists it as a Paper, like three other papers in the same upstream section. The other 258 records remain unchanged. A full import would omit `mcp-granite` and `agent-collusion` and change the ID of `where-does-the-noise-come-from-a-variance-componen`. The bilingual [digest](https://auditcommons.org/updates/catalog-2027-01-01/) lists the five additions.
 
 ## 2. Provenance, Affiliation & Review Disclosure
 
@@ -88,7 +90,7 @@ In accordance with [`CONTRIBUTING.md`](../CONTRIBUTING.md), transparent affiliat
   12. `the-autonomy-tax`: Paper on agent failures caused by prompt-injection defense training (EMNLP 2026, arXiv:2603.19423).
   13. `weclawarena`: Sandbox and benchmark for cross-user agent collaboration and security (EMNLP Findings 2026, arXiv:2608.03499).
   14. `audittracebench`: Benchmark for selective trace disclosure (arXiv:2612.32716).
-- **External Resources (`"relationship": "External resource"`)**: All independent research papers, open-source platforms, benchmarks, datasets, and standards are classified as External resources (**244** records).
+- **External Resources (`"relationship": "External resource"`)**: All independent research papers, open-source platforms, benchmarks, datasets, and standards are classified as External resources (**249** records).
 
 ### Attribution Policy
 - For academic research papers without a single institutional author, the `owner` field neutrally records `"Authors listed in the paper"` rather than inventing speculative or partial author rosters.
@@ -111,7 +113,7 @@ Every record in `content/resources.json` conforms to the following schema contra
 | `summary` | string | Required | Factual, concise summary | Plain text stripped of Markdown markup |
 | `url` | string | Required | Canonical primary URL | Valid HTTP/HTTPS URL |
 | `owner` | string | Required | Publisher or neutral attribution | Institution, organization, or `"Authors listed in the paper"` |
-| `relationship` | string | Required | Affiliation disclosure | `"Maintainer project"` (14 items) or `"External resource"` (244 items) |
+| `relationship` | string | Required | Affiliation disclosure | `"Maintainer project"` (14 items) or `"External resource"` (249 items) |
 | `source_urls` | string[] | Required | Primary source URLs | Non-empty array of valid URLs |
 | `checked` | string | Required | Record-specific review date | `YYYY-MM-DD`; retain the prior date when the record is unchanged |
 | `source_section` | string | Optional | Upstream section heading | Exact section heading name from source snapshot |
@@ -123,11 +125,11 @@ Every record in `content/resources.json` conforms to the following schema contra
 
 ## 4. Coverage & Deduplication Statistics
 
-Across 9 substantive sections, the snapshot contains 259 raw entries. Importing it with the original 6 curated resources produces 256 unique records. The catalog retains two independent editorial additions for a total of 258 records.
+Across 9 substantive sections, the snapshot contains 264 raw entries. Importing it with the original 6 curated resources produces 261 unique records. The catalog retains two independent editorial additions for a total of 263 records.
 
 ### Deduplication & Baseline Preservation
 1. **Original 6 Preservation**: The 6 baseline entries are identified by explicit IDs (`nist-ai-rmf`, `inspect-aisi`, `agentdojo`, `awesome-auditable-ai`, `catchbench`, `auditable-agents`) and preserved at indices `0..5` of `content/resources.json` to keep homepage featured resources intact.
-2. **Upstream Matching against Original 6**: 4 entries in the 259 raw items duplicated original resources and were enriched in-place rather than inserted as duplicates:
+2. **Upstream Matching against Original 6**: 4 entries in the 264 raw items duplicated original resources and were enriched in-place rather than inserted as duplicates:
    - `NIST AI 100-1, AI Risk Management Framework` &rarr; enriched `nist-ai-rmf`
    - `Inspect` &rarr; enriched `inspect-aisi`
    - `AgentDojo` &rarr; enriched `agentdojo`
@@ -140,42 +142,42 @@ Across 9 substantive sections, the snapshot contains 259 raw entries. Importing 
    - `τ-bench` (Reliability and Robustness &harr; Datasets and Benchmarks)
 
 ### Exact Counts
-- **Total Raw Items Parsed**: 259
+- **Total Raw Items Parsed**: 264
 - **Preserved Original Entries**: 6
 - **Deduplicated vs Original Entries**: 4
 - **Deduplicated Cross-Listed Entries**: 5
-- **Unique Snapshot Entries beyond the Baseline**: 250
-- **Import-Only Catalog**: 256
+- **Unique Snapshot Entries beyond the Baseline**: 255
+- **Import-Only Catalog**: 261
 - **Preserved Independent Editorial Additions**: 2
-- **Added in This Sync**: 9
-- **Updated in This Sync**: 3
+- **Added in This Sync**: 5
+- **Updated in This Sync**: 0
 - **Removed in This Sync**: 0
-- **Unchanged Existing Records**: 246
-- **Total Resources in Catalog**: **258**
+- **Unchanged Existing Records**: 258
+- **Total Resources in Catalog**: **263**
 
 ### Breakdown by Relationship (`relationship`)
 | Relationship | Count | Description |
 |---|---|---|
-| `External resource` | 244 | Independent academic research, industry tools, benchmarks, and standards |
+| `External resource` | 249 | Independent academic research, industry tools, benchmarks, and standards |
 | `Maintainer project` | 14 | Resources authored, co-authored, or maintained by Yue Zhao |
-| **Total** | **258** | |
+| **Total** | **263** | |
 
 ### Breakdown by Primary Format (`format`)
 
 These mutually exclusive primary labels preserve the original classification. The interface filters on `formats`, so its tab counts overlap instead of using this table.
 | Format | Count | Semantic Definition |
 |---|---|---|
-| `Paper` | 100 | Standalone research papers, diagnostic studies, and surveys |
-| `Tool` | 84 | Software libraries, runtime platforms, debuggers, scanners, or guardrails |
-| `Benchmark` | 49 | Evaluative testbeds, benchmark suites, and testing environments |
+| `Paper` | 101 | Standalone research papers, diagnostic studies, and surveys |
+| `Tool` | 87 | Software libraries, runtime platforms, debuggers, scanners, or guardrails |
+| `Benchmark` | 50 | Evaluative testbeds, benchmark suites, and testing environments |
 | `Standard` | 21 | Formal specifications, protocols, regulatory articles, and risk frameworks |
 | `Collection` | 3 | Curated catalogs, ecosystems, or reading list collections |
 | `Dataset` | 1 | Standalone corpora and annotated trajectory datasets |
-| **Total** | **258** | |
+| **Total** | **263** | |
 
 ### Tab Memberships (`formats`)
 
-Paper 155, Tool 85, Benchmark 50, Dataset 11, Standard 21, Collection 3. The All tab contains 258 unique resources. A paper with a released dataset appears in both tabs, with one card per tab.
+Paper 156, Tool 88, Benchmark 51, Dataset 11, Standard 21, Collection 3. The All tab contains 263 unique resources. A paper with a released dataset appears in both tabs, with one card per tab.
 
 The importer merges format memberships from cross-listed records. A linked paper or arXiv abstract adds Paper membership. Dataset requires a specifically identified dataset link or a Hugging Face dataset URL. It does not classify a code repository as a tool or dataset merely because it has code. Plain-text mentions and venue names alone do not add Dataset membership. Inline summary links enter the same membership inference as other secondary links, so review their classification before publication. Legacy records without `formats` use their single `format`, or Collection if both fields are absent.
 
@@ -184,27 +186,27 @@ The MAST dataset link was added during editorial review on September 16, 2026, f
 ### Breakdown by Category (`category`)
 | Category | Count | Topic Focus |
 |---|---|---|
-| `Evaluation` | 77 | Benchmarks, failure attribution, and reliability measurement |
-| `Governance` | 69 | Audit trails, decision records, specifications, and regulatory frameworks |
-| `Tools` | 55 | Tracing platforms, telemetry instrumentation, and runtime execution |
+| `Evaluation` | 78 | Benchmarks, failure attribution, and reliability measurement |
+| `Governance` | 71 | Audit trails, decision records, specifications, and regulatory frameworks |
+| `Tools` | 57 | Tracing platforms, telemetry instrumentation, and runtime execution |
 | `Security` | 47 | Prompt injection, sandboxing, vulnerability scanners, and guardrails |
 | `Reading` | 10 | Surveys, foundational literature, and curated reading lists |
-| **Total** | **258** | |
+| **Total** | **263** | |
 
 ### Breakdown by Section (`source_section`)
 | Section | Count |
 |---|---|
-| Tools and Platforms | 44 |
+| Tools and Platforms | 46 |
 | Runtime Monitoring and Guardrails | 32 |
-| Datasets and Benchmarks | 35 |
+| Datasets and Benchmarks | 36 |
 | Failure Attribution and Diagnosis | 26 |
 | Standards and Governance | 28 |
 | Security Auditing and Scanners | 28 |
-| Audit Trails and Decision Records | 41 |
+| Audit Trails and Decision Records | 43 |
 | Reliability and Robustness | 14 |
 | Surveys and Foundations | 9 |
 | The Auditable Agents Ecosystem | 1 |
-| **Total** | **258** |
+| **Total** | **263** |
 
 The two editorial additions use existing topic headings in `source_section`. Those headings describe their classification; they do not imply inclusion in the pinned README.
 

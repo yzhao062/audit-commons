@@ -1782,5 +1782,64 @@
     "body_file": "zh/bodies/catalog-2026-12-26.html",
     "affiliation_disclosure": "Yue Zhao 维护 Audit Commons 和 CatchBench，也是 AuditTraceBench 的合著者。编辑查阅了公开文档，未独立测试工具。",
     "source_sha256": "c1d7fe7866a20f92a5706dda6a7115c746bbe99a7b5e47964e5e623f0c208ae8"
+  },
+  "news/google-gemini4-testing-environment-intrusion": {
+    "title": "Google 称攻击者复制了两款 Gemini 4 模型的代码",
+    "summary": "Google 称，攻击者在 12 月 24 日和 25 日侵入一个独立的云端测试环境，取得了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 若干版本的代码副本。Alphabet 于 12 月 29 日依据第 1.05 项提交了 Form 8-K，该项是美国证券交易委员会针对重大网络安全事件设立的披露项。",
+    "topics": [
+      "Google",
+      "网络安全",
+      "事件报告"
+    ],
+    "body_file": "zh/bodies/google-gemini4-testing-environment-intrusion.html",
+    "affiliation_disclosure": "Audit Commons 查阅了所列的 Google 资料和美国证券交易委员会资料，未取得内部日志，也未独立核实该公司的说法。",
+    "source_sha256": "7888c1e37e57e65de9ffc433572c1af2e205ced6a8b914527d28d69337333fd6"
+  },
+  "news/china-draft-ai-law-public-comment": {
+    "title": "中国《人工智能法（草案）》公开征求意见",
+    "summary": "《中华人民共和国人工智能法（草案）》已提请初次审议，2026 年 12 月 31 日至 2027 年 1 月 29 日向社会公开征求意见。草案共 81 条，拟对安全相关日志留存、智能体授权提示、对外提供前自评估和关键人工智能测试作出要求，目前尚未成为法律。",
+    "topics": [
+      "中国",
+      "治理",
+      "审计证据"
+    ],
+    "body_file": "zh/bodies/china-draft-ai-law-public-comment.html",
+    "affiliation_disclosure": "Audit Commons 查阅了全国人大和新华社发布的所列资料，未取得起草过程中的内部材料，也未独立评估监管部门将如何适用草案条文。",
+    "source_sha256": "f1a1a989033dea262a68465fa62d1afa5b03810c8cc349cd2b53bd0320b0988b"
+  },
+  "news/illinois-ai-safety-measures-act-in-effect": {
+    "title": "伊利诺伊州 AI 安全法生效，独立审计 2028 年起实施",
+    "summary": "伊利诺伊州《人工智能安全措施法》于 2027 年 1 月 1 日生效。大型前沿开发者要在该州开发、部署或运营前沿模型，须事先向州主管部门提交披露声明，并确保声明仍然有效。针对这些开发者遵守该法前沿 AI 框架条款（第 10 条）情况的年度独立第三方审计，最早于 2028 年 1 月 1 日开始。",
+    "topics": [
+      "伊利诺伊州",
+      "前沿 AI",
+      "第三方审计"
+    ],
+    "body_file": "zh/bodies/illinois-ai-safety-measures-act-in-effect.html",
+    "affiliation_disclosure": "Audit Commons 查阅了伊利诺伊州议会、伊利诺伊州应急管理署暨国土安全办公室和纽约州金融服务部发布的所列资料，未取得任何开发者的申报或审计材料，也未独立核实任何开发者的合规情况。",
+    "source_sha256": "2442a55538384f52afce11b365b10b9fba8b618baf1bc85602c032423c93421e"
+  },
+  "news/openai-eu-dsa-researcher-access": {
+    "title": "OpenAI 为欧盟研究人员申请 ChatGPT 搜索数据设定条款",
+    "summary": "OpenAI 的 Researcher API 使用条款自 2026 年 12 月 31 日起生效，规定了依据欧盟《数字服务法》使用 ChatGPT 搜索数据研究在线安全风险的条件。研究人员无需事先经 OpenAI 批准即可发表批评该公司的研究结果，条款同时对数据删除作出规定。",
+    "topics": [
+      "OpenAI",
+      "欧盟",
+      "研究人员数据访问"
+    ],
+    "body_file": "zh/bodies/openai-eu-dsa-researcher-access.html",
+    "affiliation_disclosure": "Audit Commons 查阅了 OpenAI 和欧盟发布的所列资料，未取得任何申请材料或项目数据，也未独立测试 Researcher API。",
+    "source_sha256": "13d9c08fe7abdcb6f64051b9a23a63322ad06ad982cc29895fd9790bf584811a"
+  },
+  "updates/catalog-2027-01-01": {
+    "title": "资源目录新增五项，涵盖智能体记录、决策图谱和评估",
+    "summary": "目录现有 263 项资源。新增内容包括一个基于 SEC 文件的基准、两款在本地记录智能体工作的工具、一个追踪平台，以及一项关于“长时程”标签的研究。未修改或删除记录。",
+    "topics": [
+      "资源目录",
+      "智能体审计"
+    ],
+    "body_file": "zh/bodies/catalog-2027-01-01.html",
+    "affiliation_disclosure": "新增五项均与 Audit Commons 无关联。编辑查阅了公开文档，未独立测试工具。",
+    "source_sha256": "a6e4acdbb38b411d080799033f65f1889638d2c7670e302039c9f5735b156b15"
   }
 }

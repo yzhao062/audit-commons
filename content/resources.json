@@ -5690,5 +5690,101 @@
       "Standard"
     ],
     "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/d9ebdb11387da1e6c9a771467aacdabc8ebe10ef/README.md#standards-and-governance"
+  },
+  {
+    "id": "finaudit-benchmark",
+    "name": "FinAudit-Benchmark",
+    "category": "Tools",
+    "format": "Benchmark",
+    "summary": "Evaluates agents on paired answerable and unanswerable questions about SEC filings and records silent failures and abstentions. Its harness credits a numeric answer only if it matches an accepted value and a verbatim filing quote contains a matching number. Live agent runs require pinned filing copies absent from the repository. The pairs lack independent annotator sign-off. MIT-licensed code, 2026-present.",
+    "url": "https://github.com/robertmtolan/FinAudit-Benchmark",
+    "owner": "robertmtolan contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/robertmtolan/FinAudit-Benchmark"
+    ],
+    "checked": "2027-01-01",
+    "source_section": "Tools and Platforms",
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/bf8062c88d488e0eef8ab856b572ffa27aae8fdc/README.md#tools-and-platforms",
+    "formats": [
+      "Benchmark"
+    ]
+  },
+  {
+    "id": "caprock",
+    "name": "Caprock",
+    "category": "Governance",
+    "format": "Tool",
+    "summary": "Desktop app and local daemon that record the prompts, replies, and tool calls of Claude Code, Codex, OpenCode, and other coding agents in a local SQLite database, which by default keeps them after Claude Code's own transcript cleanup. Replies can be searched and events exported as TSV, CSV, or JSON Lines; prompt, reply, and tool content is exported only in JSON Lines, on request, and long replies and tool fields are truncated when recorded. The records are neither signed nor hash-chained, and the user can remove a session. Apache-2.0, 2026-present.",
+    "url": "https://github.com/dspv/caprock",
+    "owner": "dspv contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/dspv/caprock"
+    ],
+    "checked": "2027-01-01",
+    "source_section": "Audit Trails and Decision Records",
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/bf8062c88d488e0eef8ab856b572ffa27aae8fdc/README.md#audit-trails-and-decision-records",
+    "formats": [
+      "Tool"
+    ]
+  },
+  {
+    "id": "meat-map",
+    "name": "Meat Map",
+    "category": "Governance",
+    "format": "Tool",
+    "summary": "Turns linked Markdown reports and decisions, written by coding agents or people, into an offline HTML map. The checker flags decisions for review when the content of a report pinned as a dependency changes, and readers can look up archived editions by hash. It does not capture agent actions, so the record is only as complete as its authors make it. MIT-licensed code, 2026-present.",
+    "url": "https://github.com/insearcher/meatmap",
+    "owner": "insearcher contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/insearcher/meatmap"
+    ],
+    "checked": "2027-01-01",
+    "source_section": "Audit Trails and Decision Records",
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/bf8062c88d488e0eef8ab856b572ffa27aae8fdc/README.md#audit-trails-and-decision-records",
+    "formats": [
+      "Tool"
+    ]
+  },
+  {
+    "id": "langwatch",
+    "name": "LangWatch",
+    "category": "Tools",
+    "format": "Tool",
+    "summary": "Self-hostable platform that records agent traces over OpenTelemetry (OTLP over HTTP), scores them with evaluators, and tests agents over many turns with a simulated user and a judge model; without a license, a self-hosted install keeps traces for the default 49 days and cannot set a longer period. Apache-2.0 core with separately licensed enterprise code under enterprise/, 2023-present.",
+    "url": "https://github.com/langwatch/langwatch",
+    "owner": "langwatch contributors",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://github.com/langwatch/langwatch"
+    ],
+    "checked": "2027-01-01",
+    "source_section": "Tools and Platforms",
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/bf8062c88d488e0eef8ab856b572ffa27aae8fdc/README.md#tools-and-platforms",
+    "formats": [
+      "Tool"
+    ]
+  },
+  {
+    "id": "how-long-is-long-horizon-what-the-label-tells-us-a",
+    "name": "How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents",
+    "category": "Evaluation",
+    "format": "Paper",
+    "summary": "Codes 1,295 full-text papers and finds that, among agent papers reporting a step count, a long-horizon title goes with the larger count in 76% of pairings but with no shared threshold, and proposes reporting required length, observed effort, and limits separately.",
+    "url": "https://arxiv.org/abs/2612.43913",
+    "owner": "Authors listed in the paper",
+    "relationship": "External resource",
+    "source_urls": [
+      "https://arxiv.org/abs/2612.43913"
+    ],
+    "checked": "2027-01-01",
+    "source_section": "Datasets and Benchmarks",
+    "catalog_source": "https://github.com/yzhao062/awesome-auditable-ai/blob/bf8062c88d488e0eef8ab856b572ffa27aae8fdc/README.md#datasets-and-benchmarks",
+    "venue": "Preprint 2026",
+    "formats": [
+      "Paper"
+    ]
   }
 ]

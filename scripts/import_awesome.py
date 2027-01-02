@@ -2,7 +2,7 @@
 """
 scripts/import_awesome.py
 Imports and synchronizes the curated catalog from awesome-auditable-ai
-(pinned snapshot at commit d9ebdb11387da1e6c9a771467aacdabc8ebe10ef, CC0 1.0)
+(pinned snapshot at commit bf8062c88d488e0eef8ab856b572ffa27aae8fdc, CC0 1.0)
 into content/resources.json for Audit Commons.
 
 Usage:
@@ -38,9 +38,9 @@ from urllib.parse import urlparse
 from resource_formats import resource_formats, formats_error
 
 # Pinned snapshot metadata - MUST be updated together on refresh
-PINNED_REVISION = "d9ebdb11387da1e6c9a771467aacdabc8ebe10ef"
-EXPECTED_SNAPSHOT_SHA256 = "fef7ee7e3d9fe51f5dbdb0b34c405a0d9bdca33eb8d020b2171f29deae50c610"
-SNAPSHOT_REVIEW_DATE = "2026-12-26"
+PINNED_REVISION = "bf8062c88d488e0eef8ab856b572ffa27aae8fdc"
+EXPECTED_SNAPSHOT_SHA256 = "280ed6fb22de3b413056d9dbc1e1b818fcc523ed01d3a4988d79fe53fcdaa7fe"
+SNAPSHOT_REVIEW_DATE = "2027-01-01"
 ORIGINAL_CURATION_DATE = "2026-09-15"
 
 CATALOG_SOURCE_BASE = (

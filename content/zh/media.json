@@ -813,5 +813,25 @@
     "alt": "阳光照耀的树木前的一块白色标牌，上方是彩色的 Google 标志，下方写着 1600 Amphitheatre。",
     "caption": "Google 位于加州山景城的总部入口，摄于 2009 年 11 月 14 日。资料照片由 Håkan Dahlström 拍摄。",
     "source_sha256": "504fb154322a67262cf0971c0b3f989be3663cebf5bd0ba46c69c208ae26c1a8"
+  },
+  "google-charleston-road-sign-2022": {
+    "alt": "一块白色长条标牌，上方是彩色的 Google 标志，下方写着 1565 & 1585 CHARLESTON ROAD 和 B45 & B46；标牌立在铺着木屑的地面上，后面是高大的树干。",
+    "caption": "加利福尼亚州山景城 Charleston Road 1565 号和 1585 号的 Google 标牌，摄于 2022 年 6 月 30 日。资料照片由 Dietmar Rabich 拍摄，画面并非该测试环境，也不是 2026 年 12 月入侵事件的现场。",
+    "source_sha256": "c50a54820018900c68bcf4227095e17aa07eb36eb59b7a054b421c23b9db414a"
+  },
+  "great-hall-of-the-people-draft-ai-law": {
+    "alt": "北京人民大会堂：一座有高大灰色立柱和红色中华人民共和国国徽的长条形建筑，楼前有树木，广场上有行人。",
+    "caption": "北京人民大会堂；这张照片在维基共享资源记录中的拍摄日期为 2025 年 10 月 26 日。审议这部草案的全国人大常委会会议于 2026 年 12 月 31 日在此闭幕。资料照片由 Windmemories 拍摄，并非该次会议或草案公布的现场。",
+    "source_sha256": "d2375536ab81126387a5357da1a205dbcf0ba58b4fdf2ce411920bab06aafe05"
+  },
+  "illinois-state-capitol-2008": {
+    "alt": "伊利诺伊州议会大厦及其高耸的银色穹顶，前方是光秃的树木和覆雪的草坪。",
+    "caption": "位于斯普林菲尔德的伊利诺伊州议会大厦，摄于 2008 年 2 月 2 日。Daniel Schwen 拍摄的资料照片，并非该法生效现场。",
+    "source_sha256": "2cf17af2130d58718c2d2d602d5907a84c01a5119c5c5a0f77ff830f62611893"
+  },
+  "openai-hq-1515-third-street-researcher-terms": {
+    "alt": "阳光下街角的一栋六层办公楼，玻璃幕墙配有古铜色竖向遮阳板，楼前有棕榈树、交通信号灯和 Warriors Way 路牌。",
+    "caption": "旧金山 Mission Bay 的 1515 Third Street，摄于2025年6月15日；据摄影者在维基共享资源上的说明，该楼当时是 OpenAI 总部所在地。资料照片，由 Coolcaesar 拍摄；照片并未展现这份于2026年12月31日生效的研究人员条款、相关研究项目或 OpenAI Ireland Limited。",
+    "source_sha256": "be6c3ebc501d63376dbf150d4232f615905282d7f35a8ad59dbea8105563d039"
   }
 }
